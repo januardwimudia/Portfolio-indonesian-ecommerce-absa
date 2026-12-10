@@ -43,21 +43,22 @@ In daily batch triage, negative aspect mentions meeting the confidence threshold
 ├── sample review/               # Bundled sample datasets for 1-click demo and testing
 ├── src/
 │   ├── absa_model.py            # Thread-safe 3-stage ABSA inference engine
+│   ├── ab_testing.py            # Power/MDE, SRM, calibrated A/B simulation, McNemar/bootstrap, IDR savings
 │   ├── business_actions.py      # Owner-team routing, ticket priority, impact KPIs, CSV/JSON ticket exports
 │   ├── preprocessing.py         # Text sanitization & content validation
 │   ├── review_csv.py            # Shared pure-Python CSV contract parser
 │   ├── span_utils.py            # Span offset & deterministic heuristic helpers
-│   ├── build_span_dataset.py    # Span QA training dataset builder from v3 clauses
+│   ├── build_span_dataset.py    # Span QA training dataset builder from clauses
 │   ├── services/                # api_client, analytics, report_store
 │   └── ui/                      # Streamlit views and static Plotly/WordCloud components
-├── test/                        # 96 unit, mocked FastAPI contract, and AppTest UX flow tests
+├── test/                        # 110 unit, mocked FastAPI contract, and AppTest UX flow tests
 ├── Dockerfile                   # Multi-stage build (targets: api, dashboard)
 ├── .dockerignore                # Shared Docker build context exclusions
 ├── docker-compose.yml           # Orchestrated API + dashboard stack
 └── app.py                       # Streamlit entry point
 ```
 
-## Model Selection Summary (ABSA v3)
+## Model Selection Summary
 
 Evaluated on `dataset/absa_v3/` (`70% / 15% / 15%` frozen split by `review_id`) in `notebooks/02_modeling_and_evaluation.ipynb`. Model selection uses **validation `macro_f1`**, and held-out test metrics are used only for final reporting:
 
@@ -125,9 +126,11 @@ For UI testing with canned fixture responses (`test/fixtures/absa_response.json`
 python -m pytest test/ -v
 ```
 
-All 96 tests run without loading Transformer weights (API endpoints use FastAPI `TestClient` with mocked `run_pipeline_batch`, and dashboard UX flows use Streamlit `AppTest` in fixture mode).
+All 110 tests run without loading Transformer weights (API endpoints use FastAPI `TestClient` with mocked `run_pipeline_batch`, and dashboard UX flows use Streamlit `AppTest` in fixture mode).
 
 ## Documentation Index
+
+- [Executive Summary](docs/EXECUTIVE_SUMMARY.md)
 
 - [Architecture & Data Flow Map](MODELS.md)
 - [Architecture Details](docs/ARCHITECTURE.md)

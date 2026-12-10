@@ -9,8 +9,11 @@ import pytest
 from src.ab_testing import (
     check_srm,
     compare_continuous_metric,
+    compute_capture_sensitivity_table,
     compute_two_proportion_power_sample_size,
     evaluate_experiment_decision,
+    evaluate_offline_model_comparison,
+    estimate_operational_cost_savings,
     load_and_align_paired_predictions,
     paired_bootstrap_ci,
     paired_mcnemar_test,
@@ -172,3 +175,87 @@ def test_simulate_operational_ab_experiment_is_reproducible_with_seed() -> None:
     assert r1["capture_rate"] == r2["capture_rate"]
     assert r1["guardrail"] == r2["guardrail"]
     assert r1["records_df"].equals(r2["records_df"])
+
+
+def test_capture_sensitivity_table_shows_ship_to_iterate_transition() -> None:
+    rows = []
+    for i in range(60):
+        rid = f"REV-{i:03d}"
+        rows.append(
+            {
+                "review_id": rid,
+                "aspect": "Pengiriman",
+                "aspect_detected": 1,
+                "detection_correct": 1,
+                "pred_sentiment": "Negative",
+                "gold_sentiment": "Negative",
+                "sentiment_correct": 1.0,
+            }
+        )
+        rows.append(
+            {
+                "review_id": rid,
+                "aspect": "Produk / Barang",
+                "aspect_detected": 1,
+                "detection_correct": 1,
+                "pred_sentiment": "Positive",
+                "gold_sentiment": "Positive",
+                "sentiment_correct": 1.0,
+            }
+        )
+    df = pd.DataFrame(rows)
+    sens_df = compute_capture_sensitivity_table(
+        df,
+        mixed_rates=(0.15, 0.50, 0.85),
+        pure_neg_rate=0.80,
+        manual_seconds_per_review=45.0,
+        seed=42,
+    )
+    assert list(sens_df.columns) == [
+        "control_mixed_capture_rate",
+        "control_overall_capture_rate",
+        "treatment_capture_rate",
+        "abs_lift",
+        "p_value",
+        "guardrail_passed",
+        "decision",
+    ]
+    assert sens_df.iloc[0]["decision"] == "SHIP"
+    assert sens_df.iloc[-1]["decision"] == "ITERATE"
+
+
+def test_evaluate_offline_model_comparison_uses_keep_champion_not_rollback() -> None:
+    keep_res = evaluate_offline_model_comparison(
+        primary_p_value=0.001,
+        primary_lift=-0.05,
+        guardrails_passed=True,
+    )
+    assert keep_res["decision"] == "KEEP_CHAMPION"
+
+    iter_res = evaluate_offline_model_comparison(
+        primary_p_value=0.001,
+        primary_lift=0.05,
+        guardrails_passed=False,
+    )
+    assert iter_res["decision"] == "ITERATE_CHALLENGER"
+
+    promote_res = evaluate_offline_model_comparison(
+        primary_p_value=0.001,
+        primary_lift=0.05,
+        guardrails_passed=True,
+    )
+    assert promote_res["decision"] == "PROMOTE_CHALLENGER"
+
+
+def test_estimate_operational_cost_savings_computes_hours_and_idr() -> None:
+    savings_df = estimate_operational_cost_savings(
+        seconds_saved_per_review=36.0,
+        monthly_review_volumes=(10000,),
+        hourly_agent_cost_idr=45000.0,
+    )
+    row = savings_df.iloc[0]
+    assert row["monthly_reviews"] == 10000
+    assert row["hours_saved_per_month"] == pytest.approx(100.0)
+    assert row["fte_equivalent_160h"] == pytest.approx(100.0 / 160.0)
+    assert row["estimated_monthly_savings_idr"] == pytest.approx(4_500_000.0)
+    assert row["estimated_annual_savings_idr"] == pytest.approx(54_000_000.0)

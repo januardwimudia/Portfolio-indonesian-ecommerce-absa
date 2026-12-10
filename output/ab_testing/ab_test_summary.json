@@ -2,6 +2,11 @@
   "experiment_a": {
     "simulation_disclaimer": "Calibrated operational simulation grounded in held-out test metrics and src/business_actions.py.",
     "seed": 42,
+    "baseline_assumptions": {
+      "control_mixed_capture_rate": 0.25,
+      "control_pure_neg_capture_rate": 0.8,
+      "manual_seconds_per_review": 45.0
+    },
     "srm": {
       "n_control": 337,
       "n_treatment": 325,
@@ -51,6 +56,53 @@
       "n_non_negative_treatment": 222,
       "n_false_escalations_treatment": 15
     },
+    "sensitivity_analysis": [
+      {
+        "control_mixed_capture_rate": 0.2,
+        "control_overall_capture_rate": 0.6666666666666666,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.1779935275080906,
+        "p_value": 0.0033596816034415777,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.3,
+        "control_overall_capture_rate": 0.6979166666666666,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.1467435275080906,
+        "p_value": 0.013409307816029115,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.4,
+        "control_overall_capture_rate": 0.7083333333333334,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.13632686084142387,
+        "p_value": 0.020578232656784934,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.5,
+        "control_overall_capture_rate": 0.75,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.09466019417475724,
+        "p_value": 0.09590865431361051,
+        "guardrail_passed": true,
+        "decision": "ITERATE"
+      },
+      {
+        "control_mixed_capture_rate": 0.6,
+        "control_overall_capture_rate": 0.78125,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.06341019417475724,
+        "p_value": 0.2505980343282044,
+        "guardrail_passed": true,
+        "decision": "ITERATE"
+      }
+    ],
     "decision": {
       "decision": "SHIP",
       "reason": "SRM passed, guardrails cleared, and primary lift is statistically and practically significant.",
@@ -124,20 +176,47 @@
     "champion_footprint_mb": 1424.0,
     "challenger_footprint_mb": 475.49,
     "decision_detection": {
-      "decision": "ROLLBACK",
-      "reason": "Treatment caused a statistically significant regression on the primary metric.",
-      "srm_passed": true,
+      "decision": "KEEP_CHAMPION",
+      "reason": "Challenger significantly underperformed Champion on the held-out paired test.",
       "guardrails_passed": false,
       "statistically_significant": true,
       "practically_significant": false
     },
     "decision_sentiment": {
-      "decision": "ROLLBACK",
-      "reason": "Treatment caused a statistically significant regression on the primary metric.",
-      "srm_passed": true,
+      "decision": "KEEP_CHAMPION",
+      "reason": "Challenger significantly underperformed Champion on the held-out paired test.",
       "guardrails_passed": false,
       "statistically_significant": true,
       "practically_significant": false
     }
-  }
+  },
+  "operational_cost_savings": [
+    {
+      "monthly_reviews": 5000,
+      "seconds_saved_per_review": 40.7296873298461,
+      "hours_saved_per_month": 56.569010180341806,
+      "fte_equivalent_160h": 0.3535563136271363,
+      "hourly_agent_cost_idr": 45000.0,
+      "estimated_monthly_savings_idr": 2545605.458115381,
+      "estimated_annual_savings_idr": 30547265.497384574
+    },
+    {
+      "monthly_reviews": 10000,
+      "seconds_saved_per_review": 40.7296873298461,
+      "hours_saved_per_month": 113.13802036068361,
+      "fte_equivalent_160h": 0.7071126272542726,
+      "hourly_agent_cost_idr": 45000.0,
+      "estimated_monthly_savings_idr": 5091210.916230762,
+      "estimated_annual_savings_idr": 61094530.99476915
+    },
+    {
+      "monthly_reviews": 25000,
+      "seconds_saved_per_review": 40.7296873298461,
+      "hours_saved_per_month": 282.84505090170904,
+      "fte_equivalent_160h": 1.7677815681356814,
+      "hourly_agent_cost_idr": 45000.0,
+      "estimated_monthly_savings_idr": 12728027.290576907,
+      "estimated_annual_savings_idr": 152736327.4869229
+    }
+  ]
 }

@@ -232,8 +232,12 @@ def simulate_operational_ab_experiment(
     pipeline_results_df: pd.DataFrame,
     manual_seconds_per_review: float = DEFAULT_MANUAL_SECONDS_PER_REVIEW,
     seed: int = 42,
+    control_mixed_capture_rate: float = 0.25,
+    control_pure_neg_capture_rate: float = 0.80,
 ) -> dict[str, Any]:
     """Run calibrated 50/50 operational A/B simulation on review_id grain."""
+    if not (0.0 <= control_mixed_capture_rate <= 1.0) or not (0.0 <= control_pure_neg_capture_rate <= 1.0):
+        raise ValueError("Control capture rate assumptions must lie between 0.0 and 1.0.")
     required_cols = {"review_id", "aspect", "aspect_detected", "pred_sentiment", "gold_sentiment"}
     missing = required_cols - set(pipeline_results_df.columns)
     if missing:
@@ -256,12 +260,11 @@ def simulate_operational_ab_experiment(
     review_df["arm"] = assignments
 
     # Calibrated baseline behavior: single-score review-level triage masks mixed
-    # complaints behind positive/neutral praise (~25% capture on mixed reviews)
-    # and reaches ~80% capture on pure-negative reviews under queue load.
+    # complaints behind positive/neutral praise and loses coverage under manual load.
     ctrl_capture_prob = np.where(
         review_df["is_mixed_complaint"],
-        0.25,
-        np.where(review_df["has_gold_negative"], 0.80, 0.0),
+        float(control_mixed_capture_rate),
+        np.where(review_df["has_gold_negative"], float(control_pure_neg_capture_rate), 0.0),
     )
     ctrl_captured_draw = rng.random(n_reviews) < ctrl_capture_prob
     ctrl_false_esc_draw = (~review_df["has_gold_negative"]) & (rng.random(n_reviews) < 0.055)
@@ -551,3 +554,106 @@ def evaluate_experiment_decision(
         "statistically_significant": True,
         "practically_significant": True,
     }
+
+
+def compute_capture_sensitivity_table(
+    pipeline_results_df: pd.DataFrame,
+    mixed_rates: tuple[float, ...] = (0.20, 0.30, 0.40, 0.50, 0.60),
+    pure_neg_rate: float = 0.80,
+    manual_seconds_per_review: float = DEFAULT_MANUAL_SECONDS_PER_REVIEW,
+    seed: int = 42,
+) -> pd.DataFrame:
+    """Evaluate how operational SHIP vs ITERATE outcome changes across baseline mixed capture assumptions."""
+    rows: list[dict[str, Any]] = []
+    for mixed_rate in mixed_rates:
+        sim = simulate_operational_ab_experiment(
+            pipeline_results_df=pipeline_results_df,
+            manual_seconds_per_review=manual_seconds_per_review,
+            seed=seed,
+            control_mixed_capture_rate=float(mixed_rate),
+            control_pure_neg_capture_rate=float(pure_neg_rate),
+        )
+        cap = sim["capture_rate"]
+        dec = evaluate_experiment_decision(
+            primary_p_value=cap["p_value"],
+            primary_lift=cap["diff_abs"],
+            srm_passed=sim["srm"]["srm_passed"],
+            guardrails_passed=sim["guardrail"]["passed"],
+        )
+        rows.append(
+            {
+                "control_mixed_capture_rate": float(mixed_rate),
+                "control_overall_capture_rate": float(cap["rate_control"]),
+                "treatment_capture_rate": float(cap["rate_treatment"]),
+                "abs_lift": float(cap["diff_abs"]),
+                "p_value": float(cap["p_value"]),
+                "guardrail_passed": bool(sim["guardrail"]["passed"]),
+                "decision": str(dec["decision"]),
+            }
+        )
+    return pd.DataFrame(rows)
+
+
+def evaluate_offline_model_comparison(
+    primary_p_value: float,
+    primary_lift: float,
+    guardrails_passed: bool,
+    alpha: float = 0.05,
+    min_practical_lift: float = 0.02,
+) -> dict[str, Any]:
+    """Return KEEP_CHAMPION, ITERATE_CHALLENGER, or PROMOTE_CHALLENGER for offline paired model tests."""
+    is_sig = bool(primary_p_value < alpha)
+    if primary_lift < 0.0 and is_sig:
+        return {
+            "decision": "KEEP_CHAMPION",
+            "reason": "Challenger significantly underperformed Champion on the held-out paired test.",
+            "guardrails_passed": bool(guardrails_passed),
+            "statistically_significant": True,
+            "practically_significant": False,
+        }
+    if not guardrails_passed or not is_sig or primary_lift < min_practical_lift:
+        return {
+            "decision": "ITERATE_CHALLENGER",
+            "reason": "Challenger did not clear accuracy lift and live release-gate guardrails.",
+            "guardrails_passed": bool(guardrails_passed),
+            "statistically_significant": is_sig,
+            "practically_significant": bool(primary_lift >= min_practical_lift),
+        }
+    return {
+        "decision": "PROMOTE_CHALLENGER",
+        "reason": "Challenger surpassed Champion significantly and cleared all release-gate guardrails.",
+        "guardrails_passed": True,
+        "statistically_significant": True,
+        "practically_significant": True,
+    }
+
+
+def estimate_operational_cost_savings(
+    seconds_saved_per_review: float,
+    monthly_review_volumes: tuple[int, ...] = (5000, 10000, 25000),
+    hourly_agent_cost_idr: float = 45000.0,
+) -> pd.DataFrame:
+    """Translate per-review triage time saved into monthly agent hours, FTE equivalent, and IDR savings."""
+    if seconds_saved_per_review < 0.0:
+        raise ValueError("seconds_saved_per_review cannot be negative.")
+    if hourly_agent_cost_idr <= 0.0:
+        raise ValueError("hourly_agent_cost_idr must be positive.")
+
+    rows: list[dict[str, Any]] = []
+    for volume in monthly_review_volumes:
+        if volume < 0:
+            raise ValueError("monthly_review_volumes cannot contain negative counts.")
+        hours_saved = (float(volume) * float(seconds_saved_per_review)) / 3600.0
+        monthly_savings_idr = hours_saved * float(hourly_agent_cost_idr)
+        rows.append(
+            {
+                "monthly_reviews": int(volume),
+                "seconds_saved_per_review": float(seconds_saved_per_review),
+                "hours_saved_per_month": hours_saved,
+                "fte_equivalent_160h": hours_saved / 160.0,
+                "hourly_agent_cost_idr": float(hourly_agent_cost_idr),
+                "estimated_monthly_savings_idr": monthly_savings_idr,
+                "estimated_annual_savings_idr": monthly_savings_idr * 12.0,
+            }
+        )
+    return pd.DataFrame(rows)

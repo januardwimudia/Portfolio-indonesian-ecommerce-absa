@@ -19,4 +19,4 @@ This folder contains the laboratory and evaluation notebooks for the Indonesian 
 3. Run `02_modeling_and_evaluation.ipynb` (set `RUN_TRANSFORMER_TRAINING = True` on GPU when retraining).
 4. Run `03_performance_benchmarking.ipynb` on target GPU/CPU hardware.
 5. Run `04_end_to_end_evaluation_and_release_gate.ipynb` to verify the End-to-End Release Gate before deployment.
-6. Run `05_ab_testing_and_business_impact.ipynb` on CPU (<15 seconds) to verify operational impact metrics, paired model tests, and final Ship/Iterate/Rollback decisions.
+6. Run `05_ab_testing_and_business_impact.ipynb` on CPU (without GPU or model weights) to verify operational impact metrics, sensitivity analysis, paired model tests, and final `SHIP`/`ITERATE` or `KEEP_CHAMPION` decisions.
