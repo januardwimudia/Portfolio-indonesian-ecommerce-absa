@@ -38,7 +38,7 @@ In daily batch triage, negative aspect mentions meeting the confidence threshold
 ├── dataset/absa_v3/             # Active clause-level ABSA v3 dataset + DATA_CARD
 ├── docs/                        # Architecture, evaluation, benchmark, and history docs
 ├── models/                      # Model artifacts (selected indobert/ + comparison models)
-├── notebooks/                   # Lab workflow: 01 EDA -> 02 Modeling -> 03 Benchmark -> 04 Gate (+ training_1file)
+├── notebooks/                   # Lab workflow: 01 EDA -> 02 Modeling -> 03 Benchmark -> 04 Release Gate -> 05 A/B Testing
 ├── output/                      # Prepared data, evaluation metrics, benchmark outputs, reports/
 ├── sample review/               # Bundled sample datasets for 1-click demo and testing
 ├── src/
