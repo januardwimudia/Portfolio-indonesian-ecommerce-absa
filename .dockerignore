@@ -1,0 +1,64 @@
+# Shared build context for the multi-stage Dockerfile (`api` and `dashboard`).
+
+# Git, agents, and editor metadata
+.git/
+.github/
+.gitignore
+.gitattributes
+.agents/
+.streamlit/
+
+# Docker files and orchestration (not needed inside either image)
+docker-compose.yml
+docker-compose.*.yml
+Dockerfile
+.dockerignore
+
+# Python caches, virtualenvs, and test artifacts
+.venv/
+venv/
+env/
+**/__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets and local environment (docker compose reads .env on the host)
+.env
+.env.*
+!.env.example
+
+# Tests: exclude everything except the canned ABSA fixture used by dashboard demo mode
+test/*
+!test/fixtures/
+test/fixtures/*
+!test/fixtures/absa_response.json
+
+# Training, lab, documentation, and local-only assets not needed at runtime
+notebooks/
+dataset/
+output/
+docs/
+models/
+.mlai/
+.dsh-acl-report/
+src/build_span_dataset.py
+sample review/review multiline.txt
+requirements.txt
+README.md
+MODELS.md
+AGENTS.md
+update.md
+*.zip
+*.png
+*.cmd
+*.log
+*.tmp
+*.tmpdir/
+.tmp_*
+.DS_Store
+Thumbs.db

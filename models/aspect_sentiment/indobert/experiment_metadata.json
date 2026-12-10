@@ -1,0 +1,27 @@
+{
+  "task": "aspect_sentiment",
+  "model_key": "indobert",
+  "model_name": "IndoBERT",
+  "checkpoint": "indobenchmark/indobert-base-p1",
+  "status": "loaded_existing",
+  "label_names": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "random_state": 42,
+  "split_manifest_fingerprint": "f46863a7d36ecc64fce4d05197a1589e10d99d74076a1a165115d272ad14cbce",
+  "dataset_rows": {
+    "train": 9309,
+    "validation": 1305,
+    "test": 1280
+  },
+  "best_checkpoint": {
+    "best_epoch": 2,
+    "best_validation_metric": 0.9800786149664985,
+    "selection_metric": "macro_f1",
+    "final_epoch_used": 3
+  },
+  "thresholds": {},
+  "created_at": "2026-12-02T03:31:49.912211+00:00"
+}

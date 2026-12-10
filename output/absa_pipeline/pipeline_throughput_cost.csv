@@ -1,0 +1,2 @@
+n_test_reviews,detection_calls,sentiment_calls,avg_aspects_per_review,detection_throughput,sentiment_throughput,combined_pipeline_latency_ms_per_review
+792,792,1068,1.3484848484848484,7.019328849575758,3.6632358166423225,404376.82255478326

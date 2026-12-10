@@ -1,0 +1,13 @@
+# Full local development & training install (no overlapping pins):
+# - requirements-api.txt       : FastAPI + Transformer inference runtime
+# - requirements-dashboard.txt : Streamlit + visualization UI runtime
+# - below                      : PyTorch + notebook training extras
+-r requirements-api.txt
+-r requirements-dashboard.txt
+
+# Select a CUDA-compatible PyTorch wheel when training on GPU; Docker uses CPU PyTorch.
+torch==2.8.0
+accelerate==1.6.0
+scikit-learn==1.6.1
+seaborn==0.13.2
+ipywidgets==8.1.6

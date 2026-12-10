@@ -1,0 +1,40 @@
+{
+  "endpoint": {"health": "http://localhost:8000/health", "predict": "/absa/predict", "bulk": "/absa/predict/bulk", "csv": "/absa/predict/csv"},
+  "cases": [
+    {
+      "id": "single_positive",
+      "review": "Produk sesuai deskripsi, berkualitas, pengiriman cepat.",
+      "expected": {
+        "status": "ok",
+        "detected_aspects_any": ["Pengiriman", "Produk / Barang", "Kesesuaian Produk"],
+        "aspect_sentiment_keys": ["Pengiriman", "Produk / Barang"]
+      }
+    },
+    {
+      "id": "multi_aspect_mixed",
+      "review": "Paket tiba masyuk, kurir ramah, tetapi produk rusak dan penjual lambat balas.",
+      "expected": {
+        "status": "ok",
+        "note": "≥2 aspek hidup; polarity campur diperbolehkan (dependet model)"
+      }
+    },
+    {
+      "id": "no_aspect",
+      "review": "Mantap, suka banget.",
+      "expected": {"status": "ok", "detected_aspects": [], "aspect_sentiment": {}}
+    },
+    {
+      "id": "sentiment_unresolved_fixture",
+      "review": "Paket tiba rusak, tetapi saya belum sempat evaluasi setiap aspek secara berurutan.",
+      "expected": {
+        "status": "sentiment_unresolved",
+        "note": "backend WAJIB menandai; cek unresolved_aspects berisi aspek yang gagal sentiment"
+      }
+    }
+  ],
+  "csv_cases": [
+    {"name": "minimal", "header": "review\n\"Produk bagus, pengiriman cepat\"\n"},
+    {"name": "extra_column", "header": "review,note\nProduk bagus,catatan\n"},
+    {"name": "case_insensitive", "header": "Review\nMantap\n"}
+  ]
+}

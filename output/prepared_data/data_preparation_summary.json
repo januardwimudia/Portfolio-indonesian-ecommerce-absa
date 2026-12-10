@@ -1,0 +1,329 @@
+{
+  "project": "Indonesian E-Commerce Sentiment Analysis and ABSA",
+  "dataset_version": "absa_v3_clause_level",
+  "dataset_source": "dataset/absa_v3",
+  "random_state": 42,
+  "source_rows": {
+    "raw_corpus": 5400,
+    "aspect_detection_v3": 7323,
+    "aspect_sentiment_v3": 11894,
+    "gold_batch": 360
+  },
+  "prepared_rows": {
+    "overall_sentiment": 5312,
+    "aspect_detection": 7323,
+    "aspect_sentiment": 11894
+  },
+  "split_rows": {
+    "aspect_detection": {
+      "train": 5739,
+      "validation": 792,
+      "test": 792
+    },
+    "aspect_sentiment": {
+      "train": 9309,
+      "validation": 1305,
+      "test": 1280
+    }
+  },
+  "cleaning_audit": {
+    "overall_sentiment": {
+      "source_rows": 5400,
+      "rows_removed_missing_or_empty_review_or_sentiment": 0,
+      "exact_duplicate_rows_removed": 88,
+      "prepared_rows": 5312,
+      "missing_non_numeric_or_out_of_range_rating_rows": 0,
+      "unique_review_text_groups": 5288,
+      "duplicate_review_text_rows": 45
+    },
+    "aspect_detection": {
+      "source_rows": 7323,
+      "exact_duplicate_rows_removed": 0,
+      "rows_removed_missing_or_empty_required_fields": 0,
+      "duplicate_key_rows_removed": 0,
+      "prepared_rows": 7323,
+      "rows_by_split": {
+        "train": 5739,
+        "validation": 792,
+        "test": 792
+      },
+      "all_zero_rows_retained_as_hard_negatives": 1172,
+      "source_n_aspects_disagreements_overwritten": 0,
+      "source_aspect_list_disagreements_overwritten": 0,
+      "unique_review_groups": 7312
+    },
+    "aspect_sentiment": {
+      "source_rows": 11894,
+      "exact_duplicate_rows_removed": 0,
+      "rows_removed_missing_required_fields": 0,
+      "rows_removed_empty_review_or_evidence": 0,
+      "duplicate_key_rows_removed": 0,
+      "prepared_rows": 11894,
+      "rows_by_split": {
+        "train": 9309,
+        "validation": 1305,
+        "test": 1280
+      },
+      "unique_reviews": 6060,
+      "review_aspect_pairs": 10075,
+      "pairs_with_multiple_clauses": 1350,
+      "max_clauses_per_pair": 8,
+      "clause_equals_review_rows": 964
+    }
+  },
+  "quality_audit": {
+    "dataset_version": "absa_v3_clause_level",
+    "dataset_manifest_seed": 20261201,
+    "dataset_validation_passed": true,
+    "split_leakage": {
+      "detection": {},
+      "aspect_sentiment": {}
+    },
+    "span_audit": {
+      "rows": 11894,
+      "verbatim_rows": 11894,
+      "verbatim_share": 1.0,
+      "clause_equals_review_rows": 964,
+      "clause_repeated_in_review_rows": 11,
+      "clause_word_length": {
+        "mean": 5.7,
+        "max": 60
+      }
+    },
+    "duplicate_audit": {
+      "detection_exact_duplicate_rows": 0,
+      "detection_duplicate_review_ids": 0,
+      "sentiment_exact_duplicate_rows": 0,
+      "sentiment_duplicate_review_aspect_clause": 0
+    },
+    "label_composition": {
+      "detection_rows_by_split": {
+        "train": 5739,
+        "validation": 792,
+        "test": 792
+      },
+      "detection_source_by_split": {
+        "real_silver_v2": {
+          "test": 792,
+          "train": 3704,
+          "validation": 792
+        },
+        "synthetic": {
+          "test": 0,
+          "train": 2035,
+          "validation": 0
+        }
+      },
+      "sentiment_rows_by_split": {
+        "train": 9309,
+        "validation": 1305,
+        "test": 1280
+      },
+      "sentiment_label_by_split": {
+        "Negative": {
+          "train": 2818,
+          "validation": 271,
+          "test": 259
+        },
+        "Neutral": {
+          "train": 3150,
+          "validation": 498,
+          "test": 526
+        },
+        "Positive": {
+          "train": 3341,
+          "validation": 536,
+          "test": 495
+        }
+      },
+      "sentiment_source_by_split": {
+        "real_silver_v2": {
+          "test": 1280,
+          "train": 6072,
+          "validation": 1305
+        },
+        "synthetic": {
+          "test": 0,
+          "train": 3237,
+          "validation": 0
+        }
+      },
+      "label_rule_counts": {
+        "polarity_cue": 5359,
+        "template_by_construction": 3237,
+        "no_polarity": 2490,
+        "factual_no_polarity": 632,
+        "mild_hedge": 126,
+        "weak_negative": 39,
+        "negated_negative_exception": 6,
+        "weak_positive": 5
+      }
+    }
+  },
+  "aspect_detection_positive_counts": {
+    "Pengiriman": 1920,
+    "Produk / Barang": 2793,
+    "Penjual / Toko": 1842,
+    "Packaging": 1795,
+    "Kesesuaian Produk": 1884
+  },
+  "aspect_detection_all_zero_rows": 1172,
+  "aspect_sentiment_distribution": {
+    "Positive": 4372,
+    "Neutral": 4174,
+    "Negative": 3348
+  },
+  "aspect_sentiment_cells": {
+    "Kesesuaian Produk|Negative": 568,
+    "Kesesuaian Produk|Neutral": 589,
+    "Kesesuaian Produk|Positive": 771,
+    "Packaging|Negative": 616,
+    "Packaging|Neutral": 632,
+    "Packaging|Positive": 713,
+    "Pengiriman|Negative": 601,
+    "Pengiriman|Neutral": 810,
+    "Pengiriman|Positive": 735,
+    "Penjual / Toko|Negative": 640,
+    "Penjual / Toko|Neutral": 806,
+    "Penjual / Toko|Positive": 691,
+    "Produk / Barang|Negative": 923,
+    "Produk / Barang|Neutral": 1337,
+    "Produk / Barang|Positive": 1462
+  },
+  "source_composition": {
+    "aspect_detection": {
+      "real_silver_v2": 5288,
+      "synthetic": 2035
+    },
+    "aspect_sentiment": {
+      "real_silver_v2": 8657,
+      "synthetic": 3237
+    },
+    "aspect_sentiment_train_synthetic_share": 0.3477
+  },
+  "span_retention": {
+    "evidence_column_present": true,
+    "verbatim_share": 1.0,
+    "rows_exported": 11894,
+    "grain": "(review_id, aspect, clause)",
+    "purpose": "Clause-level supervision for Notebook 02 sentiment and span-extraction training."
+  },
+  "gold_audit": {
+    "rows": 360,
+    "rows_with_human_label": 0,
+    "rows_with_human_clause_verdict": 0,
+    "cells": 15,
+    "rows_per_cell": {
+      "Kesesuaian Produk|Negative": 24,
+      "Kesesuaian Produk|Neutral": 24,
+      "Kesesuaian Produk|Positive": 24,
+      "Packaging|Negative": 24,
+      "Packaging|Neutral": 24,
+      "Packaging|Positive": 24,
+      "Pengiriman|Negative": 24,
+      "Pengiriman|Neutral": 24,
+      "Pengiriman|Positive": 24,
+      "Penjual / Toko|Negative": 24,
+      "Penjual / Toko|Neutral": 24,
+      "Penjual / Toko|Positive": 24,
+      "Produk / Barang|Negative": 24,
+      "Produk / Barang|Neutral": 24,
+      "Produk / Barang|Positive": 24
+    },
+    "note": "Gold batch is a template until a human fills label_human / clause_ok_human."
+  },
+  "cross_table": {
+    "alignment": {
+      "sentiment_review_aspect_pairs": 10075,
+      "missing_from_detection": 0,
+      "aspect_marked_absent": 0,
+      "note": "v3 builds both tasks from the same clause anchors, so this alignment is exact."
+    },
+    "span": {
+      "clause_rows": 11894,
+      "verbatim_share": 1.0,
+      "clause_word_length_mean": 5.7,
+      "clause_word_length_max": 60,
+      "clause_equals_review_share": 0.081,
+      "pairs_with_multiple_clauses": 1350
+    },
+    "gold": {
+      "rows": 360,
+      "rows_with_human_label": 0,
+      "rows_with_human_clause_verdict": 0,
+      "cells": 15,
+      "rows_per_cell": {
+        "Kesesuaian Produk|Negative": 24,
+        "Kesesuaian Produk|Neutral": 24,
+        "Kesesuaian Produk|Positive": 24,
+        "Packaging|Negative": 24,
+        "Packaging|Neutral": 24,
+        "Packaging|Positive": 24,
+        "Pengiriman|Negative": 24,
+        "Pengiriman|Neutral": 24,
+        "Pengiriman|Positive": 24,
+        "Penjual / Toko|Negative": 24,
+        "Penjual / Toko|Neutral": 24,
+        "Penjual / Toko|Positive": 24,
+        "Produk / Barang|Negative": 24,
+        "Produk / Barang|Neutral": 24,
+        "Produk / Barang|Positive": 24
+      },
+      "note": "Gold batch is a template until a human fills label_human / clause_ok_human."
+    },
+    "raw_sentiment_agreement": {
+      "rows_with_raw_review_sentiment": 8657,
+      "rows_without_raw_review_sentiment": 3237,
+      "agreement_share": 0.5731,
+      "label_vs_raw": {
+        "Negative": {
+          "Negative": 1713,
+          "Neutral": 2103,
+          "Positive": 341
+        },
+        "Positive": {
+          "Negative": 107,
+          "Neutral": 1145,
+          "Positive": 3248
+        }
+      },
+      "note": "Diagnostic only. v3 derives labels from the clause, so disagreement with the raw review-level sentiment is expected and is the behavior the previous model lacked."
+    },
+    "label_rule_by_label": {
+      "Negative": {
+        "factual_no_polarity": 0,
+        "mild_hedge": 0,
+        "negated_negative_exception": 0,
+        "no_polarity": 0,
+        "polarity_cue": 1781,
+        "template_by_construction": 1528,
+        "weak_negative": 39,
+        "weak_positive": 0
+      },
+      "Neutral": {
+        "factual_no_polarity": 632,
+        "mild_hedge": 126,
+        "negated_negative_exception": 0,
+        "no_polarity": 2490,
+        "polarity_cue": 0,
+        "template_by_construction": 926,
+        "weak_negative": 0,
+        "weak_positive": 0
+      },
+      "Positive": {
+        "factual_no_polarity": 0,
+        "mild_hedge": 0,
+        "negated_negative_exception": 6,
+        "no_polarity": 0,
+        "polarity_cue": 3578,
+        "template_by_construction": 783,
+        "weak_negative": 0,
+        "weak_positive": 5
+      }
+    }
+  },
+  "split_policy": "Frozen v3 split by review_id (train/validation/test). Notebook 02 must use the provided split column and must not re-split; re-splitting would leak the frozen test set.",
+  "label_policy": "Aspect sentiment is three-class (Negative/Neutral/Positive) and is assigned per aspect-bearing clause, not copied from review-level sentiment.",
+  "training_policy": "Retain all-zero aspect-detection rows: v3 supplies them as hard negatives. Keep every (review_id, aspect, clause) sentiment row; do not collapse multi-clause aspects.",
+  "label_caveat": "Labels are rule-derived silver labels (label_rule records the rule), not human gold. The gold_annotation_batch is a 360-row template until a human fills it."
+}

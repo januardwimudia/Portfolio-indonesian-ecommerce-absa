@@ -1,0 +1,61 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Model artifacts are tracked through Git LFS (see .gitattributes).
+# Exclude non-selected/experimental checkpoints if not tracked.
+models/absa_multitask/
+models/aspect_detection/indobertweet/
+models/aspect_detection/tfidf_logistic_regression/
+models/aspect_sentiment/indobertweet/
+models/aspect_sentiment/tfidf_logistic_regression/
+
+# Experimental multitask R&D artifacts (not used by production API)
+notebooks/training_1file.ipynb
+output/evaluation/absa_multitask/
+output/predictions/absa_multitask_*.csv
+
+# Local AI tooling and session logs
+.agents/
+AGENTS.md
+update.md
+
+# Local multiline sample (CSV samples stay tracked)
+sample review/review multiline.txt
+
+# Datasets (kept local, not published to GitHub)
+dataset/
+
+# Runtime-generated exports and report history (do not commit raw review text).
+output/reports/
+output/metrics/final_model_inference_example.csv
+
+# Test, local tooling, and archives
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.mlai/
+.dsh-acl-report/
+
+# Logs, temp files, and archives
+*.log
+*.tmp
+*.tmpdir/
+.tmp_*
+*.zip
+.DS_Store
+Thumbs.db

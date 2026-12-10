@@ -1,0 +1,1107 @@
+review_id,aspect,aspect_detected,detection_correct,pred_sentiment,gold_sentiment,sentiment_correct
+PRD-00001,Pengiriman,1,1,Positive,Positive,1.0
+PRD-00001,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-00001,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-00001,Packaging,1,1,Positive,Positive,1.0
+PRD-00014,Pengiriman,1,1,Positive,Positive,1.0
+PRD-00014,Produk / Barang,1,1,Neutral,Positive,0.0
+PRD-00029,Pengiriman,1,1,Neutral,Positive,0.0
+PRD-00029,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-00034,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-00034,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-00045,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-00046,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-00046,Kesesuaian Produk,1,0,Neutral,,
+PRD-00055,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-00090,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-00090,Packaging,1,1,Positive,Positive,1.0
+PRD-00093,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00093,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-00100,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-00100,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00103,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00103,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-00114,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00149,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-00159,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-00159,Packaging,1,1,Positive,Positive,1.0
+PRD-00170,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00170,Kesesuaian Produk,1,0,Neutral,,
+PRD-00172,Produk / Barang,0,0,,Negative,
+PRD-00172,Kesesuaian Produk,1,0,Negative,,
+PRD-00184,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00184,Penjual / Toko,1,0,Negative,,
+PRD-00185,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00185,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-00193,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-00206,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-00206,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-00206,Pengiriman,1,0,Positive,,
+PRD-00228,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-00230,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-00230,Packaging,1,1,Positive,Positive,1.0
+PRD-00237,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-00245,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-00245,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-00245,Pengiriman,1,0,Negative,,
+PRD-00264,Pengiriman,1,1,Negative,Negative,1.0
+PRD-00264,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-00268,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-00276,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-00279,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-00310,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00333,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-00333,Pengiriman,1,0,Positive,,
+PRD-00348,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-00362,Packaging,1,1,Positive,Positive,1.0
+PRD-00373,Produk / Barang,1,1,Neutral,Positive,0.0
+PRD-00373,Packaging,1,1,Neutral,Neutral,1.0
+PRD-00392,Produk / Barang,0,0,,Negative,
+PRD-00393,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-00393,Kesesuaian Produk,1,1,Neutral,Neutral,1.0
+PRD-00393,Produk / Barang,1,0,Neutral,,
+PRD-00394,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-00394,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-00424,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-00439,Pengiriman,1,1,Positive,Positive,1.0
+PRD-00439,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-00439,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-00442,Kesesuaian Produk,1,1,Neutral,Neutral,1.0
+PRD-00444,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-00454,Kesesuaian Produk,1,1,Neutral,Neutral,1.0
+PRD-00462,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-00469,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-00469,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-00470,Produk / Barang,0,0,,Neutral,
+PRD-00470,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-00474,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-00483,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-00505,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-00505,Pengiriman,1,0,Neutral,,
+PRD-00510,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-00518,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-00536,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-00536,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-00544,Pengiriman,1,1,Neutral,Positive,0.0
+PRD-00544,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-00552,Pengiriman,1,1,Positive,Positive,1.0
+PRD-00562,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00563,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-00568,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00573,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-00573,Kesesuaian Produk,1,1,Neutral,Neutral,1.0
+PRD-00574,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00574,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-00584,Pengiriman,1,1,Negative,Negative,1.0
+PRD-00588,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00621,Penjual / Toko,1,1,Positive,Neutral,0.0
+PRD-00621,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-00621,Pengiriman,1,0,Positive,,
+PRD-00622,Pengiriman,1,1,Positive,Positive,1.0
+PRD-00622,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-00624,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-00649,Packaging,1,1,Neutral,Neutral,1.0
+PRD-00649,Pengiriman,1,0,Neutral,,
+PRD-00662,Kesesuaian Produk,1,0,Neutral,,
+PRD-00691,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00691,Packaging,1,0,Neutral,,
+PRD-00700,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00700,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-00701,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-00717,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-00737,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-00737,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-00741,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-00741,Pengiriman,1,0,Positive,,
+PRD-00744,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-00744,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00755,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-00755,Penjual / Toko,0,0,,Positive,
+PRD-00755,Kesesuaian Produk,1,0,Positive,,
+PRD-00760,Pengiriman,1,1,Positive,Positive,1.0
+PRD-00760,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-00768,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-00768,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-00778,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-00778,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-00778,Packaging,1,1,Neutral,Neutral,1.0
+PRD-00798,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-00800,Pengiriman,1,1,Negative,Negative,1.0
+PRD-00800,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00804,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00805,Pengiriman,1,1,Positive,Positive,1.0
+PRD-00805,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-00808,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-00815,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00820,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-00821,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-00830,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-00847,Pengiriman,1,1,Negative,Positive,0.0
+PRD-00847,Penjual / Toko,1,1,Neutral,Negative,0.0
+PRD-00847,Packaging,1,1,Negative,Negative,1.0
+PRD-00849,Pengiriman,0,0,,Positive,
+PRD-00849,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-00855,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-00892,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-00910,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00910,Kesesuaian Produk,1,1,Negative,Neutral,0.0
+PRD-00919,Pengiriman,1,1,Negative,Negative,1.0
+PRD-00919,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-00923,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-00923,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-00930,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-00943,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-00964,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00967,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-00967,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-00967,Penjual / Toko,1,1,Negative,Neutral,0.0
+PRD-00971,Packaging,1,1,Positive,Positive,1.0
+PRD-00971,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-00980,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-00983,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-00987,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-00997,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-00998,Kesesuaian Produk,1,1,Negative,,
+PRD-01001,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-01001,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-01006,Pengiriman,1,1,Positive,Positive,1.0
+PRD-01006,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01006,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-01022,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01032,Packaging,1,1,Positive,Positive,1.0
+PRD-01036,Pengiriman,1,1,Positive,Positive,1.0
+PRD-01036,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01036,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-01036,Packaging,1,1,Positive,Positive,1.0
+PRD-01040,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01040,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-01052,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-01052,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-01052,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-01065,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-01071,Packaging,1,0,Negative,,
+PRD-01073,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-01091,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-01091,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-01100,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-01125,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-01125,Packaging,1,1,Positive,Positive,1.0
+PRD-01126,Pengiriman,1,1,Positive,Positive,1.0
+PRD-01140,Produk / Barang,1,1,Neutral,Positive,0.0
+PRD-01143,Packaging,1,1,Positive,Positive,1.0
+PRD-01148,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01148,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-01150,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-01169,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-01182,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-01197,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-01207,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-01207,Packaging,1,1,Positive,Positive,1.0
+PRD-01211,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-01211,Penjual / Toko,1,1,Neutral,Positive,0.0
+PRD-01215,Pengiriman,1,1,Positive,Positive,1.0
+PRD-01215,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01215,Packaging,1,1,Positive,Positive,1.0
+PRD-01231,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01231,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-01238,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01260,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-01262,Pengiriman,1,1,Negative,Negative,1.0
+PRD-01262,Produk / Barang,1,1,Neutral,Negative,0.0
+PRD-01263,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-01272,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-01272,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-01280,Produk / Barang,0,0,,Neutral,
+PRD-01280,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-01280,Packaging,1,0,Negative,,
+PRD-01281,Penjual / Toko,1,0,Negative,,
+PRD-01284,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-01284,Produk / Barang,1,0,Neutral,,
+PRD-01289,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-01290,Pengiriman,1,1,Negative,Negative,1.0
+PRD-01294,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-01299,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-01306,Produk / Barang,0,0,,Negative,
+PRD-01306,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-01308,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-01312,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-01338,Packaging,1,1,Neutral,Positive,0.0
+PRD-01358,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-01358,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01364,Pengiriman,1,1,Neutral,Negative,0.0
+PRD-01367,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-01367,Packaging,1,1,Neutral,Neutral,1.0
+PRD-01387,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-01387,Penjual / Toko,1,1,Neutral,Negative,0.0
+PRD-01410,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01410,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-01426,Packaging,1,1,Positive,Positive,1.0
+PRD-01429,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-01445,Pengiriman,1,1,Negative,Positive,0.0
+PRD-01445,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-01445,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-01449,Packaging,1,1,Neutral,Neutral,1.0
+PRD-01478,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-01478,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-01478,Kesesuaian Produk,1,0,Neutral,,
+PRD-01482,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-01482,Packaging,1,1,Negative,Negative,1.0
+PRD-01484,Pengiriman,1,1,Negative,Negative,1.0
+PRD-01484,Packaging,1,1,Neutral,Neutral,1.0
+PRD-01491,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-01491,Packaging,1,1,Neutral,Neutral,1.0
+PRD-01499,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-01502,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-01516,Pengiriman,1,1,Negative,Negative,1.0
+PRD-01516,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-01516,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-01522,Pengiriman,1,1,Positive,Positive,1.0
+PRD-01522,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-01537,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-01565,Pengiriman,0,0,,Neutral,
+PRD-01565,Produk / Barang,1,1,Positive,Neutral,0.0
+PRD-01565,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-01565,Packaging,1,1,Neutral,Neutral,1.0
+PRD-01569,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-01573,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-01576,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-01579,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-01583,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-01600,Packaging,1,1,Neutral,Neutral,1.0
+PRD-01603,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01611,Produk / Barang,1,1,Neutral,Positive,0.0
+PRD-01616,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01616,Penjual / Toko,1,1,Positive,Neutral,0.0
+PRD-01619,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01619,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-01624,Pengiriman,1,1,Positive,Positive,1.0
+PRD-01624,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01624,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-01625,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-01660,Produk / Barang,0,0,,Negative,
+PRD-01660,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-01660,Penjual / Toko,1,0,Neutral,,
+PRD-01676,Pengiriman,1,1,Neutral,Negative,0.0
+PRD-01689,Produk / Barang,1,1,Negative,Neutral,0.0
+PRD-01689,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-01691,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-01691,Packaging,1,1,Negative,Negative,1.0
+PRD-01710,Produk / Barang,1,1,Neutral,Negative,0.0
+PRD-01719,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-01721,Pengiriman,1,1,Positive,Positive,1.0
+PRD-01721,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-01726,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01726,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-01740,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-01740,Packaging,1,0,Positive,,
+PRD-01779,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-01781,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-01786,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-01792,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-01793,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-01807,Pengiriman,1,1,Positive,Positive,1.0
+PRD-01807,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01826,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-01826,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01846,Pengiriman,1,1,Negative,Negative,1.0
+PRD-01846,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-01854,Penjual / Toko,1,1,Negative,,
+PRD-01854,Produk / Barang,1,0,Negative,,
+PRD-01864,Packaging,1,1,Positive,Neutral,0.0
+PRD-01864,Pengiriman,1,0,Neutral,,
+PRD-01872,Packaging,1,1,Neutral,Neutral,1.0
+PRD-01878,Pengiriman,1,1,Negative,Negative,1.0
+PRD-01878,Produk / Barang,1,1,Negative,Neutral,0.0
+PRD-01878,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-01879,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-01879,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-01880,Pengiriman,1,1,Negative,Negative,1.0
+PRD-01880,Produk / Barang,1,0,Negative,,
+PRD-01885,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-01889,Pengiriman,1,1,Negative,Negative,1.0
+PRD-01890,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-01890,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-01890,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-01903,Pengiriman,1,1,Positive,Neutral,0.0
+PRD-01903,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-01906,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-01906,Packaging,1,1,Neutral,Neutral,1.0
+PRD-01907,Packaging,1,1,Negative,Negative,1.0
+PRD-01910,Packaging,1,1,Neutral,Neutral,1.0
+PRD-01931,Packaging,1,1,Positive,Positive,1.0
+PRD-01932,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-01950,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01953,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-01967,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-01993,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-01994,Produk / Barang,0,0,,Negative,
+PRD-01994,Packaging,1,1,Neutral,Neutral,1.0
+PRD-01998,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-01998,Kesesuaian Produk,1,0,Positive,,
+PRD-02000,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-02004,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02012,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02024,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02034,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02034,Packaging,1,0,Positive,,
+PRD-02049,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-02057,Pengiriman,1,1,Negative,Negative,1.0
+PRD-02073,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-02073,Pengiriman,1,0,Neutral,,
+PRD-02073,Kesesuaian Produk,1,0,Negative,,
+PRD-02080,Produk / Barang,1,1,Negative,Neutral,0.0
+PRD-02080,Kesesuaian Produk,1,1,Neutral,Neutral,1.0
+PRD-02083,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02083,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-02086,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-02093,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-02093,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-02093,Pengiriman,1,0,Neutral,,
+PRD-02094,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02096,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-02096,Produk / Barang,1,1,Negative,,
+PRD-02105,Produk / Barang,1,1,Negative,Positive,0.0
+PRD-02105,Penjual / Toko,1,0,Positive,,
+PRD-02118,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-02137,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02137,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-02144,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02150,Pengiriman,1,1,Positive,Positive,1.0
+PRD-02150,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02150,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-02151,Pengiriman,1,1,Positive,Positive,1.0
+PRD-02151,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02151,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-02154,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02160,Pengiriman,1,1,Positive,Positive,1.0
+PRD-02160,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02212,Pengiriman,1,1,Positive,Positive,1.0
+PRD-02221,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02221,Pengiriman,1,0,Positive,,
+PRD-02237,Pengiriman,1,1,Positive,Positive,1.0
+PRD-02237,Packaging,1,1,Positive,Positive,1.0
+PRD-02239,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-02248,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-02248,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02248,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-02248,Packaging,0,0,,Positive,
+PRD-02248,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-02250,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02261,Pengiriman,1,1,Positive,Positive,1.0
+PRD-02261,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02262,Penjual / Toko,1,1,Neutral,Positive,0.0
+PRD-02264,Packaging,1,1,Positive,Positive,1.0
+PRD-02300,Pengiriman,1,1,Positive,Positive,1.0
+PRD-02300,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02308,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02308,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-02330,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-02347,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-02347,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02349,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02349,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-02354,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-02355,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-02377,Penjual / Toko,1,1,Neutral,Positive,0.0
+PRD-02377,Packaging,1,0,Positive,,
+PRD-02380,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-02387,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-02405,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02405,Penjual / Toko,1,1,Neutral,Positive,0.0
+PRD-02405,Packaging,1,1,Positive,Positive,1.0
+PRD-02406,Pengiriman,1,1,Positive,Positive,1.0
+PRD-02406,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02406,Packaging,1,1,Neutral,Neutral,1.0
+PRD-02411,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-02411,Pengiriman,1,0,Positive,,
+PRD-02412,Pengiriman,0,0,,Positive,
+PRD-02412,Produk / Barang,1,1,Positive,Negative,0.0
+PRD-02412,Kesesuaian Produk,1,0,Positive,,
+PRD-02421,Pengiriman,1,1,Positive,Positive,1.0
+PRD-02421,Packaging,1,1,Positive,Positive,1.0
+PRD-02421,Kesesuaian Produk,1,1,Neutral,Positive,0.0
+PRD-02423,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02423,Pengiriman,1,0,Neutral,,
+PRD-02428,Pengiriman,1,1,Positive,Positive,1.0
+PRD-02431,Pengiriman,1,1,Positive,Positive,1.0
+PRD-02431,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02431,Packaging,1,1,Positive,Positive,1.0
+PRD-02439,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02440,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-02440,Packaging,1,1,Neutral,Neutral,1.0
+PRD-02460,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-02460,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02460,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-02460,Packaging,1,1,Neutral,Neutral,1.0
+PRD-02467,Pengiriman,1,1,Positive,Positive,1.0
+PRD-02467,Packaging,1,0,Positive,,
+PRD-02468,Packaging,1,1,Neutral,Neutral,1.0
+PRD-02468,Pengiriman,1,0,Neutral,,
+PRD-02470,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-02471,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-02471,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-02475,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-02475,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02475,Packaging,1,1,Positive,Positive,1.0
+PRD-02478,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-02500,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02511,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02518,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02541,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02544,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02546,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02546,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-02553,Pengiriman,1,1,Neutral,Positive,0.0
+PRD-02553,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-02553,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-02553,Produk / Barang,1,0,Positive,,
+PRD-02553,Packaging,1,0,Positive,,
+PRD-02561,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02589,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02589,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-02589,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-02604,Pengiriman,1,1,Positive,Positive,1.0
+PRD-02604,Produk / Barang,1,1,Positive,Neutral,0.0
+PRD-02614,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-02614,Packaging,1,1,Positive,Positive,1.0
+PRD-02617,Pengiriman,1,1,Positive,Positive,1.0
+PRD-02626,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02633,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-02635,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02646,Packaging,1,1,Positive,Positive,1.0
+PRD-02649,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02649,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-02651,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-02651,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-02651,Packaging,1,0,Negative,,
+PRD-02655,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02674,Pengiriman,1,1,Neutral,Negative,0.0
+PRD-02674,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02674,Penjual / Toko,1,1,Negative,Neutral,0.0
+PRD-02674,Kesesuaian Produk,1,0,Negative,,
+PRD-02689,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02689,Penjual / Toko,1,1,Neutral,Negative,0.0
+PRD-02689,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-02693,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02693,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-02700,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-02703,Pengiriman,1,1,Negative,Negative,1.0
+PRD-02703,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02704,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-02708,Produk / Barang,1,1,Neutral,Negative,0.0
+PRD-02715,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-02715,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-02717,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02721,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-02723,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-02725,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-02725,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-02731,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02731,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-02751,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02756,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-02761,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-02771,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02773,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-02778,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-02783,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02788,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-02789,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-02792,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-02793,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02807,Pengiriman,0,0,,Neutral,
+PRD-02807,Produk / Barang,0,0,,Neutral,
+PRD-02807,Kesesuaian Produk,1,0,Neutral,,
+PRD-02831,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-02831,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-02841,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-02845,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-02861,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02871,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-02880,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-02886,Kesesuaian Produk,1,1,Neutral,Neutral,1.0
+PRD-02886,Produk / Barang,1,0,Negative,,
+PRD-02897,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02899,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-02907,Pengiriman,1,1,Neutral,Positive,0.0
+PRD-02907,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-02908,Produk / Barang,1,1,Neutral,Positive,0.0
+PRD-02908,Kesesuaian Produk,0,0,,Neutral,
+PRD-02915,Pengiriman,1,1,Positive,Positive,1.0
+PRD-02929,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02934,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02934,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-02937,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-02937,Produk / Barang,0,0,,Neutral,
+PRD-02937,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-02939,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-02948,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02955,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02955,Kesesuaian Produk,0,0,,Neutral,
+PRD-02956,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-02956,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-02956,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-02967,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02967,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-02967,Packaging,1,1,Positive,Positive,1.0
+PRD-02973,Pengiriman,1,1,Positive,Positive,1.0
+PRD-02973,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-02975,Pengiriman,1,1,Positive,Positive,1.0
+PRD-02975,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-02975,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-02982,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-02982,Produk / Barang,1,0,Neutral,,
+PRD-03003,Pengiriman,1,1,Positive,Positive,1.0
+PRD-03003,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03007,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-03014,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-03018,Pengiriman,1,1,Positive,Positive,1.0
+PRD-03018,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03018,Kesesuaian Produk,0,0,,Positive,
+PRD-03020,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-03022,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-03039,Produk / Barang,1,1,Positive,Neutral,0.0
+PRD-03039,Kesesuaian Produk,1,1,Positive,Neutral,0.0
+PRD-03050,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-03062,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03071,Pengiriman,1,1,Positive,Positive,1.0
+PRD-03071,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03071,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-03076,Pengiriman,1,1,Positive,Positive,1.0
+PRD-03076,Produk / Barang,1,1,Positive,Neutral,0.0
+PRD-03080,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-03089,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03091,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03091,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-03098,Produk / Barang,1,1,Positive,Neutral,0.0
+PRD-03098,Kesesuaian Produk,1,1,Neutral,Positive,0.0
+PRD-03105,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03105,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-03123,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03123,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-03124,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03132,Pengiriman,1,1,Positive,Positive,1.0
+PRD-03132,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-03133,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03133,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-03146,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03146,Packaging,1,0,Positive,,
+PRD-03159,Penjual / Toko,1,0,Neutral,,
+PRD-03173,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03177,Pengiriman,1,1,Negative,Negative,1.0
+PRD-03177,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03179,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03179,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-03181,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03181,Packaging,1,1,Negative,Negative,1.0
+PRD-03181,Pengiriman,1,0,Neutral,,
+PRD-03193,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03195,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03203,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03209,Produk / Barang,0,0,,Neutral,
+PRD-03209,Kesesuaian Produk,1,0,Neutral,,
+PRD-03212,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03212,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-03212,Packaging,1,1,Positive,Positive,1.0
+PRD-03215,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03215,Kesesuaian Produk,1,0,Negative,,
+PRD-03216,Packaging,1,1,Neutral,Neutral,1.0
+PRD-03225,Produk / Barang,1,1,Negative,,
+PRD-03225,Penjual / Toko,1,0,Negative,,
+PRD-03241,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03249,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-03249,Produk / Barang,1,1,Positive,Negative,0.0
+PRD-03249,Packaging,1,1,Neutral,Neutral,1.0
+PRD-03249,Kesesuaian Produk,0,0,,Negative,
+PRD-03250,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-03250,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-03252,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03252,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-03269,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03271,Pengiriman,1,1,Positive,Positive,1.0
+PRD-03272,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03276,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03276,Penjual / Toko,0,0,,Neutral,
+PRD-03277,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03277,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-03282,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03283,Pengiriman,0,0,,Neutral,
+PRD-03283,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03283,Penjual / Toko,1,1,Neutral,Negative,0.0
+PRD-03290,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03293,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03293,Packaging,1,1,Neutral,Neutral,1.0
+PRD-03293,Kesesuaian Produk,1,1,Neutral,Neutral,1.0
+PRD-03293,Pengiriman,1,0,Neutral,,
+PRD-03294,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03294,Pengiriman,1,0,Neutral,,
+PRD-03296,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-03296,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03296,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-03297,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-03297,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03302,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03302,Kesesuaian Produk,1,1,Negative,,
+PRD-03307,Produk / Barang,0,0,,Neutral,
+PRD-03307,Packaging,1,1,Neutral,Neutral,1.0
+PRD-03307,Kesesuaian Produk,1,1,Neutral,Neutral,1.0
+PRD-03344,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-03346,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03346,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-03346,Kesesuaian Produk,1,1,Neutral,Neutral,1.0
+PRD-03349,Pengiriman,1,1,Positive,Positive,1.0
+PRD-03349,Packaging,1,1,Neutral,Neutral,1.0
+PRD-03358,Produk / Barang,1,1,Neutral,Negative,0.0
+PRD-03376,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-03376,Packaging,1,1,Negative,Negative,1.0
+PRD-03376,Kesesuaian Produk,1,0,Negative,,
+PRD-03377,Pengiriman,1,1,Negative,Negative,1.0
+PRD-03386,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03399,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03403,Produk / Barang,1,1,Neutral,Positive,0.0
+PRD-03404,Produk / Barang,1,1,Neutral,Positive,0.0
+PRD-03407,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03408,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03408,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-03408,Packaging,1,1,Positive,Positive,1.0
+PRD-03431,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-03431,Packaging,1,1,Positive,Positive,1.0
+PRD-03433,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-03434,Packaging,1,1,Neutral,Neutral,1.0
+PRD-03435,Packaging,1,1,Neutral,Neutral,1.0
+PRD-03440,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-03448,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-03448,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03448,Packaging,1,1,Positive,Positive,1.0
+PRD-03452,Pengiriman,1,1,Positive,Positive,1.0
+PRD-03452,Packaging,1,1,Positive,Positive,1.0
+PRD-03460,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03465,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-03465,Produk / Barang,1,0,Neutral,,
+PRD-03470,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03482,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-03482,Packaging,1,1,Positive,Positive,1.0
+PRD-03483,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-03483,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03494,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-03498,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03501,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03501,Penjual / Toko,1,1,Positive,,
+PRD-03501,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-03501,Packaging,1,0,Positive,,
+PRD-03514,Pengiriman,1,1,Positive,Positive,1.0
+PRD-03514,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-03516,Pengiriman,1,1,Positive,Positive,1.0
+PRD-03516,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03519,Pengiriman,1,1,Positive,Positive,1.0
+PRD-03519,Produk / Barang,1,0,Positive,,
+PRD-03520,Pengiriman,1,1,Positive,Positive,1.0
+PRD-03520,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-03520,Kesesuaian Produk,1,0,Positive,,
+PRD-03544,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03544,Packaging,1,1,Neutral,Neutral,1.0
+PRD-03544,Pengiriman,1,0,Neutral,,
+PRD-03549,Pengiriman,0,0,,Neutral,
+PRD-03549,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03549,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-03549,Packaging,1,1,Positive,Positive,1.0
+PRD-03559,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-03559,Packaging,1,1,Positive,Positive,1.0
+PRD-03559,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-03565,Pengiriman,1,1,Positive,Positive,1.0
+PRD-03565,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03565,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-03565,Packaging,1,0,Neutral,,
+PRD-03571,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-03571,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03571,Packaging,1,1,Positive,Neutral,0.0
+PRD-03571,Kesesuaian Produk,0,0,,Positive,
+PRD-03572,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03573,Produk / Barang,1,1,Positive,,
+PRD-03585,Pengiriman,1,1,Positive,Positive,1.0
+PRD-03585,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03585,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-03597,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03601,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03601,Penjual / Toko,1,0,Neutral,,
+PRD-03607,Pengiriman,1,1,Positive,Positive,1.0
+PRD-03607,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-03607,Packaging,1,1,Positive,Positive,1.0
+PRD-03622,Produk / Barang,0,0,,Neutral,
+PRD-03622,Packaging,1,1,Positive,Positive,1.0
+PRD-03626,Produk / Barang,0,0,,Neutral,
+PRD-03626,Kesesuaian Produk,1,0,Neutral,,
+PRD-03629,Kesesuaian Produk,1,1,Neutral,Neutral,1.0
+PRD-03650,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03652,Produk / Barang,1,1,Negative,Neutral,0.0
+PRD-03659,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03659,Packaging,1,1,Negative,Negative,1.0
+PRD-03660,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03660,Pengiriman,1,0,Neutral,,
+PRD-03664,Pengiriman,1,1,Neutral,Negative,0.0
+PRD-03679,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03679,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-03679,Packaging,1,1,Neutral,Neutral,1.0
+PRD-03679,Kesesuaian Produk,1,1,Neutral,Neutral,1.0
+PRD-03682,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-03684,Produk / Barang,1,1,Neutral,Negative,0.0
+PRD-03687,Packaging,1,1,Neutral,Negative,0.0
+PRD-03701,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03712,Produk / Barang,1,1,Negative,,
+PRD-03715,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03718,Produk / Barang,0,0,,Negative,
+PRD-03721,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03721,Packaging,1,0,Negative,,
+PRD-03748,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03755,Pengiriman,1,1,Positive,Positive,1.0
+PRD-03755,Packaging,1,1,Negative,Negative,1.0
+PRD-03755,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-03757,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03767,Produk / Barang,1,1,Neutral,Negative,0.0
+PRD-03772,Pengiriman,1,1,Negative,Negative,1.0
+PRD-03805,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-03805,Produk / Barang,1,1,Positive,Neutral,0.0
+PRD-03805,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-03806,Produk / Barang,0,0,,Negative,
+PRD-03806,Kesesuaian Produk,1,0,Negative,,
+PRD-03815,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03819,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03821,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-03828,Produk / Barang,0,0,,Neutral,
+PRD-03828,Packaging,1,1,Neutral,Neutral,1.0
+PRD-03828,Kesesuaian Produk,1,0,Neutral,,
+PRD-03832,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-03832,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03832,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-03832,Packaging,1,1,Neutral,Neutral,1.0
+PRD-03850,Packaging,1,1,Neutral,Neutral,1.0
+PRD-03850,Produk / Barang,1,0,Neutral,,
+PRD-03858,Pengiriman,1,1,Positive,Positive,1.0
+PRD-03860,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03861,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03861,Pengiriman,1,0,Neutral,,
+PRD-03887,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-03887,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-03887,Penjual / Toko,1,1,Neutral,Negative,0.0
+PRD-03902,Pengiriman,1,1,Negative,Negative,1.0
+PRD-03905,Pengiriman,1,1,Neutral,Negative,0.0
+PRD-03940,Packaging,1,1,Neutral,Neutral,1.0
+PRD-03946,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-03946,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03948,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-03948,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-03948,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-03959,Pengiriman,1,1,Negative,Negative,1.0
+PRD-03962,Pengiriman,1,1,Negative,Negative,1.0
+PRD-03963,Packaging,1,1,Neutral,Negative,0.0
+PRD-03966,Produk / Barang,1,1,Neutral,Negative,0.0
+PRD-03997,Packaging,1,1,Negative,Negative,1.0
+PRD-04005,Produk / Barang,1,1,Neutral,Negative,0.0
+PRD-04005,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04010,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04010,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04019,Pengiriman,1,1,Negative,Negative,1.0
+PRD-04019,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04019,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04019,Kesesuaian Produk,1,0,Negative,,
+PRD-04020,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04035,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04049,Packaging,1,1,Neutral,Neutral,1.0
+PRD-04053,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04081,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04081,Produk / Barang,1,0,Negative,,
+PRD-04087,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04091,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04091,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04099,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04106,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04106,Penjual / Toko,1,1,Negative,,
+PRD-04109,Produk / Barang,0,0,,Negative,
+PRD-04109,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-04113,Kesesuaian Produk,1,1,Negative,,
+PRD-04115,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04120,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04131,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04131,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04144,Pengiriman,0,0,,Neutral,
+PRD-04144,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04144,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04166,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04166,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04174,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04174,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04186,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04188,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04212,Produk / Barang,1,1,Positive,Neutral,0.0
+PRD-04212,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-04217,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04219,Produk / Barang,0,0,,Neutral,
+PRD-04219,Kesesuaian Produk,1,1,Neutral,Positive,0.0
+PRD-04221,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04221,Packaging,1,1,Positive,Positive,1.0
+PRD-04221,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-04222,Packaging,1,1,Positive,Positive,1.0
+PRD-04222,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-04226,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04226,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04229,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04229,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04238,Pengiriman,1,1,Positive,Positive,1.0
+PRD-04238,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04245,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04245,Produk / Barang,1,0,Positive,,
+PRD-04258,Produk / Barang,1,1,Negative,,
+PRD-04270,Pengiriman,1,1,Positive,Positive,1.0
+PRD-04270,Packaging,1,1,Positive,Positive,1.0
+PRD-04270,Produk / Barang,1,0,Positive,,
+PRD-04271,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-04271,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04271,Produk / Barang,1,0,Neutral,,
+PRD-04273,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04278,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04288,Pengiriman,1,1,Positive,Positive,1.0
+PRD-04288,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04288,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04297,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-04300,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04304,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04309,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04318,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04319,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-04319,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04320,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-04320,Produk / Barang,1,1,Neutral,Positive,0.0
+PRD-04330,Penjual / Toko,1,1,Positive,,
+PRD-04330,Produk / Barang,1,0,Positive,,
+PRD-04332,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04334,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04334,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-04336,Produk / Barang,1,1,Positive,Neutral,0.0
+PRD-04336,Kesesuaian Produk,1,1,Neutral,Positive,0.0
+PRD-04347,Pengiriman,1,1,Positive,Positive,1.0
+PRD-04353,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04353,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-04354,Produk / Barang,1,1,Positive,Neutral,0.0
+PRD-04354,Kesesuaian Produk,1,1,Neutral,Positive,0.0
+PRD-04361,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04361,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-04363,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-04363,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-04365,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04365,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-04371,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04381,Pengiriman,1,1,Positive,Positive,1.0
+PRD-04381,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04381,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04391,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04391,Kesesuaian Produk,1,1,Neutral,Neutral,1.0
+PRD-04392,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04392,Kesesuaian Produk,1,1,Neutral,Neutral,1.0
+PRD-04395,Produk / Barang,1,1,Positive,Neutral,0.0
+PRD-04398,Produk / Barang,1,1,Positive,Neutral,0.0
+PRD-04412,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-04412,Produk / Barang,1,1,Neutral,Negative,0.0
+PRD-04412,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04413,Packaging,1,0,Negative,,
+PRD-04419,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04419,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-04422,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04424,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04426,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04427,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04442,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04442,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04442,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-04483,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-04488,Packaging,1,1,Negative,,
+PRD-04490,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-04490,Kesesuaian Produk,0,0,,Neutral,
+PRD-04490,Produk / Barang,1,0,Neutral,,
+PRD-04492,Pengiriman,1,1,Neutral,Negative,0.0
+PRD-04499,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04499,Packaging,1,1,Neutral,Neutral,1.0
+PRD-04506,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-04512,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-04517,Pengiriman,1,1,Negative,Negative,1.0
+PRD-04517,Penjual / Toko,1,1,Negative,Negative,1.0
+PRD-04518,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04552,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04563,Produk / Barang,1,1,Positive,Neutral,0.0
+PRD-04563,Kesesuaian Produk,1,1,Negative,,
+PRD-04567,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04582,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04619,Pengiriman,1,1,Negative,Neutral,0.0
+PRD-04619,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04619,Produk / Barang,1,0,Neutral,,
+PRD-04632,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04635,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04647,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04658,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04660,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04667,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04668,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04668,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04698,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04700,Pengiriman,1,1,Positive,Positive,1.0
+PRD-04700,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04700,Penjual / Toko,1,0,Positive,,
+PRD-04703,Packaging,1,1,Positive,Positive,1.0
+PRD-04703,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-04710,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04710,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04710,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-04720,Pengiriman,1,1,Positive,Positive,1.0
+PRD-04720,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04720,Penjual / Toko,1,1,Negative,Positive,0.0
+PRD-04720,Packaging,1,1,Positive,Positive,1.0
+PRD-04729,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-04729,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04729,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04738,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04745,Produk / Barang,1,1,Positive,Neutral,0.0
+PRD-04745,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04749,Pengiriman,1,1,Positive,Positive,1.0
+PRD-04749,Packaging,1,1,Neutral,Neutral,1.0
+PRD-04751,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04751,Packaging,1,1,Positive,Positive,1.0
+PRD-04755,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04767,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-04771,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04774,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04781,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04783,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04787,Pengiriman,1,1,Positive,Positive,1.0
+PRD-04787,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04798,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04802,Pengiriman,1,1,Positive,Positive,1.0
+PRD-04802,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04827,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04832,Pengiriman,1,1,Positive,Positive,1.0
+PRD-04832,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04832,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04833,Pengiriman,1,1,Positive,Positive,1.0
+PRD-04833,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04853,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04858,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04859,Pengiriman,1,1,Positive,Positive,1.0
+PRD-04859,Produk / Barang,0,0,,Positive,
+PRD-04864,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04865,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04867,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04872,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-04872,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04878,Packaging,1,1,Neutral,Neutral,1.0
+PRD-04878,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-04883,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-04883,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04895,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-04900,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04900,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04904,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-04940,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04940,Pengiriman,1,0,Neutral,,
+PRD-04941,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-04941,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04944,Pengiriman,1,1,Negative,Negative,1.0
+PRD-04944,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-04944,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04963,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-04964,Packaging,1,1,Neutral,Negative,0.0
+PRD-04965,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-04978,Packaging,1,1,Negative,Negative,1.0
+PRD-04978,Pengiriman,1,0,Negative,,
+PRD-04979,Pengiriman,1,1,Negative,Negative,1.0
+PRD-04984,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-04984,Packaging,1,1,Negative,Negative,1.0
+PRD-04990,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-05004,Penjual / Toko,1,1,Neutral,Negative,0.0
+PRD-05011,Pengiriman,1,1,Positive,Positive,1.0
+PRD-05011,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-05011,Penjual / Toko,1,1,Negative,Neutral,0.0
+PRD-05011,Packaging,1,1,Neutral,Neutral,1.0
+PRD-05019,Packaging,1,1,Negative,,
+PRD-05023,Pengiriman,1,1,Negative,Negative,1.0
+PRD-05023,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-05033,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-05039,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-05039,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-05049,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-05049,Kesesuaian Produk,1,1,Negative,Negative,1.0
+PRD-05053,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-05057,Produk / Barang,1,1,Negative,Neutral,0.0
+PRD-05057,Packaging,1,1,Negative,,
+PRD-05068,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-05083,Pengiriman,1,1,Positive,Positive,1.0
+PRD-05083,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-05083,Packaging,1,1,Negative,Positive,0.0
+PRD-05094,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-05094,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-05110,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-05110,Kesesuaian Produk,1,1,Negative,,
+PRD-05115,Produk / Barang,1,1,Negative,,
+PRD-05116,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-05119,Pengiriman,0,0,,Neutral,
+PRD-05119,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-05119,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-05131,Pengiriman,1,1,Negative,Negative,1.0
+PRD-05131,Produk / Barang,1,0,Negative,,
+PRD-05138,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-05138,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-05142,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-05143,Pengiriman,1,1,Neutral,Positive,0.0
+PRD-05143,Produk / Barang,1,0,Positive,,
+PRD-05165,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-05169,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-05169,Kesesuaian Produk,1,0,Positive,,
+PRD-05171,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-05197,Pengiriman,1,0,Positive,,
+PRD-05202,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-05202,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-05202,Packaging,1,0,Positive,,
+PRD-05212,Produk / Barang,1,1,Negative,Negative,1.0
+PRD-05212,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-05215,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-05216,Pengiriman,1,1,Positive,Positive,1.0
+PRD-05216,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-05216,Packaging,1,1,Positive,Positive,1.0
+PRD-05240,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-05244,Produk / Barang,1,1,Positive,Neutral,0.0
+PRD-05247,Packaging,1,1,Positive,Positive,1.0
+PRD-05250,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-05267,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-05269,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-05280,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-05285,Packaging,1,1,Positive,Positive,1.0
+PRD-05293,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-05315,Produk / Barang,1,1,Neutral,Neutral,1.0
+PRD-05315,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-05317,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-05319,Pengiriman,1,1,Positive,Positive,1.0
+PRD-05319,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-05319,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-05322,Pengiriman,1,1,Positive,Positive,1.0
+PRD-05322,Packaging,1,0,Positive,,
+PRD-05323,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-05325,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-05326,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-05326,Penjual / Toko,1,1,Neutral,Positive,0.0
+PRD-05327,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-05331,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-05345,Pengiriman,1,1,Neutral,Neutral,1.0
+PRD-05345,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-05348,Penjual / Toko,1,1,Positive,Positive,1.0
+PRD-05348,Kesesuaian Produk,1,1,Neutral,Neutral,1.0
+PRD-05349,Pengiriman,1,1,Positive,Positive,1.0
+PRD-05349,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-05349,Penjual / Toko,1,1,Neutral,Neutral,1.0
+PRD-05349,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-05363,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-05363,Kesesuaian Produk,1,1,Positive,Positive,1.0
+PRD-05367,Packaging,1,1,Positive,Positive,1.0
+PRD-05370,Produk / Barang,0,0,,Positive,
+PRD-05370,Packaging,1,1,Positive,Positive,1.0
+PRD-05371,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-05387,Pengiriman,1,1,Positive,Positive,1.0
+PRD-05387,Produk / Barang,1,1,Positive,Positive,1.0
+PRD-05394,Pengiriman,0,0,,Positive,
+PRD-05394,Produk / Barang,1,1,Neutral,Positive,0.0

@@ -1,0 +1,20 @@
+{
+  "aspect_detection": {
+    "recommended_batch_size": 1,
+    "throughput_items_per_second": 7.019328849575758,
+    "per_item_latency_ms": 142.46376276564376,
+    "selection_note": "Highest measured throughput among successful IndoBERT batch sizes."
+  },
+  "aspect_sentiment": {
+    "recommended_batch_size": 8,
+    "throughput_items_per_second": 3.6632358166423225,
+    "per_item_latency_ms": 272.98269891797133,
+    "selection_note": "Highest measured throughput among successful IndoBERT batch sizes."
+  },
+  "aspect_extraction": {
+    "recommended_batch_size": 8,
+    "throughput_items_per_second": 3.2687425278702236,
+    "per_item_latency_ms": 305.9280415859362,
+    "selection_note": "Highest measured throughput among successful IndoBERT batch sizes."
+  }
+}

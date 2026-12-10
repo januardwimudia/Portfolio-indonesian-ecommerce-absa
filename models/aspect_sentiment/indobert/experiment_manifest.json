@@ -1,0 +1,33 @@
+{
+  "task": "aspect_sentiment",
+  "model_key": "indobert",
+  "checkpoint": "indobenchmark/indobert-base-p1",
+  "task_kind": "single",
+  "label_names": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "data_split_fingerprint": "33b34581d000bbe4cdc4c2fcf7385faa4ffc3f35249584b350f9f88fef8c66c5",
+  "split_manifest_fingerprint": "f46863a7d36ecc64fce4d05197a1589e10d99d74076a1a165115d272ad14cbce",
+  "experiment_config": {
+    "random_state": 42,
+    "test_size": 0.1,
+    "validation_size": 0.1,
+    "max_features": 5000,
+    "max_length": 128,
+    "epochs": 3,
+    "train_batch_size": 16,
+    "eval_batch_size": 32,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "classification_threshold": 0.5
+  },
+  "config_stage": "baseline",
+  "random_state": 42,
+  "dataset_rows": {
+    "train": 9309,
+    "validation": 1305,
+    "test": 1280
+  }
+}

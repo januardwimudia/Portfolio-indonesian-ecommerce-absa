@@ -1,0 +1,4 @@
+task,workload_items,elapsed_seconds,rss_before_mb,rss_after_mb,gpu_peak_vram_mb
+aspect_detection,256,61.515,1669.42,1722.88,
+aspect_sentiment,256,86.242,1722.88,1720.0,
+aspect_extraction,256,99.772,1720.0,1729.0,

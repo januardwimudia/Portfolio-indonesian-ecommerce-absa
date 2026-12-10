@@ -1,0 +1,7 @@
+task,model,model_name,samples,misclassified_samples,error_rate,false_positive_decisions,false_negative_decisions,selected_by_validation
+aspect_detection,tfidf_logistic_regression,TF-IDF + Logistic Regression,792,267,0.3371212121212121,211,116,False
+aspect_detection,indobertweet,IndoBERTweet,792,131,0.16540404040404041,89,52,False
+aspect_detection,indobert,IndoBERT,792,110,0.1388888888888889,86,38,True
+aspect_sentiment,tfidf_logistic_regression,TF-IDF + Logistic Regression,1280,213,0.16640625,53,59,False
+aspect_sentiment,indobertweet,IndoBERTweet,1280,42,0.0328125,17,8,False
+aspect_sentiment,indobert,IndoBERT,1280,19,0.01484375,3,8,True

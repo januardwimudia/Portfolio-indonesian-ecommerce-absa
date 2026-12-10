@@ -1,0 +1,35 @@
+{
+  "task": "aspect_detection",
+  "model_key": "indobert",
+  "checkpoint": "indobenchmark/indobert-base-p1",
+  "task_kind": "multi",
+  "label_names": [
+    "Pengiriman",
+    "Produk / Barang",
+    "Penjual / Toko",
+    "Packaging",
+    "Kesesuaian Produk"
+  ],
+  "data_split_fingerprint": "37a9201e2f52322893bd027df51874eac5242417abc4e023542b6a7bab8425c0",
+  "split_manifest_fingerprint": "f46863a7d36ecc64fce4d05197a1589e10d99d74076a1a165115d272ad14cbce",
+  "experiment_config": {
+    "random_state": 42,
+    "test_size": 0.1,
+    "validation_size": 0.1,
+    "max_features": 5000,
+    "max_length": 128,
+    "epochs": 3,
+    "train_batch_size": 16,
+    "eval_batch_size": 32,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "classification_threshold": 0.5
+  },
+  "config_stage": "baseline",
+  "random_state": 42,
+  "dataset_rows": {
+    "train": 5739,
+    "validation": 792,
+    "test": 792
+  }
+}

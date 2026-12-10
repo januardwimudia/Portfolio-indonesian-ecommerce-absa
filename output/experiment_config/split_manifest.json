@@ -1,0 +1,104 @@
+{
+  "manifest_path": "/content/drive/MyDrive/Colab Notebooks/nlp v2/output/experiment_config/split_manifest.csv",
+  "split_source": "absa_v3_frozen_by_review_id",
+  "grouping_key": "review_id (frozen v3 split); review_group audited for leakage",
+  "proportions": {
+    "train": 0.7837,
+    "validation": 0.1082,
+    "test": 0.1082
+  },
+  "split_methods": {
+    "aspect_detection": "provided_v3_split",
+    "aspect_sentiment": "provided_v3_split"
+  },
+  "aspect_detection_all_zero_exclusions": {
+    "train": {
+      "excluded_all_zero_rows": 0,
+      "supervised_rows": 5739,
+      "total_rows": 5739
+    },
+    "validation": {
+      "excluded_all_zero_rows": 0,
+      "supervised_rows": 792,
+      "total_rows": 792
+    },
+    "test": {
+      "excluded_all_zero_rows": 0,
+      "supervised_rows": 792,
+      "total_rows": 792
+    }
+  },
+  "split_sizes_supervised": {
+    "aspect_detection": {
+      "train": 5739,
+      "validation": 792,
+      "test": 792
+    },
+    "aspect_sentiment": {
+      "train": 9309,
+      "validation": 1305,
+      "test": 1280
+    }
+  },
+  "split_sizes_manifest": {
+    "aspect_detection": {
+      "train": 5739,
+      "validation": 792,
+      "test": 792
+    },
+    "aspect_sentiment": {
+      "train": 9309,
+      "validation": 1305,
+      "test": 1280
+    }
+  },
+  "aspect_detection_label_distribution": {
+    "train": {
+      "Pengiriman": 1540,
+      "Produk / Barang": 1949,
+      "Penjual / Toko": 1471,
+      "Packaging": 1572,
+      "Kesesuaian Produk": 1629
+    },
+    "validation": {
+      "Pengiriman": 192,
+      "Produk / Barang": 423,
+      "Penjual / Toko": 191,
+      "Packaging": 122,
+      "Kesesuaian Produk": 125
+    },
+    "test": {
+      "Pengiriman": 188,
+      "Produk / Barang": 421,
+      "Penjual / Toko": 180,
+      "Packaging": 101,
+      "Kesesuaian Produk": 130
+    }
+  },
+  "aspect_sentiment_label_distribution": {
+    "train": {
+      "Negative": 2818,
+      "Neutral": 3150,
+      "Positive": 3341
+    },
+    "validation": {
+      "Negative": 271,
+      "Neutral": 498,
+      "Positive": 536
+    },
+    "test": {
+      "Negative": 259,
+      "Neutral": 526,
+      "Positive": 495
+    }
+  },
+  "aspect_detection_train_label_variation": {
+    "Pengiriman": 2,
+    "Produk / Barang": 2,
+    "Penjual / Toko": 2,
+    "Packaging": 2,
+    "Kesesuaian Produk": 2
+  },
+  "split_level_warnings": [],
+  "split_manifest_fingerprint": "f46863a7d36ecc64fce4d05197a1589e10d99d74076a1a165115d272ad14cbce"
+}

@@ -1,0 +1,133 @@
+check,passed
+All tasks were split and processed.,True
+All experiments have an identifiable status.,True
+No experiment is left in pending_training.,True
+No experiment was silently skipped.,True
+Artifact exists: aspect_detection/tfidf_logistic_regression (model.joblib).,True
+Artifact reloadable: aspect_detection/tfidf_logistic_regression.,True
+Manifest exists: aspect_detection/tfidf_logistic_regression.,True
+Metadata exists: aspect_detection/tfidf_logistic_regression.,True
+Artifact exists: aspect_detection/indobert (model config).,True
+Tokenizer exists: aspect_detection/indobert.,True
+"Transformer output dimension matches task: aspect_detection/indobert (config.json num_labels=5, expected=5).",True
+Transformer label mappings exist: aspect_detection/indobert.,True
+Transformer id2label order matches task: aspect_detection/indobert.,True
+Transformer label2id mapping matches task: aspect_detection/indobert.,True
+Loaded classifier head size matches task: aspect_detection/indobert.,True
+Manifest exists: aspect_detection/indobert.,True
+Metadata exists: aspect_detection/indobert.,True
+Artifact exists: aspect_detection/indobertweet (model config).,True
+Tokenizer exists: aspect_detection/indobertweet.,True
+"Transformer output dimension matches task: aspect_detection/indobertweet (config.json num_labels=5, expected=5).",True
+Transformer label mappings exist: aspect_detection/indobertweet.,True
+Transformer id2label order matches task: aspect_detection/indobertweet.,True
+Transformer label2id mapping matches task: aspect_detection/indobertweet.,True
+Loaded classifier head size matches task: aspect_detection/indobertweet.,True
+Manifest exists: aspect_detection/indobertweet.,True
+Metadata exists: aspect_detection/indobertweet.,True
+Artifact exists: aspect_sentiment/tfidf_logistic_regression (model.joblib).,True
+Artifact reloadable: aspect_sentiment/tfidf_logistic_regression.,True
+Manifest exists: aspect_sentiment/tfidf_logistic_regression.,True
+Metadata exists: aspect_sentiment/tfidf_logistic_regression.,True
+Artifact exists: aspect_sentiment/indobert (model config).,True
+Tokenizer exists: aspect_sentiment/indobert.,True
+"Transformer output dimension matches task: aspect_sentiment/indobert (config.json num_labels=3, expected=3).",True
+Transformer label mappings exist: aspect_sentiment/indobert.,True
+Transformer id2label order matches task: aspect_sentiment/indobert.,True
+Transformer label2id mapping matches task: aspect_sentiment/indobert.,True
+Loaded classifier head size matches task: aspect_sentiment/indobert.,True
+Manifest exists: aspect_sentiment/indobert.,True
+Metadata exists: aspect_sentiment/indobert.,True
+Artifact exists: aspect_sentiment/indobertweet (model config).,True
+Tokenizer exists: aspect_sentiment/indobertweet.,True
+"Transformer output dimension matches task: aspect_sentiment/indobertweet (config.json num_labels=3, expected=3).",True
+Transformer label mappings exist: aspect_sentiment/indobertweet.,True
+Transformer id2label order matches task: aspect_sentiment/indobertweet.,True
+Transformer label2id mapping matches task: aspect_sentiment/indobertweet.,True
+Loaded classifier head size matches task: aspect_sentiment/indobertweet.,True
+Manifest exists: aspect_sentiment/indobertweet.,True
+Metadata exists: aspect_sentiment/indobertweet.,True
+Metrics file reloadable with full rows: model_comparison_validation.csv.,True
+Metrics file reloadable with full rows: model_comparison_test.csv.,True
+Metrics file reloadable with full rows: validation_vs_test_comparison.csv.,True
+Prediction file reloadable: test_predictions_aspect_detection_tfidf_logistic_regression.csv.,True
+Prediction file reloadable: test_predictions_aspect_detection_indobert.csv.,True
+Prediction file reloadable: test_predictions_aspect_detection_indobertweet.csv.,True
+Prediction file reloadable: test_predictions_aspect_sentiment_tfidf_logistic_regression.csv.,True
+Prediction file reloadable: test_predictions_aspect_sentiment_indobert.csv.,True
+Prediction file reloadable: test_predictions_aspect_sentiment_indobertweet.csv.,True
+Confusion matrix exists: aspect_detection/tfidf_logistic_regression/validation/aspect 0.,True
+Confusion matrix exists: aspect_detection/tfidf_logistic_regression/test/aspect 0.,True
+Confusion matrix exists: aspect_detection/tfidf_logistic_regression/validation/aspect 1.,True
+Confusion matrix exists: aspect_detection/tfidf_logistic_regression/test/aspect 1.,True
+Confusion matrix exists: aspect_detection/tfidf_logistic_regression/validation/aspect 2.,True
+Confusion matrix exists: aspect_detection/tfidf_logistic_regression/test/aspect 2.,True
+Confusion matrix exists: aspect_detection/tfidf_logistic_regression/validation/aspect 3.,True
+Confusion matrix exists: aspect_detection/tfidf_logistic_regression/test/aspect 3.,True
+Confusion matrix exists: aspect_detection/tfidf_logistic_regression/validation/aspect 4.,True
+Confusion matrix exists: aspect_detection/tfidf_logistic_regression/test/aspect 4.,True
+Confusion matrix exists: aspect_detection/indobert/validation/aspect 0.,True
+Confusion matrix exists: aspect_detection/indobert/test/aspect 0.,True
+Confusion matrix exists: aspect_detection/indobert/validation/aspect 1.,True
+Confusion matrix exists: aspect_detection/indobert/test/aspect 1.,True
+Confusion matrix exists: aspect_detection/indobert/validation/aspect 2.,True
+Confusion matrix exists: aspect_detection/indobert/test/aspect 2.,True
+Confusion matrix exists: aspect_detection/indobert/validation/aspect 3.,True
+Confusion matrix exists: aspect_detection/indobert/test/aspect 3.,True
+Confusion matrix exists: aspect_detection/indobert/validation/aspect 4.,True
+Confusion matrix exists: aspect_detection/indobert/test/aspect 4.,True
+Confusion matrix exists: aspect_detection/indobertweet/validation/aspect 0.,True
+Confusion matrix exists: aspect_detection/indobertweet/test/aspect 0.,True
+Confusion matrix exists: aspect_detection/indobertweet/validation/aspect 1.,True
+Confusion matrix exists: aspect_detection/indobertweet/test/aspect 1.,True
+Confusion matrix exists: aspect_detection/indobertweet/validation/aspect 2.,True
+Confusion matrix exists: aspect_detection/indobertweet/test/aspect 2.,True
+Confusion matrix exists: aspect_detection/indobertweet/validation/aspect 3.,True
+Confusion matrix exists: aspect_detection/indobertweet/test/aspect 3.,True
+Confusion matrix exists: aspect_detection/indobertweet/validation/aspect 4.,True
+Confusion matrix exists: aspect_detection/indobertweet/test/aspect 4.,True
+Confusion matrix exists: aspect_sentiment/tfidf_logistic_regression/validation.,True
+Confusion matrix exists: aspect_sentiment/tfidf_logistic_regression/test.,True
+Confusion matrix exists: aspect_sentiment/indobert/validation.,True
+Confusion matrix exists: aspect_sentiment/indobert/test.,True
+Confusion matrix exists: aspect_sentiment/indobertweet/validation.,True
+Confusion matrix exists: aspect_sentiment/indobertweet/test.,True
+Split manifest non-empty: aspect_detection/train.,True
+Manifest supervised count matches split: aspect_detection/train.,True
+Split manifest non-empty: aspect_detection/validation.,True
+Manifest supervised count matches split: aspect_detection/validation.,True
+Split manifest non-empty: aspect_detection/test.,True
+Manifest supervised count matches split: aspect_detection/test.,True
+No review_group leakage train vs validation in aspect_detection.,True
+No review_id leakage train vs validation in aspect_detection.,True
+No review_group leakage train vs test in aspect_detection.,True
+No review_id leakage train vs test in aspect_detection.,True
+No review_group leakage validation vs test in aspect_detection.,True
+No review_id leakage validation vs test in aspect_detection.,True
+Split manifest non-empty: aspect_sentiment/train.,True
+Split manifest non-empty: aspect_sentiment/validation.,True
+Split manifest non-empty: aspect_sentiment/test.,True
+No review_group leakage train vs validation in aspect_sentiment.,True
+No review_id leakage train vs validation in aspect_sentiment.,True
+No review_group leakage train vs test in aspect_sentiment.,True
+No review_id leakage train vs test in aspect_sentiment.,True
+No review_group leakage validation vs test in aspect_sentiment.,True
+No review_id leakage validation vs test in aspect_sentiment.,True
+Selection for aspect_detection is based on validation only.,True
+Selection for aspect_sentiment is based on validation only.,True
+Label mapping consistent: aspect_detection/tfidf_logistic_regression.,True
+Label mapping consistent: aspect_detection/indobert.,True
+Label mapping consistent: aspect_detection/indobertweet.,True
+Label mapping consistent: aspect_sentiment/tfidf_logistic_regression.,True
+Label mapping consistent: aspect_sentiment/indobert.,True
+Label mapping consistent: aspect_sentiment/indobertweet.,True
+"Split manifest retains every aspect-detection row, including all-zero rows.",True
+Manifest supervised aspect-detection row count matches the actual modeling partitions.,True
+Aspect sentiment uses a validated split path.,True
+Aspect-sentiment training set retains both classes.,True
+Aspect-sentiment label distribution is recorded per split.,True
+Per-aspect training label variation is recorded for aspect detection.,True
+Artifact config carries every training-relevant key: aspect_detection/indobert.,True
+Artifact config matches the frozen final config: aspect_detection/indobert.,True
+Artifact config carries every training-relevant key: aspect_sentiment/indobert.,True
+Artifact config matches the frozen final config: aspect_sentiment/indobert.,True

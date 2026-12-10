@@ -1,0 +1,6 @@
+{
+  "best_epoch": 2,
+  "best_validation_metric": 0.914318379102429,
+  "selection_metric": "macro_f1",
+  "final_epoch_used": 3
+}
