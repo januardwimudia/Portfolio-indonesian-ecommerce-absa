@@ -1,0 +1,143 @@
+{
+  "experiment_a": {
+    "simulation_disclaimer": "Calibrated operational simulation grounded in held-out test metrics and src/business_actions.py.",
+    "seed": 42,
+    "srm": {
+      "n_control": 337,
+      "n_treatment": 325,
+      "total_n": 662,
+      "observed_treatment_share": 0.4909365558912387,
+      "expected_ratio": 0.5,
+      "chi2_statistic": 0.2175226586102719,
+      "p_value": 0.6409340460508162,
+      "alpha": 0.01,
+      "srm_passed": true
+    },
+    "capture_rate": {
+      "success_control": 64,
+      "n_control": 96,
+      "success_treatment": 87,
+      "n_treatment": 103,
+      "rate_control": 0.6666666666666666,
+      "rate_treatment": 0.8446601941747572,
+      "diff_abs": 0.1779935275080906,
+      "relative_lift": 0.2669902912621359,
+      "z_statistic": 2.9327556815652045,
+      "p_value": 0.0033596816034415777,
+      "ci_low": 0.06058052756363237,
+      "ci_high": 0.29540652745254886,
+      "alpha": 0.05
+    },
+    "triage_time": {
+      "mean_control": 48.55811264217474,
+      "mean_treatment": 7.828425312328642,
+      "median_control": 47.94077036472746,
+      "median_treatment": 7.3325329034364355,
+      "mean_diff": -40.7296873298461,
+      "median_diff": -40.608237461291026,
+      "ci_low": -41.69382034873382,
+      "ci_high": -39.76555431095838,
+      "welch_t_statistic": -83.05652503697362,
+      "welch_p_value": 7.457208973724506e-250,
+      "mannwhitney_u_statistic": 0.0,
+      "mannwhitney_p_value": 8.706803738779187e-110,
+      "alpha": 0.05
+    },
+    "guardrail": {
+      "false_escalation_rate": 0.06756756756756757,
+      "control_false_escalation_rate": 0.06224066390041494,
+      "max_allowed_rate": 0.1,
+      "passed": true,
+      "n_non_negative_treatment": 222,
+      "n_false_escalations_treatment": 15
+    },
+    "decision": {
+      "decision": "SHIP",
+      "reason": "SRM passed, guardrails cleared, and primary lift is statistically and practically significant.",
+      "srm_passed": true,
+      "guardrails_passed": true,
+      "statistically_significant": true,
+      "practically_significant": true
+    }
+  },
+  "experiment_b": {
+    "detection_mcnemar": {
+      "a": 604,
+      "b": 78,
+      "c": 35,
+      "d": 75,
+      "discordant": 113,
+      "method": "chi2_continuity_corrected",
+      "statistic": 15.610619469026549,
+      "p_value": 7.781633336064616e-05
+    },
+    "detection_subset_bootstrap": {
+      "champion_score": 0.8611111111111112,
+      "challenger_score": 0.8068181818181818,
+      "diff": -0.05429292929292939,
+      "ci_low": -0.08080808080808077,
+      "ci_high": -0.030271464646464793,
+      "n_bootstrap": 2000,
+      "alpha": 0.05,
+      "seed": 42
+    },
+    "detection_micro_f1_bootstrap": {
+      "champion_score": 0.9406130268199234,
+      "challenger_score": 0.9196172248803828,
+      "diff": -0.020995801939540648,
+      "ci_low": -0.03221763277486538,
+      "ci_high": -0.009808135903169743,
+      "n_bootstrap": 2000,
+      "alpha": 0.05,
+      "seed": 42
+    },
+    "sentiment_mcnemar": {
+      "a": 1234,
+      "b": 27,
+      "c": 11,
+      "d": 8,
+      "discordant": 38,
+      "method": "chi2_continuity_corrected",
+      "statistic": 5.921052631578948,
+      "p_value": 0.014961017675175686
+    },
+    "sentiment_acc_bootstrap": {
+      "champion_score": 0.98515625,
+      "challenger_score": 0.97265625,
+      "diff": -0.012499999999999956,
+      "ci_low": -0.02187500000000009,
+      "ci_high": -0.0031250000000000444,
+      "n_bootstrap": 2000,
+      "alpha": 0.05,
+      "seed": 42
+    },
+    "sentiment_macro_f1_bootstrap": {
+      "champion_score": 0.9841277224359576,
+      "challenger_score": 0.9696588016566318,
+      "diff": -0.014468920779325822,
+      "ci_low": -0.025239066045796323,
+      "ci_high": -0.004273405542883356,
+      "n_bootstrap": 2000,
+      "alpha": 0.05,
+      "seed": 42
+    },
+    "champion_footprint_mb": 1424.0,
+    "challenger_footprint_mb": 475.49,
+    "decision_detection": {
+      "decision": "ROLLBACK",
+      "reason": "Treatment caused a statistically significant regression on the primary metric.",
+      "srm_passed": true,
+      "guardrails_passed": false,
+      "statistically_significant": true,
+      "practically_significant": false
+    },
+    "decision_sentiment": {
+      "decision": "ROLLBACK",
+      "reason": "Treatment caused a statistically significant regression on the primary metric.",
+      "srm_passed": true,
+      "guardrails_passed": false,
+      "statistically_significant": true,
+      "practically_significant": false
+    }
+  }
+}

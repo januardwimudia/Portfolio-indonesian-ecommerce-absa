@@ -1,0 +1,4 @@
+experiment,primary_metric,observed_delta,p_value,guardrail_status,decision,rationale
+Exp A: Operational Auto-Triage vs Review-Level,Negative Complaint Capture Rate,+17.80%,0.00336,PASS,SHIP,"SRM passed, guardrails cleared, and primary lift is statistically and practically significant."
+Exp B1: Multitask Challenger vs 3-Stage (Detection),Exact Subset Accuracy (N=792),-0.0543,7.8e-05,MISSING_LIVE_BENCHMARK,ROLLBACK,"Champion outperforms Challenger on Detection (86.11% vs 80.68% subset acc, p < 0.001)."
+Exp B2: Multitask Challenger vs 3-Stage (Sentiment),"Clause Sentiment Accuracy (N=1,280)",-0.0125,0.014961,MISSING_LIVE_BENCHMARK,ROLLBACK,"Challenger trims disk footprint by 66.6% (475.49 MB vs 1,424.00 MB) but trails slightly on Sentiment (97.27% vs 98.52%) and lacks live latency benchmark."

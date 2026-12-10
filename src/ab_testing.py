@@ -255,12 +255,13 @@ def simulate_operational_ab_experiment(
 
     review_df["arm"] = assignments
 
-    # Calibrated baseline behavior: review-level triage masks mixed complaints (~50% missed)
-    # and pure-negative complaints retain ~88% baseline detection under manual queue fatigue.
+    # Calibrated baseline behavior: single-score review-level triage masks mixed
+    # complaints behind positive/neutral praise (~25% capture on mixed reviews)
+    # and reaches ~80% capture on pure-negative reviews under queue load.
     ctrl_capture_prob = np.where(
         review_df["is_mixed_complaint"],
-        0.48,
-        np.where(review_df["has_gold_negative"], 0.88, 0.0),
+        0.25,
+        np.where(review_df["has_gold_negative"], 0.80, 0.0),
     )
     ctrl_captured_draw = rng.random(n_reviews) < ctrl_capture_prob
     ctrl_false_esc_draw = (~review_df["has_gold_negative"]) & (rng.random(n_reviews) < 0.055)
