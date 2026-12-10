@@ -1,0 +1,1281 @@
+review_id,aspect,clause,true_label,pred_label,pred_confidence
+PRD-00001,Produk / Barang,Alhamdulillah berfungsi dengan baik,Positive,Positive,0.9999731779098511
+PRD-00001,Packaging,Packaging aman,Positive,Positive,0.9999747276306152
+PRD-00001,Penjual / Toko,Respon cepat dan ramah,Positive,Positive,0.999955415725708
+PRD-00001,Penjual / Toko,Seller,Neutral,Neutral,0.9999057054519653
+PRD-00001,Pengiriman,dan kurir amanah,Positive,Positive,0.9999768733978271
+PRD-00014,Produk / Barang,Alhamdulillah barang sudah sampai,Neutral,Neutral,0.9997028708457947
+PRD-00014,Produk / Barang,bisa dipakai semoga berfungsi dengan baik,Positive,Positive,0.9998735189437866
+PRD-00014,Produk / Barang,dan awet,Positive,Positive,0.9999736547470093
+PRD-00014,Pengiriman,kurirnya baik smoga rezekinya lancar terus,Positive,Positive,0.9999727010726929
+PRD-00029,Pengiriman,mantap proses pengerjaan dan pengiriman,Positive,Positive,0.9999885559082031
+PRD-00029,Kesesuaian Produk,juga barang sesuai dengan deskripsi,Positive,Positive,0.9999606609344482
+PRD-00034,Penjual / Toko,"Puas banget, seller helpfull",Positive,Positive,0.9999299049377441
+PRD-00034,Penjual / Toko,sangat responsif,Positive,Positive,0.9999203681945801
+PRD-00034,Pengiriman,"dan cepet banget sampai nya, recomended",Neutral,Neutral,0.9928163290023804
+PRD-00045,Penjual / Toko,kecewa penjual ga tanggung jawab komplen berhari� gada solusi,Negative,Negative,0.999972939491272
+PRD-00046,Penjual / Toko,"pas beli nanya dulu tipe untuk macbook pro 13inch M1 yang mana di variasi nya, kata penjualnya yang �new pro 13�",Neutral,Neutral,0.9999462366104126
+PRD-00046,Penjual / Toko,dan penjual pake banyak alesan gamau tanggung jawab,Neutral,Neutral,0.9998573064804077
+PRD-00055,Produk / Barang,"KECEWA, INI TIDAK ORIGINAL",Negative,Negative,0.9999698400497437
+PRD-00090,Produk / Barang,ANJING TERNYATA PALSU INI BARANG BANGSAT2 AWAS KETIPU OI,Negative,Negative,0.9997097849845886
+PRD-00090,Packaging,YANG ASLI ADA SEGEL DISTRIBUTOR NYA,Positive,Positive,0.999954104423523
+PRD-00093,Produk / Barang,barang bosok,Neutral,Neutral,0.9999438524246216
+PRD-00093,Produk / Barang,sekali Pake rusak,Negative,Negative,0.9999666213989258
+PRD-00093,Penjual / Toko,mau claim dijawab berbelit ama adminnya,Neutral,Neutral,0.9999521970748901
+PRD-00100,Pengiriman,tolong pengiriman punya rasa tanggung jawab,Neutral,Neutral,0.9998695850372314
+PRD-00100,Pengiriman,ini paket habis berenang di comberan mana,Neutral,Neutral,0.9999465942382812
+PRD-00100,Produk / Barang,dan gak yakin isinya apakah masih bisa di pakai atau masuk bak sampah,Neutral,Negative,0.557346522808075
+PRD-00103,Produk / Barang,"Barang SAMPAH ini tidak seharusnya dikirimkan ke alamat saya, akan",Neutral,Neutral,0.9996022582054138
+PRD-00103,Penjual / Toko,"Sangat MENGECEWAKAN, admin TIDAK MERESPON SAMA SEKALI CHAT SAYA",Negative,Negative,0.9999046325683594
+PRD-00103,Produk / Barang,"lihat barang yg dikirimkan, ada dead pixel, LALU LAYAR MONITORNYA KEBALIK",Neutral,Neutral,0.9998682737350464
+PRD-00103,Produk / Barang,"catatan buat teman-teman yg ingin beli, monitor ini tidak ada audio/speakernya, kualitas layar juga kurang baik",Negative,Negative,0.9998847246170044
+PRD-00114,Produk / Barang,barang pesan 2 yang dateng 1 bayar harga 2 yg dateng 1 makasih,Neutral,Neutral,0.9999463558197021
+PRD-00114,Produk / Barang,"ga ush dibuktikan ,cek aja pengeluaran barang nya -baru cek pembeli jgn pembeli yang ditanya2 unboxing ga terlalu penting abis2in quota",Neutral,Neutral,0.9999080896377563
+PRD-00149,Produk / Barang,Mantap banget kualitasnya gak usah diragukan lagi,Positive,Positive,0.9999667406082153
+PRD-00159,Packaging,"luar biasa, packing di jamin aman, pakai bubblewrap",Positive,Positive,0.999984860420227
+PRD-00159,Pengiriman,"senin malam cekout, paginya kirim, hari ini rabu sore sampai",Neutral,Neutral,0.9998779296875
+PRD-00170,Produk / Barang,"Produk ini, chip di dalamnya didaur ulang dan dipasang kembali setelah menggiling kata-kata aslinya",Neutral,Neutral,0.9998760223388672
+PRD-00172,Produk / Barang,"isi paket via link aja yg di rekomendasikan aja selalu gagal,via ovo,mandiri sampe BCA aja selalu gagal",Negative,Negative,0.999796450138092
+PRD-00184,Produk / Barang,kalo mau beli produk dbe cari toko laen,Neutral,Neutral,0.9999377727508545
+PRD-00185,Penjual / Toko,"RGB mati dari awal datang , penjual gak respon",Negative,Negative,0.9999442100524902
+PRD-00185,Produk / Barang,barang gak lulus qc sepertinya yg dijual,Neutral,Neutral,0.9998315572738647
+PRD-00193,Pengiriman,tolong di cek sebelum dikirim ya khususnya sd,Neutral,Neutral,0.99996018409729
+PRD-00206,Produk / Barang,Barang sesuai pesanan,Positive,Positive,0.9999898672103882
+PRD-00206,Produk / Barang,kondisi berfungsi dengan baik,Positive,Positive,0.9999488592147827
+PRD-00206,Penjual / Toko,Seller responsif proses kirim cepat,Positive,Positive,0.9999377727508545
+PRD-00228,Produk / Barang,barang bagus,Positive,Positive,0.9999725818634033
+PRD-00228,Produk / Barang,"gak mudah robek, bahan plastik",Negative,Negative,0.9998810291290283
+PRD-00230,Packaging,Packaging aman,Positive,Positive,0.9999731779098511
+PRD-00230,Produk / Barang,Barang berfungsi dengan baik,Positive,Positive,0.9999252557754517
+PRD-00237,Produk / Barang,Mantap nih kartu murah bagus kualitas nya,Positive,Positive,0.9999172687530518
+PRD-00245,Produk / Barang,kok brg rusak dikirim,Negative,Negative,0.9999767541885376
+PRD-00245,Penjual / Toko,di chat lama responnya sampai batas waktu otomatis habis,Negative,Negative,0.9998959302902222
+PRD-00264,Pengiriman,Pengiriman Lama,Negative,Negative,0.9999698400497437
+PRD-00264,Produk / Barang,dan Mainan Gak berfungsi dengan baik,Negative,Negative,0.9959713816642761
+PRD-00268,Produk / Barang,"BArang nya rusak, yah ada harga ada kualitas",Negative,Negative,0.9998507499694824
+PRD-00276,Produk / Barang,barang nya rusak,Negative,Negative,0.9999116659164429
+PRD-00279,Produk / Barang,barang tidak sampai,Negative,Negative,0.9999616146087646
+PRD-00310,Produk / Barang,"GW PESEN APA DIKASIH WARNA APA, GILA NI YG JUAL",Neutral,Neutral,0.9999387264251709
+PRD-00333,Kesesuaian Produk,barang sesuai deskripsi pengiriman cepat,Positive,Positive,0.9999749660491943
+PRD-00348,Kesesuaian Produk,barang yg diterima sesuai gambar,Positive,Positive,0.9999665021896362
+PRD-00362,Packaging,lain kali tolong lah di cek baik baik sebelum di bungkus,Positive,Positive,0.9998883008956909
+PRD-00373,Produk / Barang,Untuk jar bahannya bagus,Positive,Positive,0.9999607801437378
+PRD-00373,Packaging,stick plastik g bisa masuk,Neutral,Neutral,0.9999538660049438
+PRD-00392,Produk / Barang,Kecewa robot nya lemot kyaxnya ini yg kw ny  ga lagi dah blanja disini,Negative,Negative,0.9999136924743652
+PRD-00393,Kesesuaian Produk,"dan deskripsi tertulis Dart Game Besar 17 isi paket : 1 buah papan Dart 17 INCH, kenyataannya",Neutral,Neutral,0.9998365640640259
+PRD-00393,Pengiriman,yg dikirim hanya ukuran 15 (15 INCH),Neutral,Neutral,0.9999616146087646
+PRD-00394,Produk / Barang,barang tidak lengkap,Negative,Negative,0.9999815225601196
+PRD-00394,Pengiriman,"next di cek bner2 dlu sblm kirim, gak cm asal kirim aja",Neutral,Neutral,0.9999409914016724
+PRD-00394,Produk / Barang,suruh kirim kekurangan barangnya gak mau,Neutral,Neutral,0.9997987151145935
+PRD-00424,Kesesuaian Produk,produk ok sesuai gambar,Positive,Positive,0.9998972415924072
+PRD-00439,Kesesuaian Produk,Barang sesuai deskripsi,Positive,Positive,0.9999890327453613
+PRD-00439,Penjual / Toko,seller fast response,Neutral,Neutral,0.9999006986618042
+PRD-00439,Pengiriman,pengiriman aman sampai rumah,Positive,Positive,0.999987006187439
+PRD-00442,Kesesuaian Produk,di foto bonus foto besar,Neutral,Neutral,0.9999178647994995
+PRD-00444,Penjual / Toko,Layanan CS sangat mengecewakan,Negative,Negative,0.9999831914901733
+PRD-00454,Kesesuaian Produk,padahal di deskripsi tertulis 3 jenis,Neutral,Neutral,0.9999345541000366
+PRD-00462,Kesesuaian Produk,"setelah minum jadi mual2, beda rasanya dengan yang biasa",Negative,Negative,0.9999161958694458
+PRD-00469,Pengiriman,"Pesen kopi keluarga 2 botol, yg dikirim cm 1 botol",Neutral,Neutral,0.9999722242355347
+PRD-00469,Penjual / Toko,Penjual dichat tidak ada respon sama sekali,Neutral,Neutral,0.972553551197052
+PRD-00469,Penjual / Toko,Sangat mengecewakan penjualnya,Negative,Negative,0.9999814033508301
+PRD-00470,Kesesuaian Produk,"mon maap, pemesanan ke-2 ini rasanya beda dg pemesanan pertama yg luar biasa enaknya",Negative,Negative,0.9999542236328125
+PRD-00470,Produk / Barang,lagipula pada pemesanan ini saya menemukan rambut di dalam kopinya :( mohon dijaga kualitas dan rasanya meski bnyk pesanan ya,Neutral,Neutral,0.9995761513710022
+PRD-00474,Produk / Barang,Sy terima package makanannya sudah rusak dan terbuka,Negative,Negative,0.9999687671661377
+PRD-00483,Pengiriman,"Beli cashew dikirim Almond ,, beli 2 dikirim cm 1 ,, gak berkah dagangan mu",Neutral,Neutral,0.9999408721923828
+PRD-00505,Penjual / Toko,Parah respon nya Butuh 4 hr sejak order baru dikirim Granola nya jg ancur semua,Negative,Negative,0.9998725652694702
+PRD-00510,Produk / Barang,"Dapet yang berjamur gini padaha expnya masih lama, TOLONG DONG DI PERHATIIN PRODUKNYA",Negative,Negative,0.9999113082885742
+PRD-00518,Kesesuaian Produk,MUNGKIN ORANG BEDA BEDA YAH SOAL RASA,Negative,Negative,0.9997490048408508
+PRD-00536,Penjual / Toko,Luar biasa respon dan pengirimannya,Neutral,Neutral,0.9985206723213196
+PRD-00536,Pengiriman,"Siang pesan, malam tiba",Neutral,Neutral,0.9998915195465088
+PRD-00544,Pengiriman,"Ini pembelian ke 5 krupuknya mantap, pengirimannya cepat",Positive,Positive,0.9999700784683228
+PRD-00544,Produk / Barang,dan tidak ada yang rusak,Negative,Negative,0.9995474219322205
+PRD-00544,Pengiriman,Terima kasih kepada penjual dan kurir sicepat,Neutral,Neutral,0.9999505281448364
+PRD-00552,Pengiriman,pengiriman cepat,Positive,Positive,0.9999709129333496
+PRD-00562,Produk / Barang,barang tidak diterima,Neutral,Neutral,0.9988260865211487
+PRD-00563,Kesesuaian Produk,yang dateng sangat-sangat beda dengan yang di foto,Negative,Negative,0.9999597072601318
+PRD-00568,Produk / Barang,Pisang kecil isinya sedikit nyeesel,Neutral,Neutral,0.9999052286148071
+PRD-00573,Kesesuaian Produk,Pesan yg varian 20pcs,Neutral,Neutral,0.9999754428863525
+PRD-00573,Pengiriman,tp cuma dikirim 10pcs,Neutral,Neutral,0.9999315738677979
+PRD-00574,Penjual / Toko,pelayanan buruk,Negative,Negative,0.9999802112579346
+PRD-00574,Produk / Barang,barang yang dikirim tidak enak,Neutral,Neutral,0.9704382419586182
+PRD-00584,Pengiriman,"Pengiriman lambat, seminggu baru sampai",Negative,Negative,0.9999749660491943
+PRD-00588,Produk / Barang,"sampe sekarang barang blm sampe,halu express blgnya sudah mau tanggung jwb dg membayar ke tokopedia",Neutral,Neutral,0.9999470710754395
+PRD-00621,Kesesuaian Produk,barang sesuai deskripsi pengiriman cepat seller responship,Positive,Positive,0.9999841451644897
+PRD-00621,Penjual / Toko,dan ramahterimakasih seller dan tokopedia,Neutral,Positive,0.9999027252197266
+PRD-00622,Produk / Barang,produk sesuai,Positive,Positive,0.9999927282333374
+PRD-00622,Pengiriman,pengiriman cepat,Positive,Positive,0.9999812841415405
+PRD-00624,Produk / Barang,terima kasih banyak produk bagus selalu,Positive,Positive,0.9999297857284546
+PRD-00649,Packaging,Kemasan luar kertas sobek besar,Neutral,Neutral,0.9996988773345947
+PRD-00649,Packaging,"Kelihatannya seperti karena basah, krn ada bagian ujung kertas yg melengkung",Neutral,Neutral,0.9998377561569214
+PRD-00649,Packaging,Padahal pengiriman d pack dgn bubble wrap,Neutral,Neutral,0.9999713897705078
+PRD-00691,Produk / Barang,barangnya tidak ada di kemasan,Neutral,Neutral,0.9999480247497559
+PRD-00700,Produk / Barang,Minta warna putih dikasih hijau,Neutral,Neutral,0.9999186992645264
+PRD-00700,Penjual / Toko,Seller banyak alasan babibu,Neutral,Neutral,0.9992276430130005
+PRD-00701,Produk / Barang,BARANG PECAH DIKIRIM,Negative,Negative,0.999864935874939
+PRD-00717,Pengiriman,ga dikirim payah,Neutral,Neutral,0.999961256980896
+PRD-00737,Produk / Barang,PRODUK BAGUS,Positive,Positive,0.9999786615371704
+PRD-00737,Penjual / Toko,"PROSES SANGAT CEPAT, PENJUAL RAMAH DAN DESAIN BAGUS, KAMI AKAN PESAN LAGI",Positive,Positive,0.9999587535858154
+PRD-00741,Penjual / Toko,mantaaaaaaaaapppppp pelayanan cepat pengirimannya,Positive,Positive,0.9999569654464722
+PRD-00744,Pengiriman,pengirimannya lumayan cepat,Neutral,Neutral,0.9998594522476196
+PRD-00744,Produk / Barang,"warna cutternya sangattt cantik dan ukurannya mungil, jadi bisa dibawa kemana aja",Neutral,Neutral,0.9995846152305603
+PRD-00755,Produk / Barang,Produknya bagus n sesuai dgn pesanan sya,Positive,Positive,0.9999773502349854
+PRD-00755,Penjual / Toko,seller mantul makasih skss selalu,Positive,Positive,0.9993364214897156
+PRD-00760,Penjual / Toko,toko langganan,Neutral,Neutral,0.9999501705169678
+PRD-00760,Pengiriman,karena pengiriman sangat cepat,Positive,Positive,0.9999176263809204
+PRD-00768,Pengiriman,Dikirim 6 biru,Neutral,Neutral,0.9999516010284424
+PRD-00768,Penjual / Toko,"Ditanya, tidak ada respons sama sekali",Neutral,Neutral,0.9998185038566589
+PRD-00778,Pengiriman,Sampai rumah,Neutral,Neutral,0.9996528625488281
+PRD-00778,Packaging,pas bungkus paket dibuka semua bungkus kertas sudah terbuka,Neutral,Neutral,0.9999313354492188
+PRD-00778,Produk / Barang,kertas2 banyak yg rusak dan kotor,Negative,Negative,0.9999605417251587
+PRD-00798,Produk / Barang,"barang pecah, dikotak tidak diberi himbauan barang mudah pecah",Negative,Negative,0.9995806813240051
+PRD-00800,Pengiriman,Pengiriman lambat,Negative,Negative,0.9999842643737793
+PRD-00800,Produk / Barang,"pas dateng barang juga sudah sobek, debuan",Neutral,Neutral,0.9972797632217407
+PRD-00804,Produk / Barang,Kabel Listrik Panjang,Neutral,Neutral,0.9999217987060547
+PRD-00805,Pengiriman,Brg diterima dlm keadaan baik,Positive,Positive,0.9999760389328003
+PRD-00805,Kesesuaian Produk,"Belom dicoba, mudah2an sesuai harapan",Positive,Positive,0.99996018409729
+PRD-00808,Kesesuaian Produk,Berfungsi sesuai deskripsi,Positive,Positive,0.9998288154602051
+PRD-00815,Produk / Barang,"sudah saya terima barangnya gan, makasi",Neutral,Neutral,0.9999616146087646
+PRD-00820,Kesesuaian Produk,sesuai dengan gambar dan ok,Positive,Positive,0.9999433755874634
+PRD-00821,Produk / Barang,Lampunya terang,Neutral,Neutral,0.999919056892395
+PRD-00821,Produk / Barang,Pancaran cahaya lampu yg baik,Positive,Positive,0.9999500513076782
+PRD-00821,Produk / Barang,Produk original,Positive,Positive,0.9999767541885376
+PRD-00830,Produk / Barang,Produk original,Positive,Positive,0.9999712705612183
+PRD-00847,Packaging,Kecewa deh beli helm sudah pakai bubble wrap,Negative,Negative,0.9999830722808838
+PRD-00847,Pengiriman,Berarti bukan lecet dari pengiriman,Positive,Negative,0.9981887936592102
+PRD-00847,Penjual / Toko,Tanggapan penjual juga tidak baik,Negative,Negative,0.9999792575836182
+PRD-00849,Produk / Barang,barang tidak sesuai,Negative,Negative,0.9999872446060181
+PRD-00849,Pengiriman,dikirim yang lebih murah selisih harga barang tidak dapat direfund,Positive,Positive,0.9991618394851685
+PRD-00849,Produk / Barang,barang lecet,Negative,Negative,0.9999456405639648
+PRD-00855,Penjual / Toko,"luar biasa kecewa untuk ke 2 kalinya, emang susah dah cari penjual yang jujur",Negative,Negative,0.9999206066131592
+PRD-00892,Produk / Barang,BARANG RUSAK DIKIRIM,Negative,Negative,0.9999483823776245
+PRD-00910,Kesesuaian Produk,Deskripsi,Neutral,Neutral,0.9999568462371826
+PRD-00910,Kesesuaian Produk,dan gambar warna hitam,Neutral,Neutral,0.9999092817306519
+PRD-00910,Produk / Barang,tetapi barangnya yg sampai warna biru,Neutral,Neutral,0.9994403719902039
+PRD-00910,Kesesuaian Produk,GA SESUAI BANGET,Negative,Negative,0.9999810457229614
+PRD-00919,Pengiriman,tapi yg dikirim gak sesuai,Negative,Negative,0.9999784231185913
+PRD-00919,Kesesuaian Produk,coba donk klo dagang online yg sesuai pembeli,Positive,Positive,0.9999717473983765
+PRD-00923,Pengiriman,"Pengiriman cepet banget, bahan",Neutral,Neutral,0.9999688863754272
+PRD-00923,Produk / Barang,dan kualitas bagus banget,Positive,Positive,0.9999793767929077
+PRD-00930,Kesesuaian Produk,Barang sesuai dengan deskripsi,Positive,Positive,0.9999476671218872
+PRD-00943,Produk / Barang,Produk original,Positive,Positive,0.9999772310256958
+PRD-00943,Produk / Barang,Kualitas bahan sangat baik,Positive,Positive,0.9999611377716064
+PRD-00943,Produk / Barang,Berfungsi dengan baik,Positive,Positive,0.9999498128890991
+PRD-00964,Produk / Barang,barang gak dikirim,Neutral,Neutral,0.9999809265136719
+PRD-00967,Penjual / Toko,Seller nya slow response ketika ada masalah produk,Neutral,Neutral,0.9998667240142822
+PRD-00967,Pengiriman,Saya beli helm ga dicek QC terlebih dahulu sblm dikirim,Neutral,Neutral,0.9999380111694336
+PRD-00967,Produk / Barang,Barang akhirnya diretur,Neutral,Neutral,0.9999368190765381
+PRD-00967,Pengiriman,Setelah sampai ga direspon2 lagi,Neutral,Neutral,0.9998512268066406
+PRD-00967,Penjual / Toko,Jadi mending lebih baik batal dimana solusi awal saya adalah retur refund dan disini ga ada itikad baik seller,Positive,Positive,0.9994412064552307
+PRD-00967,Penjual / Toko,Udah lapor cs pun CS terpaku sistem dan pas udah koar2 baru tuh CS hubungin seller,Neutral,Neutral,0.9998306035995483
+PRD-00967,Penjual / Toko,CS toped empatinya pun msh buruk,Negative,Negative,0.9999603033065796
+PRD-00967,Penjual / Toko,Beberapa jam menuju transaksi mau batal baru dibatalin ini seller,Neutral,Neutral,0.9999052286148071
+PRD-00971,Kesesuaian Produk,"Gak sesuai gambar, sudah benyek",Negative,Negative,0.9999799728393555
+PRD-00971,Packaging,kemasan plastiknya polos gk ada print 3mnya sesuai gambar,Positive,Positive,0.9995287656784058
+PRD-00980,Produk / Barang,lampunya mati sialan,Negative,Negative,0.9996115565299988
+PRD-00983,Kesesuaian Produk,Ga sesuai Datang cahaya putih,Negative,Negative,0.9999772310256958
+PRD-00987,Pengiriman,Baranh tidak dikirim,Neutral,Neutral,0.9988177418708801
+PRD-00997,Produk / Barang,Wangi nya sma skali gak enak,Positive,Positive,0.8907570242881775
+PRD-00997,Produk / Barang,"kaya barang udh kadaluarsa, di pake di mobil gak nympe 1 hari",Neutral,Neutral,0.986412525177002
+PRD-01001,Produk / Barang,produk oke,Neutral,Neutral,0.9999679327011108
+PRD-01001,Kesesuaian Produk,sesuai dengan foto dan keterangan,Positive,Positive,0.9999769926071167
+PRD-01006,Penjual / Toko,respon cepat,Positive,Positive,0.9999717473983765
+PRD-01006,Pengiriman,pengiriman cepat,Positive,Positive,0.9999786615371704
+PRD-01006,Produk / Barang,produk bagus,Positive,Positive,0.9999837875366211
+PRD-01022,Produk / Barang,barang cepat sampai dlm keadaan baik,Positive,Positive,0.9999635219573975
+PRD-01032,Packaging,Packing aman banget dilapisi bubble wrap yang sangat tebal juga dus yang tebal,Positive,Positive,0.9995189905166626
+PRD-01036,Penjual / Toko,Seller komunikatif,Neutral,Neutral,0.9999560117721558
+PRD-01036,Produk / Barang,produk Bahannya bagus,Positive,Positive,0.9999817609786987
+PRD-01036,Produk / Barang,warnanya jg keren,Positive,Positive,0.999954104423523
+PRD-01036,Pengiriman,"pengiriman tepat waktu, instalasi mudah",Positive,Positive,0.9999809265136719
+PRD-01036,Packaging,Packaging sangat aman box dan dikasih buble wrap,Positive,Positive,0.9999628067016602
+PRD-01040,Produk / Barang,produknya bagus,Positive,Positive,0.9999772310256958
+PRD-01040,Kesesuaian Produk,sesuai dengan harapan,Positive,Positive,0.9999849796295166
+PRD-01052,Produk / Barang,pas pesan lupa cantumkan warna,Neutral,Neutral,0.999975323677063
+PRD-01052,Penjual / Toko,lgs chat ke penjual nya request warna seblm di kirim,Neutral,Neutral,0.9998711347579956
+PRD-01052,Penjual / Toko,"chat cuma di baca, ga di respon",Neutral,Neutral,0.9997958540916443
+PRD-01052,Pengiriman,kirim ikan nya warna putih polos,Neutral,Neutral,0.9998480081558228
+PRD-01052,Pengiriman,"kecewa belanja disini, udah mahal, malah kirim yg jarang org mau",Negative,Negative,0.9999779462814331
+PRD-01065,Produk / Barang,"maaf saya kasih bintang 1 karena penilaian saya tergantung efektifitas produk yg saya beli ,ini gada efek sama sekali udh smpe hbis saya pakainya",Neutral,Neutral,0.9989954829216003
+PRD-01073,Produk / Barang,tapi packingan nya rusak,Negative,Negative,0.9999567270278931
+PRD-01073,Produk / Barang,ga mungkin banget kalau ini pecah dijalan,Negative,Negative,0.9999552965164185
+PRD-01091,Pengiriman,Proses dari pembelian ke pengiriman lamaaaaaaaaaaa,Neutral,Neutral,0.9999513626098633
+PRD-01091,Penjual / Toko,admin gak sopan,Negative,Negative,0.9999498128890991
+PRD-01091,Penjual / Toko,slow respon,Negative,Negative,0.9999474287033081
+PRD-01091,Penjual / Toko,ANCUR PARAH NIHH TOKO,Negative,Negative,0.9999556541442871
+PRD-01100,Penjual / Toko,penjual gk respon bgt parah,Negative,Negative,0.9998989105224609
+PRD-01125,Penjual / Toko,Pelayanan cpt,Neutral,Neutral,0.9999438524246216
+PRD-01125,Packaging,packing rapi,Positive,Positive,0.9999786615371704
+PRD-01125,Penjual / Toko,pokokny toko ini the best deh,Neutral,Neutral,0.9999406337738037
+PRD-01126,Pengiriman,pengiriman rapih & cepat,Positive,Positive,0.9999827146530151
+PRD-01140,Produk / Barang,"pembelian kedua, puas dengan barangnya",Positive,Positive,0.9999728202819824
+PRD-01140,Produk / Barang,produk all in one,Neutral,Neutral,0.9999443292617798
+PRD-01140,Produk / Barang,"suka sekali dengan produk ini, recommended untuk anabul",Positive,Positive,0.999935507774353
+PRD-01143,Packaging,"woooowww kereenn langsung dipakai untuk anabul, bulunya langsung bersih dan bagus, packingnya sangat bagus dan aman, terima kasih",Positive,Positive,0.999836802482605
+PRD-01148,Produk / Barang,Produk top markotop bangeet deh,Positive,Positive,0.999679684638977
+PRD-01148,Penjual / Toko,"selalu ada promo, ikan sehat dan cantik cantik dan delivery cepat sekali dan seller recommended banget",Positive,Positive,0.9999358654022217
+PRD-01150,Pengiriman,pengiriman express,Neutral,Neutral,0.9999219179153442
+PRD-01169,Produk / Barang,"barang ada yg gk sampe , ud complain juga , tetep aja , rugi belanja disini",Neutral,Neutral,0.9975916147232056
+PRD-01182,Penjual / Toko,respon lama,Negative,Negative,0.999937891960144
+PRD-01197,Penjual / Toko,tidak dikrm2 eksp dan toko gak bertanggung jawab,Neutral,Neutral,0.9991970658302307
+PRD-01207,Packaging,"kemasan ok, aman bgt",Positive,Positive,0.99996018409729
+PRD-01207,Produk / Barang,isi sangat banyak,Neutral,Neutral,0.999913215637207
+PRD-01207,Produk / Barang,produknya nyaman dipakai,Positive,Positive,0.9999759197235107
+PRD-01211,Produk / Barang,barang sudah sampai,Neutral,Neutral,0.9998137354850769
+PRD-01211,Penjual / Toko,"dipacking dengan aman dan dpt hrga promo lg, thanks seller",Positive,Positive,0.9999736547470093
+PRD-01215,Packaging,packing rapi,Positive,Positive,0.9999889135360718
+PRD-01215,Pengiriman,"dan aman, pengiriman cepat",Positive,Positive,0.9999897480010986
+PRD-01215,Produk / Barang,produk sesuai pesanan,Positive,Positive,0.9999940395355225
+PRD-01231,Kesesuaian Produk,barang sesuai gambar,Positive,Positive,0.9999839067459106
+PRD-01231,Produk / Barang,"dan original,penjual responsif,barang cepat sampai",Positive,Positive,0.9999622106552124
+PRD-01238,Produk / Barang,produk asli original,Positive,Positive,0.9999735355377197
+PRD-01260,Penjual / Toko,"Kesalahan Informasi dr penjual krn tdnya mau tuker gel ke yg cair, saya tanya apa bisa tukar order dijawab bisa",Neutral,Neutral,0.9995726943016052
+PRD-01260,Penjual / Toko,tp ternyata tidak bisa krn bisa atau tidaknya tergantung toko cabang bukan keputusan penjual,Negative,Negative,0.7170615792274475
+PRD-01262,Pengiriman,ang di kota tangerang pengiriman tidak lengkap,Negative,Negative,0.9999873638153076
+PRD-01262,Produk / Barang,ud gt barang yg satu ny rusak,Negative,Negative,0.9999438524246216
+PRD-01262,Produk / Barang,barang beginian ternyata harus video unboxing jg,Neutral,Neutral,0.9999525547027588
+PRD-01263,Produk / Barang,"Kecewa sekali dengan kualitas botolnya, baru 2x semprot langsung copot seperti itu",Negative,Negative,0.9999688863754272
+PRD-01263,Produk / Barang,Terpaksa saya pindahkan isinya ke botol eceran,Neutral,Neutral,0.9999567270278931
+PRD-01263,Produk / Barang,Sayang sekali padahal wanginya enak,Neutral,Neutral,0.9607810378074646
+PRD-01272,Produk / Barang,Barang sdh smp,Neutral,Neutral,0.999967098236084
+PRD-01272,Pengiriman,udah gitu kurirnya ngaco,Neutral,Neutral,0.9999656677246094
+PRD-01272,Pengiriman,barang blm diterima direport udh diterima,Neutral,Neutral,0.9999557733535767
+PRD-01272,Pengiriman,Bkn nya klo ada tulisan Bebas Ongkir Ekstra itu hrsnya dpt pc Blackpink,Neutral,Neutral,0.9998747110366821
+PRD-01272,Pengiriman,"Krn yg sblm2nya sy belanja di store lain, yg ada tulisan Bebas Ongkir Ekstra, pasti dpt pc Blackpink",Neutral,Neutral,0.9995341300964355
+PRD-01280,Produk / Barang,tapi wanginya gak konsisten,Neutral,Neutral,0.9923112988471985
+PRD-01280,Kesesuaian Produk,beda sama yg sebelumnya terus kemasan jga keliatan kayak luntur gitu tulisannya,Negative,Negative,0.9999666213989258
+PRD-01284,Penjual / Toko,"parah banget sih responnya, komplain barang kurang",Negative,Negative,0.9999394416809082
+PRD-01284,Penjual / Toko,"disuruh via wa, sudah wa disuruh lagi lewat marketplace, ampun dah, sejelek ini pelayanan sekelas OFFICIAL UNILEVER",Neutral,Neutral,0.9998677968978882
+PRD-01289,Penjual / Toko,Kayak *** pelayanannya,Neutral,Neutral,0.9999107122421265
+PRD-01290,Pengiriman,Pihak Ekspedisi antaraja payah lama sekali,Negative,Negative,0.9999769926071167
+PRD-01294,Produk / Barang,BOCOR,Negative,Negative,0.9999700784683228
+PRD-01299,Kesesuaian Produk,Sudah Harganya tidak sesuai,Negative,Negative,0.9999728202819824
+PRD-01306,Produk / Barang,"Wax apaan ini, bau gula merah versi encer dan manis",Negative,Negative,0.9996464252471924
+PRD-01306,Kesesuaian Produk,"Tidak bfungsi sesuai deskripsi, komplain di diemin",Positive,Positive,0.9996065497398376
+PRD-01308,Produk / Barang,produk ga guna,Neutral,Neutral,0.9999350309371948
+PRD-01308,Produk / Barang,ga berfungsi seperti waxing lain pada umumnya,Neutral,Neutral,0.9935733675956726
+PRD-01312,Penjual / Toko,SELLER TIDAK RAMAH,Negative,Negative,0.9999657869338989
+PRD-01338,Packaging,Bagusss ngga pernah mengecewakan packingnya aman banget,Positive,Positive,0.9963145852088928
+PRD-01338,Packaging,Kemasan bar sekarang,Neutral,Neutral,0.9999209642410278
+PRD-01358,Pengiriman,"Baru co beberapa jam kemudian udah dipacking, pengiriman super cepet",Neutral,Neutral,0.9998958110809326
+PRD-01358,Produk / Barang,dan yang penting produk aman ga ada yang tumpah,Positive,Positive,0.9999583959579468
+PRD-01364,Pengiriman,lama banget sampainya,Negative,Negative,0.9999841451644897
+PRD-01364,Pengiriman,seminggu lebih sampainya,Neutral,Neutral,0.9997697472572327
+PRD-01367,Produk / Barang,Ketahuan nya setelah dibongkar dan diberesin masuk ke kotak,Neutral,Neutral,0.9999626874923706
+PRD-01367,Packaging,ada satu kemasan 5 yg isinya cuma 4,Neutral,Neutral,0.9998725652694702
+PRD-01387,Produk / Barang,catatan: saya beli produk ini karna hadiahnya penting: hal yang perlu diperhatikan jika mengadakan hadiah/promo mesti transparan apakah hadiahnya atau tidak,Neutral,Neutral,0.9996078610420227
+PRD-01387,Penjual / Toko,"apa lagi yang sangat disayangkan akun oficial store, dari pihak toko pedia juga mesti meninjau, apakah promosi ini transparan atau menjebak semoga tidak lagi yang kecewa seperti saya",Negative,Negative,0.9988976716995239
+PRD-01410,Produk / Barang,Barang ori,Positive,Positive,0.9999353885650635
+PRD-01410,Penjual / Toko,"harga murah, seller fast response",Positive,Positive,0.9999675750732422
+PRD-01410,Penjual / Toko,ramah,Positive,Positive,0.9999399185180664
+PRD-01410,Produk / Barang,dan barang cepat sampai,Positive,Positive,0.9999691247940063
+PRD-01426,Packaging,packing nya rapi,Positive,Positive,0.999983549118042
+PRD-01429,Kesesuaian Produk,"mantab, lilinya sesuai makasih ya",Positive,Positive,0.9998986721038818
+PRD-01445,Penjual / Toko,brg yg diterima tidak sama dgn yg di etalase toko,Neutral,Neutral,0.999733030796051
+PRD-01445,Produk / Barang,tipis seperti kotak nasi padang,Negative,Negative,0.9999841451644897
+PRD-01445,Pengiriman,pdhl dikira tebal krn utk kirim kado ke luar kota,Positive,Positive,0.9993467926979065
+PRD-01449,Packaging,kardus gak dikirim,Neutral,Neutral,0.9999828338623047
+PRD-01449,Packaging,jadi hanya di packing pake plastik doank,Neutral,Neutral,0.9999518394470215
+PRD-01478,Produk / Barang,barang yang di gambar itu sudah saya bereskan ulang,Neutral,Neutral,0.9999499320983887
+PRD-01478,Penjual / Toko,tapi tetep ada rasa kecewa karna penjual lagi� tidak menginformasikan ketersediaan barang,Negative,Negative,0.9999574422836304
+PRD-01482,Packaging,packing tidak rapih,Negative,Negative,0.9999796152114868
+PRD-01482,Packaging,"balon foil kusut, tidak dilipat, hanya dikuntal-kuntal dimasukkan kedalam plastik",Neutral,Negative,0.9996477365493774
+PRD-01482,Penjual / Toko,padahal dari awal chat saya udah bilang buat dijual lg,Neutral,Neutral,0.9999566078186035
+PRD-01484,Pengiriman,Pengiriman lama,Negative,Negative,0.9999690055847168
+PRD-01484,Packaging,dan tidak ada cara perakitan box yang susah,Neutral,Neutral,0.9963642954826355
+PRD-01491,Packaging,kardus bekas dijual,Neutral,Neutral,0.999813973903656
+PRD-01491,Produk / Barang,itupun masih rusak susu nya,Negative,Negative,0.9998914003372192
+PRD-01499,Pengiriman,Malah gak di kirim yg ini,Neutral,Neutral,0.9999433755874634
+PRD-01502,Produk / Barang,Udah beli banyak ada 1 yg rusak mau tukar ga bisa pake belibet aturan cape deh,Negative,Negative,0.9998990297317505
+PRD-01516,Penjual / Toko,PELAYANAN TERBURUK SELAMA BELANJA DI TOKOPEDIA,Neutral,Neutral,0.8957964777946472
+PRD-01516,Pengiriman,PENGIRIMAN LAMA SEKALI,Negative,Negative,0.9999711513519287
+PRD-01516,Produk / Barang,barang baru tiba tgl 6 Agustus,Neutral,Neutral,0.9993771910667419
+PRD-01516,Pengiriman,sedangkan estimasi barang tiba itu tgl 2 Agustus,Neutral,Neutral,0.9998944997787476
+PRD-01516,Penjual / Toko,itupun dikonfirmasi dan diproses karena saya tanya 2x ke CS,Neutral,Neutral,0.9998823404312134
+PRD-01516,Penjual / Toko,Pagi ini saya complaint ke CS kalau mereka tidak telat konfirmasi,Positive,Positive,0.9943326711654663
+PRD-01516,Pengiriman,proses dan kirim pasti order saya jg ngga akan telat,Negative,Negative,0.9980214834213257
+PRD-01516,Pengiriman,yg ada saya disuruh cek resi,Neutral,Neutral,0.9998852014541626
+PRD-01516,Penjual / Toko,Saya baca review �toko official� ini dan hampir semua yg kasih bad review karena masalah yang sama dengan saya,Neutral,Neutral,0.9997970461845398
+PRD-01516,Penjual / Toko,Tolong ya kepada manajemen �toko official deli stationary� benahin operasionalnya dan di training lagi CS nya biar lebih pinter lagi menanggapi customer,Neutral,Neutral,0.9995467066764832
+PRD-01516,Penjual / Toko,Ngga usah pake embel2 �toko official� kalo pelayanannya merugikan customer,Neutral,Neutral,0.9177800416946411
+PRD-01522,Pengiriman,"bagus banget, pengiriman cepat",Positive,Positive,0.9999740123748779
+PRD-01522,Penjual / Toko,"seller ramah, tooop",Positive,Positive,0.9999299049377441
+PRD-01537,Produk / Barang,tp resiko pecah,Negative,Negative,0.9996304512023926
+PRD-01565,Penjual / Toko,Untuk toko berstatus OFFICIAL STORE toko ini tidak profesional,Neutral,Neutral,0.997977077960968
+PRD-01565,Produk / Barang,saya chatt ketersediaan barang tanggal 10 desember jam 2 pagi,Neutral,Neutral,0.9998230338096619
+PRD-01565,Penjual / Toko,dan di jawab oleh admin barang ready jam 8 pagi,Neutral,Neutral,0.9997932314872742
+PRD-01565,Penjual / Toko,seketika saya Toko anda tidak akan melayani buyer yang memberi rating jelek sementara toko anda sendiri tidak proferional,Negative,Negative,0.9998738765716553
+PRD-01565,Pengiriman,ternyata sampai sore barang tidak di kirim,Neutral,Neutral,0.999038577079773
+PRD-01565,Produk / Barang,dan baru tanggal 11 desember jam 10 siang di info kalau barang kosong,Neutral,Neutral,0.9996718168258667
+PRD-01565,Pengiriman,order saya baru di kirim tanggal 12 desember,Neutral,Neutral,0.9999136924743652
+PRD-01565,Packaging,anda menyarankan order packing tambahan demi keamanan saat pengiriman,Neutral,Neutral,0.9997007846832275
+PRD-01565,Packaging,padhal di toko lain tanpa ada biaya tambahan packing sudah menggunakan kardus itupun harganya barangnya lebih murah,Positive,Positive,0.9996706247329712
+PRD-01565,Penjual / Toko,sebagai buyer saya cukup sekali ini saja transaksi di toko ini,Neutral,Neutral,0.9998107552528381
+PRD-01569,Penjual / Toko,"Admin toko ini tdk punya sopan santun, bukannya cari solusi msalah, ini malah emosional dan hina pembeli",Positive,Neutral,0.7509129047393799
+PRD-01573,Pengiriman,tp ga bilang yang jujur kalo paket belum dipick up malah bilangnya sudah berangkat,Neutral,Neutral,0.9998687505722046
+PRD-01576,Pengiriman,Tpi di kirim nya angka 7,Neutral,Neutral,0.9999245405197144
+PRD-01576,Pengiriman,Sy tdk bs kirim foto nya krn sy udh buang brng nya krn tdk bs di pakai,Neutral,Neutral,0.9996826648712158
+PRD-01576,Pengiriman,"Sy udh tunggu brp hr , tau2 smp brng nya dan di buka yg di kirim lain sm yg di beli",Neutral,Neutral,0.9843781590461731
+PRD-01576,Pengiriman,Sy cmn pesan utk ke Dpn nya blajarlah yg Teliti sebelum brng di kirim,Positive,Positive,0.9999092817306519
+PRD-01579,Pengiriman,fatal bgt gak dicek dlu sblm kirim ke customer,Neutral,Neutral,0.9997565150260925
+PRD-01583,Kesesuaian Produk,sesuai gambar,Positive,Positive,0.9999816417694092
+PRD-01583,Kesesuaian Produk,pdhl sy perlu angka 1 yg sesuai gambar,Positive,Positive,0.9999679327011108
+PRD-01600,Packaging,order pake kardus ternyata dikirim pake plastik doang,Neutral,Neutral,0.9999730587005615
+PRD-01603,Produk / Barang,cepet sampai barang sesuai pesanan oke,Positive,Positive,0.999862790107727
+PRD-01611,Produk / Barang,"mantap, barang oke",Positive,Positive,0.9999723434448242
+PRD-01616,Produk / Barang,Cas aki berfungsi baik,Positive,Positive,0.999941349029541
+PRD-01616,Produk / Barang,Semoga awet,Positive,Positive,0.9999591112136841
+PRD-01616,Penjual / Toko,sukses terus buat seller,Neutral,Neutral,0.9998131394386292
+PRD-01619,Produk / Barang,Produk Original,Positive,Positive,0.999984622001648
+PRD-01619,Produk / Barang,Produk berfungsi dengan baik,Positive,Positive,0.9999449253082275
+PRD-01619,Kesesuaian Produk,Barang Sesuai Deskripsi,Positive,Positive,0.9999841451644897
+PRD-01624,Kesesuaian Produk,"mantap, sesuai",Positive,Positive,0.9999794960021973
+PRD-01624,Pengiriman,cepat sampai,Positive,Positive,0.9999762773513794
+PRD-01624,Produk / Barang,kualitas cakep juga,Positive,Positive,0.9999687671661377
+PRD-01625,Penjual / Toko,"Adminnya ramah bgt asli, nanya apa aja dijawabnya gercep bgt",Positive,Positive,0.9999657869338989
+PRD-01660,Produk / Barang,kecewa sekali ada 10 lembar warnanya beda memang sekilas bentuk,Negative,Negative,0.9999747276306152
+PRD-01660,Kesesuaian Produk,dan motif sama tpi saat mau dipasang beda sekali,Negative,Negative,0.9999536275863647
+PRD-01660,Produk / Barang,rate barang 8/10 rate penjual 4/10,Neutral,Neutral,0.9986456036567688
+PRD-01676,Pengiriman,"kecewa kali, bknnya di test dlu sblom kirim, tdk ada satupun yg bs hidup",Negative,Negative,0.9999749660491943
+PRD-01689,Kesesuaian Produk,ga sesuai expetasi,Negative,Negative,0.9999834299087524
+PRD-01689,Produk / Barang,ukuran kcl kaya mainan,Neutral,Neutral,0.9999586343765259
+PRD-01691,Packaging,packing nya jelek,Negative,Negative,0.99997878074646
+PRD-01691,Produk / Barang,kualitas jg kurang,Neutral,Neutral,0.9999710321426392
+PRD-01710,Produk / Barang,"produk yang dikirim,tombol putih buat setting besar kecil nya semprotan tidak berfungsi",Negative,Negative,0.9996553659439087
+PRD-01719,Produk / Barang,palsu ya,Negative,Negative,0.9999512434005737
+PRD-01719,Produk / Barang,g berfungsi,Neutral,Neutral,0.9997475743293762
+PRD-01719,Produk / Barang,bahan kasar,Negative,Negative,0.9999321699142456
+PRD-01721,Produk / Barang,berfungsi dengan mantab,Neutral,Neutral,0.94089674949646
+PRD-01721,Pengiriman,proses pengiriman cepat,Positive,Positive,0.9999749660491943
+PRD-01726,Kesesuaian Produk,pesanan sudah saya terima sesuai order,Positive,Positive,0.9999717473983765
+PRD-01726,Produk / Barang,"barang oke, aman, bagus dan mantap",Positive,Positive,0.9999849796295166
+PRD-01740,Kesesuaian Produk,Alat mudah digunakan Barang sesuai deskripsi Packaging aman,Positive,Positive,0.9999779462814331
+PRD-01779,Produk / Barang,yg black metalic produk jelek,Negative,Negative,0.9999711513519287
+PRD-01781,Produk / Barang,barang yang dikirim tidak sesuai yang dipesan,Negative,Negative,0.9999850988388062
+PRD-01786,Kesesuaian Produk,spray tdk sesuai gambar,Negative,Negative,0.9999758005142212
+PRD-01792,Produk / Barang,Build quality kurang bagus Terdapat retak sehingga air keluar dari sela retakan dan air yang keluar tidak maksimal,Negative,Negative,0.9999122619628906
+PRD-01793,Kesesuaian Produk,"Gak ada bintang, Tidak sesuai iklan, Di iklan bisa nambah tekanan/pressure",Negative,Negative,0.998740017414093
+PRD-01807,Produk / Barang,kualitas bagus,Positive,Positive,0.9999771118164062
+PRD-01807,Pengiriman,"sampainya juga cepat, terima kasih",Positive,Positive,0.9999234676361084
+PRD-01826,Pengiriman,pengiriman cepatt,Neutral,Neutral,0.999944806098938
+PRD-01826,Produk / Barang,barang sesuai pesanan,Positive,Positive,0.9999866485595703
+PRD-01846,Produk / Barang,Kualitas karung kurang bagus,Negative,Negative,0.9999756813049316
+PRD-01846,Pengiriman,pengiriman lama,Negative,Negative,0.9999691247940063
+PRD-01864,Packaging,tapi paket yg saya terima tanpa bubble wrap dan dus,Neutral,Neutral,0.9995670914649963
+PRD-01872,Packaging,udah bayar box,Neutral,Neutral,0.9999599456787109
+PRD-01872,Packaging,tp gak ada box kan sedih,Neutral,Neutral,0.9731148481369019
+PRD-01878,Penjual / Toko,kecewa dengan pelayanan toko ini,Negative,Negative,0.999976634979248
+PRD-01878,Penjual / Toko,Dan nyesal denga toko ini,Neutral,Neutral,0.9999125003814697
+PRD-01878,Pengiriman,paket lama datang,Negative,Negative,0.9999597072601318
+PRD-01878,Pengiriman,dah itu paket tidak sampai di tempat tujuan,Negative,Negative,0.9999819993972778
+PRD-01878,Produk / Barang,"kalau boleh saya sarankan kepada pembeli lainnya, jangan pesan lagi deh ,barang disini, mereka tidak bertanggung jawab",Neutral,Neutral,0.9992128610610962
+PRD-01879,Pengiriman,sy beli 2 dikirim cuma 1,Neutral,Neutral,0.999924898147583
+PRD-01879,Penjual / Toko,Dan tdk ada info apapun dari penjual,Neutral,Neutral,0.9998341798782349
+PRD-01880,Pengiriman,Minta Black dikirim Transparent Black kecewa banget gasuka warnanya,Negative,Negative,0.9999788999557495
+PRD-01885,Penjual / Toko,"kurang 1, penjual kurang teliti atau sengaja",Negative,Negative,0.9999507665634155
+PRD-01889,Pengiriman,Salah kirim bos,Negative,Negative,0.9999604225158691
+PRD-01889,Pengiriman,"Dikirim yang menthol, mana rasa mentholnya strong banget lg overpower di mulut, ngilangin rasa tembakaunya",Neutral,Neutral,0.9998427629470825
+PRD-01890,Kesesuaian Produk,beli terpal sesuai rekomendasi penjual,Positive,Positive,0.9999839067459106
+PRD-01890,Produk / Barang,"Terpal bocor, lem tidak rata",Negative,Negative,0.9999775886535645
+PRD-01890,Penjual / Toko,Chat ke penjual after sale tidak digubris,Neutral,Neutral,0.9999226331710815
+PRD-01903,Pengiriman,GW SALAH KLIK ALAMAT KENAPA LO MALAH TETEP KIRIM BARANG KEALAMAT GW YG SALAH,Neutral,Negative,0.9824265241622925
+PRD-01903,Pengiriman,LO KAN UDAH JELAS2 TOLAK ORDER GUE (TARIF ONGKIR 8RB),Positive,Positive,0.9995488524436951
+PRD-01903,Pengiriman,DAN GW ATC ULANG (TARIF ONGKIR 123RB) KENAPA LO TETEP NGIRIM BARANG KELAMAT YANG SALAH,Neutral,Neutral,0.9690355062484741
+PRD-01903,Produk / Barang,UDAH BARANG GW NYASAR,Neutral,Neutral,0.9998819828033447
+PRD-01903,Produk / Barang,GAUSAH LO PURA2 PK CANCEL BARANG+KASIH RESI,Neutral,Neutral,0.9998955726623535
+PRD-01903,Produk / Barang,KALO EMANG BARANGNYA TETEP DIKIRIM KEALAMAT YG PERTAMA,Neutral,Neutral,0.9999176263809204
+PRD-01903,Pengiriman,BARU KALI INI AJA GUE SALAH KLIK ALAMAT,Neutral,Negative,0.6973521709442139
+PRD-01906,Packaging,KRN KARDUS CUMAN NEMPEL DOANK DI MAC,Neutral,Neutral,0.9993707537651062
+PRD-01906,Produk / Barang,JD KETINDIH2 PECAH,Negative,Negative,0.9999184608459473
+PRD-01907,Packaging,jelek sekali packingnya,Negative,Negative,0.9999778270721436
+PRD-01910,Packaging,packing asal cm plastik dustnya manaaa,Neutral,Neutral,0.9999470710754395
+PRD-01931,Packaging,Suka sama box nya ciamik dehhhhhhhhhhhhhhhhhhhhh,Positive,Positive,0.9954478144645691
+PRD-01932,Kesesuaian Produk,"Mantap, sesuai ekspetasi, proses cepat, sipp lahhhhhhhhhhhhhhhhhhhhhh",Positive,Positive,0.9999752044677734
+PRD-01950,Produk / Barang,Barang mantap,Positive,Positive,0.9999784231185913
+PRD-01953,Penjual / Toko,"hasil ajib,seller nya juga ajib",Neutral,Neutral,0.9999654293060303
+PRD-01967,Penjual / Toko,Not recommended seller,Positive,Positive,0.9995326995849609
+PRD-01993,Produk / Barang,Bocor rembes bagian atas,Negative,Negative,0.9999619722366333
+PRD-01994,Packaging,Packing terlalu padet,Neutral,Neutral,0.9995786547660828
+PRD-01994,Produk / Barang,liquid bocor banyak,Negative,Negative,0.9999438524246216
+PRD-01998,Produk / Barang,Kualitas bukan foto asli,Positive,Positive,0.9956384301185608
+PRD-01998,Produk / Barang,tapi hanya cetakan foto digital dgn kretas kualitas rendah,Neutral,Neutral,0.9957857728004456
+PRD-01998,Produk / Barang,Kami tidak bisa menggunakan ini untuk exhibition kami karena kualitasnya terlalu rendah,Negative,Negative,0.8960495591163635
+PRD-02000,Penjual / Toko,notrecomedet respon lambat pengiriman lambat penjual tidak ramah janji mau beri bonus,Negative,Negative,0.9996477365493774
+PRD-02004,Produk / Barang,Berfungsi dengan baik,Positive,Positive,0.9999395608901978
+PRD-02012,Produk / Barang,Produk original,Positive,Positive,0.9999688863754272
+PRD-02024,Produk / Barang,"Terima kasih, barang sudah diterima",Neutral,Neutral,0.9999663829803467
+PRD-02024,Produk / Barang,Cukup bagus bahan n designnya,Neutral,Neutral,0.9992197751998901
+PRD-02034,Produk / Barang,barang telah sampai dengan packaging yg bagus,Positive,Positive,0.9999725818634033
+PRD-02049,Penjual / Toko,ternyata penjual tidak ramah terhadap pelanggan,Negative,Negative,0.9999678134918213
+PRD-02057,Pengiriman,repon dan pengiriman lambat di luar estimasi,Negative,Negative,0.9999548196792603
+PRD-02073,Produk / Barang,"jangan kirim selain yg dipesan (walau hanya beda warna (saya mencari warna merah, dikirim warna biru)",Negative,Negative,0.9053674936294556
+PRD-02080,Produk / Barang,yg diterima bahan plastik semua,Neutral,Neutral,0.9999728202819824
+PRD-02080,Kesesuaian Produk,tertarik beli karena di deskripsi tertulis aluminium,Neutral,Neutral,0.9999442100524902
+PRD-02083,Produk / Barang,padahal gw uda kasih Note warna MERAH,Neutral,Neutral,0.9999419450759888
+PRD-02083,Penjual / Toko,dan gw udah chat kepenjual,Neutral,Neutral,0.9999147653579712
+PRD-02083,Produk / Barang,juga yang dateng malah warna UNGU,Neutral,Neutral,0.9999392032623291
+PRD-02086,Penjual / Toko,"Tko libur ga ad pmbritahuannya pdhl aq psn sblm tgl merah,chat dibls cm stu kta slma 1x24 jam,hmpir sja kulaporin ke pusat bantuan",Neutral,Neutral,0.9997592568397522
+PRD-02093,Kesesuaian Produk,tapi yang datang satunya tidak sesuai dengan deskripsi dan foto,Negative,Negative,0.9999405145645142
+PRD-02093,Penjual / Toko,Dan seller tidak memberi solusi sampai saat ini,Neutral,Neutral,0.9979531764984131
+PRD-02094,Produk / Barang,Pesannya hitam datang barangnya biru Kesal kali dan malas komplain,Neutral,Neutral,0.9994778037071228
+PRD-02096,Pengiriman,disuruh cek sebelum kirim,Neutral,Neutral,0.9999747276306152
+PRD-02105,Produk / Barang,"bikin rugi w aja dicutting melenceng mulu ,mending mesin w xiomi ini graphtec yg puluhan juta bener  kage beres nih toko sampah",Positive,Negative,0.9832897186279297
+PRD-02118,Produk / Barang,barang cacat,Negative,Negative,0.9999524354934692
+PRD-02137,Penjual / Toko,seller gercep babgett,Neutral,Neutral,0.9999070167541504
+PRD-02137,Produk / Barang,barang juga cepet sampee nii,Neutral,Neutral,0.9999380111694336
+PRD-02144,Produk / Barang,Barang mantap,Positive,Positive,0.9999731779098511
+PRD-02150,Produk / Barang,Kualitas bahan mantap,Positive,Positive,0.9999874830245972
+PRD-02150,Produk / Barang,Berfungsi dengan baik,Positive,Positive,0.9999734163284302
+PRD-02150,Pengiriman,pengiriman cepat,Positive,Positive,0.999981164932251
+PRD-02150,Penjual / Toko,"respon cepat, Paking Rapi, Dijamin Termurah",Positive,Positive,0.999984860420227
+PRD-02151,Pengiriman,Pengiriman cepat 2,Positive,Positive,0.9999721050262451
+PRD-02151,Penjual / Toko,Seller Responsive 3,Neutral,Neutral,0.9999442100524902
+PRD-02151,Produk / Barang,Barang nya bagus 4,Positive,Positive,0.9999619722366333
+PRD-02151,Produk / Barang,meskipun bahan plastik,Neutral,Neutral,0.9998036026954651
+PRD-02151,Produk / Barang,Adjust nya juga berfungsi dengan baik 7,Positive,Positive,0.9999387264251709
+PRD-02154,Produk / Barang,Barangnya original,Positive,Positive,0.9999734163284302
+PRD-02160,Pengiriman,pengiriman nya cepat banget,Positive,Positive,0.9999629259109497
+PRD-02160,Produk / Barang,barang oke semua dan berfungsi,Neutral,Neutral,0.9997389912605286
+PRD-02212,Pengiriman,"bagus, pengiriman cepat",Positive,Positive,0.9999749660491943
+PRD-02221,Produk / Barang,Barang sesuai & cepat sampai,Positive,Positive,0.9999874830245972
+PRD-02237,Pengiriman,pengiriman cepat,Positive,Positive,0.9999786615371704
+PRD-02237,Packaging,packing aman,Positive,Positive,0.9999817609786987
+PRD-02239,Kesesuaian Produk,selalu ok sesuai produk deskripsi,Positive,Positive,0.9998307228088379
+PRD-02248,Produk / Barang,barangnya bagus bangett,Positive,Positive,0.9999860525131226
+PRD-02248,Kesesuaian Produk,grafir photo dan namanya presisi sesuai orderan,Positive,Positive,0.9999908208847046
+PRD-02248,Pengiriman,dikirim hingga keluar pulau jg,Neutral,Neutral,0.999703586101532
+PRD-02248,Packaging,packing sangat aman,Positive,Positive,0.9999750852584839
+PRD-02248,Penjual / Toko,respon seller jg baik,Positive,Positive,0.9999600648880005
+PRD-02248,Pengiriman,dan pengiriman cepat,Positive,Positive,0.9999786615371704
+PRD-02250,Produk / Barang,"barang tiba dengan aman,mantap deh",Positive,Positive,0.9999897480010986
+PRD-02261,Produk / Barang,mantab barangnya sesuai dengan pesanan,Positive,Positive,0.9999865293502808
+PRD-02261,Pengiriman,dan cepat sampai,Positive,Positive,0.9999774694442749
+PRD-02262,Penjual / Toko,"Jujur, awalnya sih kawatir dikarenakan baru pertama kali membeli emas lewat online, Alhamdulilah ternyata penjualnya Jujur dan Amanah bakalan jadi langganan terus nih aku",Positive,Neutral,0.9827185273170471
+PRD-02264,Packaging,"mantap,, packing rapi",Positive,Positive,0.9999803304672241
+PRD-02300,Produk / Barang,barang lucu dan unik,Neutral,Positive,0.949975848197937
+PRD-02300,Pengiriman,pengiriman barang jg cepat,Positive,Positive,0.9999780654907227
+PRD-02308,Produk / Barang,"jahitan rapi, ukuran",Positive,Positive,0.99998939037323
+PRD-02308,Kesesuaian Produk,"dan warna sesuai dgn foto, recomended",Positive,Positive,0.9999797344207764
+PRD-02330,Penjual / Toko,"sangat cepat responnya, sangat banyak membantu",Positive,Positive,0.9998255372047424
+PRD-02347,Pengiriman,Pengiriman cepar,Neutral,Neutral,0.999665379524231
+PRD-02347,Produk / Barang,Barang bagussss,Neutral,Neutral,0.9998873472213745
+PRD-02349,Produk / Barang,Barang sesuai pesanan,Positive,Positive,0.9999881982803345
+PRD-02349,Penjual / Toko,"proses cepat, thanks seller",Positive,Positive,0.9999666213989258
+PRD-02354,Penjual / Toko,"Terima kasih atas pelayanan nya, sangat memuaskan",Positive,Positive,0.9996806383132935
+PRD-02355,Kesesuaian Produk,Tepat waktu dan sesuai pesanan,Positive,Positive,0.999982476234436
+PRD-02377,Penjual / Toko,sellernya ramah packing rapi pengiriman cepat,Positive,Positive,0.9999698400497437
+PRD-02380,Penjual / Toko,"ke 4x beli simcard disini, response sangat cepat dari penjual",Positive,Positive,0.9996410608291626
+PRD-02387,Penjual / Toko,"terima kasih kak, puas beli voucher tiket disini, recommended seller",Positive,Positive,0.99974125623703
+PRD-02405,Produk / Barang,buku original,Positive,Positive,0.9999855756759644
+PRD-02405,Penjual / Toko,"harga sangat murah jauh dibandingkan ditempat lain, seller ramah",Positive,Positive,0.999784529209137
+PRD-02405,Packaging,"packing rapi, buble wrapnya sangat tebel banget, puas Maksimal",Positive,Positive,0.9999759197235107
+PRD-02405,Penjual / Toko,terima kasih seller,Neutral,Neutral,0.9999420642852783
+PRD-02406,Produk / Barang,isi buku sangat berkualitas,Positive,Positive,0.9999818801879883
+PRD-02406,Pengiriman,buku diterima baik,Positive,Positive,0.9999697208404541
+PRD-02406,Packaging,walaupun packaging hanya dibungkus bubble wrap,Neutral,Neutral,0.9999135732650757
+PRD-02406,Packaging,"beruntung tidak basah kehujanan, packaging perlu ditingkatkan keamanannya",Neutral,Neutral,0.9998618364334106
+PRD-02411,Penjual / Toko,thank you seller and kurir,Neutral,Neutral,0.9999274015426636
+PRD-02412,Pengiriman,barang tiba dengan cepat sesuai standar pengiriman,Positive,Positive,0.9999881982803345
+PRD-02412,Produk / Barang,tapi untuk kondisi buku ada cacat di tepi buku,Negative,Negative,0.9999353885650635
+PRD-02421,Packaging,packing aman,Positive,Positive,0.9999864101409912
+PRD-02421,Pengiriman,pengiriman cepat,Positive,Positive,0.9999843835830688
+PRD-02421,Kesesuaian Produk,barang sesuai foto,Positive,Positive,0.9999796152114868
+PRD-02421,Kesesuaian Produk,"dan deskripsi, highly recommended",Positive,Positive,0.9861014485359192
+PRD-02423,Produk / Barang,"bagus barangnya ga cacat, pelindungnya tebel, pengirimannya cepet banget",Positive,Positive,0.9998947381973267
+PRD-02428,Pengiriman,Service pengiriman cepat,Positive,Positive,0.9999666213989258
+PRD-02431,Produk / Barang,Buku ori,Positive,Positive,0.9999420642852783
+PRD-02431,Pengiriman,pengiriman cepat,Positive,Positive,0.999983549118042
+PRD-02431,Packaging,dan aman pakai bubble wrap,Positive,Positive,0.9999749660491943
+PRD-02439,Produk / Barang,barang nya sampe dengan baik,Positive,Positive,0.9999774694442749
+PRD-02440,Packaging,untuk packing lebih di tingkatkan lagi karena bukunya ujungnya basah,Neutral,Neutral,0.9999114274978638
+PRD-02440,Penjual / Toko,selebihnya termasuk respons bagus,Positive,Positive,0.999962568283081
+PRD-02460,Penjual / Toko,admin fast respon,Positive,Positive,0.9998698234558105
+PRD-02460,Penjual / Toko,ramah,Positive,Positive,0.999932050704956
+PRD-02460,Produk / Barang,bukunya ori,Positive,Positive,0.9999359846115112
+PRD-02460,Pengiriman,diterima dalam keadaan tersegel,Neutral,Neutral,0.999554455280304
+PRD-02460,Packaging,dimasukan dus dibungkus bubble wrap,Neutral,Neutral,0.999840259552002
+PRD-02467,Pengiriman,Pengiriman cepat + aman banyak bubble wrap,Positive,Positive,0.9999865293502808
+PRD-02468,Packaging,Packaging dan pengiriman oke,Neutral,Neutral,0.9999701976776123
+PRD-02470,Kesesuaian Produk,"brg sesuai deskripsi, sukses selalu",Positive,Positive,0.9999290704727173
+PRD-02471,Penjual / Toko,Pelayanannya mantap,Positive,Positive,0.9999746084213257
+PRD-02471,Penjual / Toko,dan respon penjual cekatan,Neutral,Neutral,0.9916211366653442
+PRD-02471,Pengiriman,serta pengirimannya yang singkat,Neutral,Positive,0.4883069097995758
+PRD-02475,Pengiriman,Sempat terkendala dgn pengiriman,Neutral,Neutral,0.9703758358955383
+PRD-02475,Produk / Barang,tapi dibayar dgn barang yang bagus,Positive,Positive,0.9999685287475586
+PRD-02475,Packaging,dan packing nya rapih,Positive,Positive,0.9999840259552002
+PRD-02478,Kesesuaian Produk,"Ok lah, buku sesuai pesanan",Positive,Positive,0.999982476234436
+PRD-02500,Produk / Barang,"Bukunya bagus, original",Positive,Positive,0.99997878074646
+PRD-02511,Produk / Barang,Material Produk Bagus,Positive,Positive,0.9999792575836182
+PRD-02511,Produk / Barang,Kualitas Produk Bagus,Positive,Positive,0.9999755620956421
+PRD-02511,Produk / Barang,Ukuran Produk Sesuai,Positive,Positive,0.9999796152114868
+PRD-02511,Produk / Barang,Produk Original,Positive,Positive,0.9999783039093018
+PRD-02518,Produk / Barang,Berfungsi dengan baik,Positive,Positive,0.9999657869338989
+PRD-02541,Produk / Barang,bagus barang nya,Positive,Positive,0.9999524354934692
+PRD-02544,Produk / Barang,Kualitas Produk Bagus,Positive,Positive,0.9999736547470093
+PRD-02544,Produk / Barang,Produk Sesuai,Positive,Positive,0.9999887943267822
+PRD-02546,Kesesuaian Produk,Barang nya bagus sesuai dengan gambar,Positive,Positive,0.9999465942382812
+PRD-02546,Produk / Barang,dan tajam juga Semoga awet deh pisau nya,Positive,Positive,0.9999428987503052
+PRD-02553,Pengiriman,"packing aman sehingga brg diterima dlm keadaan baik tanpa cacat, respon dan pengiriman cpt",Positive,Positive,0.9999657869338989
+PRD-02553,Kesesuaian Produk,brg sesuai dengan deskripsi,Positive,Positive,0.9999628067016602
+PRD-02553,Penjual / Toko,Positive seller,Neutral,Neutral,0.9999419450759888
+PRD-02561,Produk / Barang,Material Produk Bagus,Positive,Positive,0.9999746084213257
+PRD-02561,Produk / Barang,Produk Original,Positive,Positive,0.9999744892120361
+PRD-02589,Penjual / Toko,respon cepat,Positive,Positive,0.9999719858169556
+PRD-02589,Kesesuaian Produk,barang sesuai deskripsi,Positive,Positive,0.9999853372573853
+PRD-02589,Produk / Barang,semoga awet,Positive,Positive,0.9999792575836182
+PRD-02604,Pengiriman,serta pengiriman produk cepat,Positive,Positive,0.9999852180480957
+PRD-02604,Produk / Barang,Produk diterima dengan sempurna,Neutral,Positive,0.9997429251670837
+PRD-02604,Produk / Barang,"3 buah micro USB Data Cable kualitas premium, dan ada bonus kartu perdana Smartfren",Neutral,Neutral,0.9911448359489441
+PRD-02614,Penjual / Toko,Respon penjualnya top,Positive,Positive,0.999945878982544
+PRD-02614,Packaging,Packaging rapi,Positive,Positive,0.9999793767929077
+PRD-02617,Pengiriman,pengiriman cepat,Positive,Positive,0.9999768733978271
+PRD-02626,Produk / Barang,"Barangnya berfungsi dengan baik, semoga baterainya awet ya",Positive,Positive,0.9998527765274048
+PRD-02633,Produk / Barang,"barang sangat lama datang, dan ada sedikit penyot di bagian lampu indikator",Negative,Negative,0.9998949766159058
+PRD-02633,Produk / Barang,tapi alhamdulillah berfungsi dgn baik,Positive,Positive,0.9999237060546875
+PRD-02635,Produk / Barang,Barangnya lumayan bagus hanya saja kurang bass nya,Neutral,Neutral,0.9990710020065308
+PRD-02646,Packaging,Packaging rapi,Positive,Positive,0.9999771118164062
+PRD-02649,Produk / Barang,Barangnya original,Positive,Positive,0.9999738931655884
+PRD-02649,Penjual / Toko,Penjualnya ramah banget,Positive,Positive,0.9999083280563354
+PRD-02651,Produk / Barang,"segel rusak agak ragu sih dengan kualitas nya sempet komplain ,disertakan video unboxing saat paket datang",Negative,Negative,0.9999347925186157
+PRD-02651,Penjual / Toko,tp sama penjual direspons negative,Neutral,Neutral,0.9999290704727173
+PRD-02655,Produk / Barang,Barangnya ringkih bgt,Neutral,Neutral,0.9999673366546631
+PRD-02655,Produk / Barang,Pdhl saya pake untuk mesin cuci 7 kg,Neutral,Neutral,0.9999744892120361
+PRD-02674,Penjual / Toko,Seller 2x masalah dalam pengiriman barang,Neutral,Neutral,0.998359739780426
+PRD-02674,Produk / Barang,saya beli 3 macam barang yg di kirim cuman 1 macam,Neutral,Neutral,0.9999297857284546
+PRD-02674,Produk / Barang,barang yg kurang sudah dikirim,Neutral,Neutral,0.9999536275863647
+PRD-02674,Produk / Barang,Alhasil cuman 2 barang yg saya pesan yg nyampe,Neutral,Neutral,0.9999475479125977
+PRD-02674,Pengiriman,Ngasih resi jg tidak sesuai di pengajuan komplain,Negative,Negative,0.9999823570251465
+PRD-02674,Penjual / Toko,"admin slow respon, official store ga menjamin deh",Negative,Negative,0.9980326294898987
+PRD-02689,Kesesuaian Produk,tapi fisik yang di terima gaa sesuai harapan,Positive,Positive,0.9999262094497681
+PRD-02689,Produk / Barang,lampu di gagang gaa berfungsi,Neutral,Neutral,0.9997649788856506
+PRD-02689,Produk / Barang,zoom besar kecil gaa berfungsi,Neutral,Neutral,0.9998015761375427
+PRD-02689,Penjual / Toko,"lebih parah lagi, saya udah kasih waktu 3 jam untuk jawab keluhan saya via chat",Negative,Negative,0.9999245405197144
+PRD-02689,Penjual / Toko,"tapi seller slow-slow aja, padahal online",Neutral,Neutral,0.9995463490486145
+PRD-02693,Produk / Barang,lampu sudah di charge ga bisa menyala sama sekali,Neutral,Negative,0.9938772320747375
+PRD-02693,Penjual / Toko,PENJUAL NO RESPON,Neutral,Neutral,0.9995594620704651
+PRD-02700,Produk / Barang,"1 lampu rusak tidak bisa hidup dr awal, 1 lampu lg mati dan tdk bisa hidup setelah dipakai sehari",Negative,Negative,0.9999032020568848
+PRD-02703,Pengiriman,pengiriman lama,Negative,Negative,0.9999104738235474
+PRD-02703,Produk / Barang,jam ok semoga awet,Positive,Positive,0.9999462366104126
+PRD-02704,Produk / Barang,klo mau kirim barang sebaiknya di cek dulu gan saya beli 2 yg satu mati untuk saya harga segitu lumayan,Negative,Negative,0.9974480867385864
+PRD-02708,Produk / Barang,barang yang dikirim tidak sesuai,Negative,Negative,0.9999823570251465
+PRD-02708,Produk / Barang,walaupun tidak ada seharusnya 2 warna jangan satu warna,Neutral,Neutral,0.9998857975006104
+PRD-02715,Produk / Barang,jam tangan nya rusak,Negative,Negative,0.9999538660049438
+PRD-02715,Pengiriman,ga bisa dipakai sampai rumah,Neutral,Negative,0.9274372458457947
+PRD-02717,Produk / Barang,padahal pesannya udh d naikan 1 ukuran,Neutral,Neutral,0.9999722242355347
+PRD-02721,Produk / Barang,beli warna ungu kenapa warnanya jelek ya ungu pudar,Negative,Negative,0.9997710585594177
+PRD-02723,Kesesuaian Produk,Tidak sesuai dengan apa yang dibayangkan,Negative,Negative,0.9999818801879883
+PRD-02725,Produk / Barang,bahan tipis,Negative,Negative,0.9999775886535645
+PRD-02725,Kesesuaian Produk,cuma modelnya yg bagus,Positive,Positive,0.9999607801437378
+PRD-02731,Produk / Barang,barang sudah sampai,Neutral,Neutral,0.9998584985733032
+PRD-02731,Kesesuaian Produk,tapi tidak sesuai sample,Negative,Negative,0.9999872446060181
+PRD-02751,Produk / Barang,Sayang banget dicuci pake mesin cuci langsung hancur,Neutral,Negative,0.9611227512359619
+PRD-02756,Produk / Barang,bahannya tipis bgt,Negative,Negative,0.9999778270721436
+PRD-02761,Produk / Barang,"bahan nya tipis,jahitan kurang rapi",Negative,Negative,0.9999796152114868
+PRD-02771,Produk / Barang,"kecil sekali, sama ukuran singlet anak saya pas newborn masih gedean singlet newborn anak saya",Neutral,Neutral,0.9999434947967529
+PRD-02773,Kesesuaian Produk,barang tidak sesuai dengan foto,Negative,Negative,0.9999819993972778
+PRD-02778,Penjual / Toko,pelayanan amat sangan gak oke,Neutral,Neutral,0.9992207288742065
+PRD-02783,Produk / Barang,Ada pilihan mix warna yg dikirim warna biru,Neutral,Neutral,0.9999125003814697
+PRD-02788,Kesesuaian Produk,barangnya gak sesuai gambar,Negative,Negative,0.9999794960021973
+PRD-02789,Kesesuaian Produk,barang tidak sesuai dengan di foto,Negative,Negative,0.9999854564666748
+PRD-02792,Kesesuaian Produk,warna tidak sesuai,Negative,Negative,0.9999885559082031
+PRD-02793,Produk / Barang,baru d cobain langsung sobek tengahnya Hahaaa maklumlah harga menentukan kualitas juga,Neutral,Neutral,0.999828577041626
+PRD-02807,Pengiriman,Pesan lain warna dikirim,Neutral,Neutral,0.9999637603759766
+PRD-02807,Produk / Barang,Warna yg sama,Neutral,Neutral,0.9999798536300659
+PRD-02831,Pengiriman,baru terima paket siang ini,Neutral,Neutral,0.9999634027481079
+PRD-02831,Penjual / Toko,malah respon klo sdh dicuci dan disetrika apa masih kusut,Neutral,Neutral,0.8706732988357544
+PRD-02831,Penjual / Toko,becanda nya bikin kesel nih penjual nya,Neutral,Neutral,0.9997822642326355
+PRD-02841,Kesesuaian Produk,ga sesuai warna pesanan,Negative,Negative,0.9999690055847168
+PRD-02845,Produk / Barang,tas rusak kok dijual,Negative,Negative,0.9999628067016602
+PRD-02861,Produk / Barang,padahal ukurannya L dan XL,Neutral,Neutral,0.9999772310256958
+PRD-02871,Kesesuaian Produk,Not recommend Gak sesuai sama harga beli di toko lain dengan harga sama kualitas jauh maaf review jujur,Negative,Negative,0.9999243021011353
+PRD-02880,Produk / Barang,Bahannya kurang bagus,Negative,Negative,0.9999521970748901
+PRD-02886,Kesesuaian Produk,harusnya gambar depan diganti karena jilbab ini tanpa plat,Neutral,Neutral,0.9999297857284546
+PRD-02886,Kesesuaian Produk,Dan hrusnya di deskripsi dituliskan kalau gambar didepan berbeda dgn produk supaya pembeli jg paham kalau produk yg dikirim dgn gambar depan berbeda,Negative,Negative,0.999958872795105
+PRD-02897,Produk / Barang,Jahitannya berantakan banget,Neutral,Neutral,0.9794023036956787
+PRD-02897,Produk / Barang,gak kenceng aku benyeng dikit udah pada copot jahitannya,Neutral,Neutral,0.9989101886749268
+PRD-02899,Produk / Barang,bahan tipis,Negative,Negative,0.9999774694442749
+PRD-02899,Produk / Barang,jahitan y kasar,Negative,Negative,0.9999679327011108
+PRD-02907,Pengiriman,"lembut, variant yg dikirim penjual",Positive,Positive,0.9999781847000122
+PRD-02907,Kesesuaian Produk,sesuai,Positive,Positive,0.9999855756759644
+PRD-02908,Produk / Barang,Gradasi warnanya elegan,Positive,Neutral,0.9990758895874023
+PRD-02908,Kesesuaian Produk,Melebihi ekspektasi saya,Neutral,Neutral,0.9838389158248901
+PRD-02915,Pengiriman,Diterima dengan baik dalam bungkusan yang rapi,Positive,Positive,0.999988317489624
+PRD-02929,Produk / Barang,barang sampai dengan selamat,Neutral,Neutral,0.9991638660430908
+PRD-02934,Produk / Barang,Bahannya kuat,Positive,Positive,0.9999752044677734
+PRD-02934,Produk / Barang,Muat banyak barang,Neutral,Neutral,0.9998905658721924
+PRD-02934,Produk / Barang,Jahitannya rapi,Positive,Positive,0.999987006187439
+PRD-02934,Kesesuaian Produk,Ukuran sesuai,Positive,Positive,0.9999823570251465
+PRD-02934,Produk / Barang,Bahannya ringan,Neutral,Neutral,0.9997709393501282
+PRD-02934,Kesesuaian Produk,Modelnya keren,Positive,Positive,0.999956488609314
+PRD-02937,Pengiriman,namun ketika sampai ternyata sepatunya agak mletot,Neutral,Neutral,0.9998821020126343
+PRD-02937,Produk / Barang,dan terlalu berat untuk ukuran sepatu lari,Neutral,Neutral,0.9919014573097229
+PRD-02937,Kesesuaian Produk,tapi harganya sudah sesuai,Positive,Positive,0.9995061159133911
+PRD-02939,Kesesuaian Produk,Sudah terpasang dgn kaca sesuai ukuran yg dipesan,Positive,Positive,0.9999868869781494
+PRD-02948,Produk / Barang,Barang sesuai pesanan,Positive,Positive,0.9999874830245972
+PRD-02955,Kesesuaian Produk,jujur utk harga segini sudah melebihi ekspektasi saya,Neutral,Negative,0.8188736438751221
+PRD-02955,Produk / Barang,nyaman dan jahitan rapi ga ada yg brodol2,Positive,Positive,0.9999815225601196
+PRD-02956,Produk / Barang,Jahitannya rapi,Positive,Positive,0.999987006187439
+PRD-02956,Kesesuaian Produk,Ukuran sesuai,Positive,Positive,0.9999852180480957
+PRD-02956,Produk / Barang,Bahan agak panas,Negative,Negative,0.9999637603759766
+PRD-02956,Penjual / Toko,Trims ya seller,Neutral,Neutral,0.9999668598175049
+PRD-02967,Penjual / Toko,Seller ramah dan fast response,Positive,Positive,0.9998928308486938
+PRD-02967,Packaging,Packaging rapih,Positive,Positive,0.9999803304672241
+PRD-02967,Produk / Barang,dan kualitas kaos ok,Neutral,Neutral,0.9999514818191528
+PRD-02973,Penjual / Toko,seller komunikatif,Neutral,Neutral,0.9999483823776245
+PRD-02973,Pengiriman,"pengiriman cepat, fast response",Positive,Positive,0.9999716281890869
+PRD-02975,Produk / Barang,Piyama kualitas,Neutral,Neutral,0.9998655319213867
+PRD-02975,Penjual / Toko,seller responsive,Neutral,Neutral,0.999941349029541
+PRD-02975,Pengiriman,"prosesnya cepat, pengiriman",Positive,Positive,0.9999587535858154
+PRD-02975,Pengiriman,juga cepat sampainya di Manado,Positive,Positive,0.9999406337738037
+PRD-02982,Penjual / Toko,"seller bertanggung jawab, bahan celana adem",Neutral,Neutral,0.9998865127563477
+PRD-03003,Pengiriman,Pengiriman cepat,Positive,Positive,0.9999713897705078
+PRD-03003,Produk / Barang,barang lumayan,Neutral,Neutral,0.9999816417694092
+PRD-03007,Kesesuaian Produk,Produknya sesuai gambar,Positive,Positive,0.9999598264694214
+PRD-03014,Kesesuaian Produk,sesuai pesanan trmksi,Positive,Positive,0.9999817609786987
+PRD-03018,Produk / Barang,Kualitas nya bagus,Positive,Positive,0.999970555305481
+PRD-03018,Kesesuaian Produk,Warna2 nya sesuai dengan yg di etalase,Positive,Positive,0.9999842643737793
+PRD-03018,Pengiriman,Pengiriman cepat banget,Positive,Positive,0.9999691247940063
+PRD-03020,Penjual / Toko,"bgs, cepat respon dan pengirimanny",Positive,Positive,0.999956488609314
+PRD-03022,Kesesuaian Produk,Barang sesuai gambar dan deskripsi,Positive,Positive,0.9999850988388062
+PRD-03039,Produk / Barang,Kualitas bahan bagus,Positive,Positive,0.9999716281890869
+PRD-03039,Produk / Barang,Jahitannya rapi,Positive,Positive,0.9999727010726929
+PRD-03039,Produk / Barang,Warnanya cantik,Neutral,Neutral,0.9999326467514038
+PRD-03039,Kesesuaian Produk,Model Celananya cantik,Neutral,Neutral,0.9999290704727173
+PRD-03039,Produk / Barang,Bahan menyerap keringat,Neutral,Neutral,0.9998001456260681
+PRD-03039,Kesesuaian Produk,Ukuran sesuai,Positive,Positive,0.9999744892120361
+PRD-03039,Produk / Barang,Bahannya adem,Neutral,Neutral,0.9999419450759888
+PRD-03039,Produk / Barang,Bahannya lembut,Positive,Positive,0.9999568462371826
+PRD-03039,Produk / Barang,udh punya warna navy dan dark grey,Neutral,Neutral,0.9999022483825684
+PRD-03039,Produk / Barang,pengen lagi warna lain,Neutral,Neutral,0.9999450445175171
+PRD-03050,Kesesuaian Produk,"sesuai pesanan, cuma tempat kartu kurang lebar",Positive,Positive,0.9999713897705078
+PRD-03062,Produk / Barang,Warnanya cantik,Neutral,Neutral,0.9999266862869263
+PRD-03062,Produk / Barang,Kualitas produk bagus,Positive,Positive,0.9999665021896362
+PRD-03071,Pengiriman,"paket cepat sampai, bagus, danrapih, trimakasih kakak",Positive,Positive,0.9999759197235107
+PRD-03071,Produk / Barang,Warnanya bagus,Positive,Positive,0.9999797344207764
+PRD-03071,Kesesuaian Produk,Ukuran sesuai,Positive,Positive,0.9999821186065674
+PRD-03071,Produk / Barang,Jahitannya rapi,Positive,Positive,0.9999903440475464
+PRD-03076,Pengiriman,bagus sangat cepat sampai,Positive,Positive,0.9999748468399048
+PRD-03076,Produk / Barang,barang juga daster bali adem di pakainya,Neutral,Neutral,0.9999241828918457
+PRD-03076,Produk / Barang,barang sesuai keinginan,Positive,Positive,0.9999889135360718
+PRD-03080,Kesesuaian Produk,sesuai order,Positive,Positive,0.9999657869338989
+PRD-03089,Produk / Barang,Kualitas bahan bagus,Positive,Positive,0.9999668598175049
+PRD-03091,Produk / Barang,Kualitas bahan bagus,Positive,Positive,0.9999752044677734
+PRD-03091,Produk / Barang,Jahitannya rapi,Positive,Positive,0.9999855756759644
+PRD-03091,Produk / Barang,Warnanya cantik,Neutral,Neutral,0.9999423027038574
+PRD-03091,Kesesuaian Produk,Ukuran sesuai,Positive,Positive,0.9999805688858032
+PRD-03091,Produk / Barang,Bahannya lembut,Positive,Positive,0.9999704360961914
+PRD-03091,Kesesuaian Produk,Model Celananya cantik,Neutral,Neutral,0.9999265670776367
+PRD-03098,Produk / Barang,Jahitannya rapi,Positive,Positive,0.9999874830245972
+PRD-03098,Kesesuaian Produk,Ukuran sesuai,Positive,Positive,0.9999827146530151
+PRD-03098,Kesesuaian Produk,Modelnya cantik,Neutral,Neutral,0.999690055847168
+PRD-03098,Produk / Barang,Warnanya cantik,Neutral,Neutral,0.9999414682388306
+PRD-03098,Produk / Barang,Bahannya adem,Neutral,Neutral,0.9999549388885498
+PRD-03105,Produk / Barang,kualitas sesuai harga,Positive,Positive,0.9999881982803345
+PRD-03105,Penjual / Toko,"respon seller ok, tks",Neutral,Neutral,0.999936580657959
+PRD-03123,Produk / Barang,Barang cepat datang,Positive,Positive,0.9999661445617676
+PRD-03123,Penjual / Toko,respon penjual bagus dan semoga bisa,Positive,Positive,0.999958872795105
+PRD-03124,Produk / Barang,Berfungsi dengan baik,Positive,Positive,0.9999281167984009
+PRD-03132,Pengiriman,Pesanan sdh diterima dlm keadaan baik dan cpt sampainya,Positive,Positive,0.9999277591705322
+PRD-03132,Penjual / Toko,Terima kasih seller dan kurir,Neutral,Neutral,0.9999582767486572
+PRD-03133,Produk / Barang,Produk sudah diterima,Neutral,Neutral,0.9999392032623291
+PRD-03133,Kesesuaian Produk,dan dicek sesuai dengan deskripsi dan gambar,Positive,Positive,0.9999377727508545
+PRD-03133,Produk / Barang,Produk sudah dites / dicoba dan dapat berfungsi baik,Positive,Positive,0.9999037981033325
+PRD-03146,Produk / Barang,Barang bagus packing rapih mantap,Positive,Positive,0.9999780654907227
+PRD-03173,Produk / Barang,kata teman yg terjun di dunia musik barangnya kurang memuaskan,Negative,Negative,0.999956488609314
+PRD-03173,Produk / Barang,mohon diperbaiki lagi produknya,Neutral,Neutral,0.9999629259109497
+PRD-03177,Produk / Barang,Barang tidak sesuai dengan warna,Negative,Negative,0.9999855756759644
+PRD-03177,Produk / Barang,Saya mesan hitam di kasih warna brown,Neutral,Neutral,0.9999175071716309
+PRD-03177,Pengiriman,Pengiriman lama,Negative,Negative,0.9999593496322632
+PRD-03177,Produk / Barang,Tp barang bagus,Positive,Positive,0.9999526739120483
+PRD-03179,Produk / Barang,lalu suaranya kecil dan hilang,Negative,Negative,0.9994811415672302
+PRD-03179,Penjual / Toko,di chat no respon padahal lagi online,Neutral,Neutral,0.9982162117958069
+PRD-03181,Produk / Barang,"Pesan warna biru,dikirim warna pink",Neutral,Neutral,0.9999114274978638
+PRD-03181,Packaging,"Padahal buat anak cowok,packing lelet sampai 24 jam,kecewa",Negative,Negative,0.9999885559082031
+PRD-03193,Produk / Barang,kecewa sama barangnya,Negative,Negative,0.9999791383743286
+PRD-03193,Produk / Barang,suara yang di keluarin ga bisa gede,Neutral,Neutral,0.9955458641052246
+PRD-03195,Produk / Barang,produk tiruan cacad,Negative,Neutral,0.680168092250824
+PRD-03195,Produk / Barang,untuk pembeli lain sebaiknya jangan beli produk ini kalo tidak ingin rugi,Neutral,Neutral,0.9997230172157288
+PRD-03195,Produk / Barang,tp kualitas jauh sekali,Neutral,Neutral,0.9998568296432495
+PRD-03195,Produk / Barang,clip on aja bisa ricord suara ini suondcard gx bisa,Neutral,Neutral,0.9997749924659729
+PRD-03203,Produk / Barang,Barang yang sampai cacat,Negative,Negative,0.999933123588562
+PRD-03203,Produk / Barang,tidak ngisi baterai stick nya,Neutral,Neutral,0.9999215602874756
+PRD-03209,Produk / Barang,"tapi isinya cuma 8gb,,, disuruh di cek",Neutral,Neutral,0.9992584586143494
+PRD-03212,Produk / Barang,Mau order warna hitam kosong (deskripsi produk ada),Neutral,Neutral,0.9999650716781616
+PRD-03212,Penjual / Toko,"minta di cancel, tetep hajar dr penjual",Neutral,Neutral,0.9999239444732666
+PRD-03212,Packaging,Packing rapi,Positive,Positive,0.9999728202819824
+PRD-03215,Produk / Barang,Maaf barang berfungsi,Neutral,Neutral,0.999829888343811
+PRD-03215,Produk / Barang,tapi sayang kalo d pake d tv beresolusi fhd gambar tetep pecah�,Negative,Negative,0.9999055862426758
+PRD-03216,Packaging,besok2 packingnya tolong di benahi,Neutral,Neutral,0.9999606609344482
+PRD-03216,Packaging,cuma bubble doang lakban seadanya,Neutral,Neutral,0.9999103546142578
+PRD-03241,Produk / Barang,Barang Sampah,Neutral,Neutral,0.9996023774147034
+PRD-03241,Produk / Barang,Modbo rusak kok dikirim,Negative,Negative,0.9999699592590332
+PRD-03249,Packaging,Gamepad sampai dengan packing std,Neutral,Neutral,0.999645471572876
+PRD-03249,Produk / Barang,dan R2 hilang entah kemana sudah di cek memang tidak ada apakah kesalahan pembuatan di pabrik atau memang produk gagal,Negative,Negative,0.9998775720596313
+PRD-03249,Pengiriman,semoga untuk ditingkatkan ketilitian dalam pengiriman sebelum sampai ke tangan konsumen,Neutral,Neutral,0.9988657236099243
+PRD-03249,Kesesuaian Produk,jadi stik atau gamepadnya terpaksa main pakai L2 dan R2 cabutan dari stik lain yang beda merek dan warnanya hitam,Negative,Negative,0.9999161958694458
+PRD-03249,Produk / Barang,padahal gamepad normal sayangnya tombol R2,Neutral,Neutral,0.9978043437004089
+PRD-03250,Penjual / Toko,"Brg dtg dengan kondisi stick nya ga ok, kenapa penjual ga d periksa dl yak",Neutral,Negative,0.7371018528938293
+PRD-03250,Pengiriman,tp ga mao tanggung bersama ongkir nya (50:50 donk),Neutral,Neutral,0.9999004602432251
+PRD-03250,Penjual / Toko,emg penjual ga mao rugi,Neutral,Neutral,0.9984157085418701
+PRD-03250,Pengiriman,ya mao ga mao byr uang xtra utk ongkir sana sini tukar stick,Neutral,Neutral,0.9999070167541504
+PRD-03252,Penjual / Toko,"lumayan, biar pelayanan ala kadarnya",Neutral,Neutral,0.9999558925628662
+PRD-03252,Produk / Barang,tapi di saat main kadang layar loss signal dari Wii console nya,Neutral,Negative,0.5866411924362183
+PRD-03252,Produk / Barang,trus kenapa harus beli hardisk yang begitu besar kalau isi 500game cuma 60gb,Neutral,Neutral,0.9988413453102112
+PRD-03269,Produk / Barang,Jika saya pake satu berfungsi dengan baik,Positive,Positive,0.9999240636825562
+PRD-03271,Pengiriman,akan lebih baik apabila di kirim kaya analog kanan,Positive,Positive,0.9947393536567688
+PRD-03272,Produk / Barang,barang tidak berfungsi sama sekali,Negative,Negative,0.9996764659881592
+PRD-03272,Produk / Barang,seperti membeli barang rusak,Negative,Negative,0.999936580657959
+PRD-03276,Penjual / Toko,dari customer service cuman bilang diotak atik lagi kak,Neutral,Neutral,0.9999755620956421
+PRD-03276,Produk / Barang,padahal uda sejam putar2 kabelnya dicolokan tvnya,Neutral,Neutral,0.999951958656311
+PRD-03277,Produk / Barang,"Review jujur ya, Port untuk kontroler player 1 nya nggak berfungsi",Neutral,Neutral,0.9583585262298584
+PRD-03277,Penjual / Toko,sudah coba tanya ke seller but No respon,Neutral,Neutral,0.9998725652694702
+PRD-03277,Produk / Barang,tp tetap nggak berfungsi,Neutral,Neutral,0.9612773656845093
+PRD-03282,Produk / Barang,setelah barang sampai ternyata tidak ada,Neutral,Neutral,0.9987303614616394
+PRD-03282,Produk / Barang,hati hati kalo konfirmasi kelengkapan barang,Neutral,Neutral,0.996377170085907
+PRD-03283,Penjual / Toko,"dan tidak ada penyok + PS baru di coba banyak game yg tidak mau serta dalam waktu 5 mnt PS langsung mati sendiri saat saya coba cek masalahnya ternyata kipas PS tidak menyala, saat saya tanya ke penjual ternyata PS hanya di cek sekedarnya saja",Negative,Negative,0.9997333884239197
+PRD-03283,Pengiriman,dan setelah saya komplain saya disuruh mengembalikan ksana untuk di cek dan ongkir PP saya tanggung sendiri,Neutral,Neutral,0.9995313882827759
+PRD-03283,Penjual / Toko,sangat miris saya sangat percaya dengan toko,Neutral,Neutral,0.9913882613182068
+PRD-03283,Produk / Barang,dan tenyata barang yg datang sangat tdk memuaskan,Negative,Negative,0.9998685121536255
+PRD-03290,Produk / Barang,"sering disconnect, kadang tidak berfungsi autocatch",Negative,Negative,0.9998012185096741
+PRD-03293,Kesesuaian Produk,Tidak ada mc 8Gb seperti deskripsi iklan,Neutral,Neutral,0.9999678134918213
+PRD-03293,Packaging,di paket yg saya terima hanya ada R4 sama charger plus adapter micro sd tulisan happy box,Neutral,Neutral,0.9998544454574585
+PRD-03293,Produk / Barang,mau komplen terlanjur klik terima barang,Neutral,Neutral,0.9999638795852661
+PRD-03293,Produk / Barang,Dan komplen pun akan percuma karena mc barang kecil ujungnya saya yang disangka pura2 ga terima,Neutral,Neutral,0.9995228052139282
+PRD-03294,Produk / Barang,masa gak ke isi game atau MC nya ngeblank,Neutral,Neutral,0.9999679327011108
+PRD-03294,Produk / Barang,dan harus beli kabel lagi karna salah kirim udah gt isi game sndri jadinya,Negative,Negative,0.9960474371910095
+PRD-03296,Produk / Barang,Baru 2 kali pake udah rusak,Negative,Negative,0.999976634979248
+PRD-03296,Penjual / Toko,Dibalikin ke tokonya,Neutral,Neutral,0.9999579191207886
+PRD-03296,Pengiriman,"saya minta cepet dibetulin dan dikirim hari ini juga, orangnya langsung pulang",Neutral,Neutral,0.9996261596679688
+PRD-03297,Produk / Barang,mesin agak sering hang mau ganti game,Neutral,Neutral,0.9999107122421265
+PRD-03297,Pengiriman,Selisih ongkir juga,Neutral,Neutral,0.9999736547470093
+PRD-03302,Produk / Barang,tapi setelah memakai kabel ini jadi normal charger bkn fast charger,Neutral,Neutral,0.9998056292533875
+PRD-03307,Produk / Barang,Sidik jari masih ada jdi layar kusam saja karna banyak sentuhan,Neutral,Neutral,0.999894380569458
+PRD-03307,Packaging,Terus efek kaya kertas nya gue rasa ga ada ngaruh nya,Neutral,Neutral,0.9999219179153442
+PRD-03307,Kesesuaian Produk,Tidak kaya deskripsi dan fotonya,Neutral,Neutral,0.9999669790267944
+PRD-03307,Packaging,Cuma sebatas pelindung anti gores aja si ini rasanya,Neutral,Neutral,0.9242768287658691
+PRD-03344,Pengiriman,sampai sekarang Jam Tangannya gak nyala,Neutral,Neutral,0.9998136162757874
+PRD-03346,Penjual / Toko,Pelayanan tidak baik,Negative,Negative,0.9999755620956421
+PRD-03346,Penjual / Toko,Setelah di complaint pihak penjual bilang itu hal yang normal dan disetiap kindle memang memiliki page flicker/crash,Neutral,Neutral,0.9994810223579407
+PRD-03346,Produk / Barang,di deskripsi produk tidak di jelaskan tentang hal itu,Neutral,Neutral,0.9999209642410278
+PRD-03346,Kesesuaian Produk,Minta deskripsi secara rinci,Neutral,Neutral,0.9996060729026794
+PRD-03346,Produk / Barang,dan detail sebelum membeli karena ini produk elektronik yang butuh di cek devicenya dan lain-lain,Neutral,Neutral,0.9990504384040833
+PRD-03349,Packaging,"packing hanya buble wrap, lain kali tambahkan kardus",Neutral,Neutral,0.9999542236328125
+PRD-03349,Pengiriman,"komunikasikan pengiriman dengan jelas biar tidak repot, masa dikirim terpisah case nya, mana ngga instan, dan ngga bisa dicancel",Positive,Positive,0.9999791383743286
+PRD-03358,Produk / Barang,"kecewa, sudah di tunggu hampir sebulan, barang gak sampe malah return",Negative,Negative,0.9999761581420898
+PRD-03376,Packaging,segel beda,Negative,Negative,0.9999473094940186
+PRD-03376,Packaging,seharusnya segel sein seperti yg kecil,Neutral,Neutral,0.9999299049377441
+PRD-03376,Penjual / Toko,"seller kurang paham instruksi, seperti barang repack",Neutral,Negative,0.8206053376197815
+PRD-03377,Pengiriman,"Pengiriman lama, Minta Nota Pembelian tidak di kasi",Negative,Negative,0.9999293088912964
+PRD-03386,Produk / Barang,cepat rusak,Negative,Positive,0.6875264048576355
+PRD-03399,Produk / Barang,baru dipakai 1 bulan sudah rusak,Negative,Negative,0.9999444484710693
+PRD-03403,Produk / Barang,Tekstur empuk,Positive,Positive,0.996906578540802
+PRD-03404,Produk / Barang,Tekstur empuk,Positive,Positive,0.9984651803970337
+PRD-03407,Produk / Barang,Menggunakan bahan alami,Neutral,Neutral,0.9998433589935303
+PRD-03407,Produk / Barang,Tanpa bahan pengawet,Neutral,Neutral,0.9997063279151917
+PRD-03408,Produk / Barang,barang bagus,Positive,Positive,0.9999756813049316
+PRD-03408,Packaging,packing rapih,Positive,Positive,0.9999805688858032
+PRD-03408,Penjual / Toko,"dan aman, harga murah, pegiriman cepat, thank u seller",Positive,Positive,0.9999805688858032
+PRD-03431,Packaging,packing sangat aman,Positive,Positive,0.9999285936355591
+PRD-03431,Penjual / Toko,selalu puas thx seller sukses,Positive,Positive,0.9998363256454468
+PRD-03433,Penjual / Toko,Terima kasih atas pelayanannya yang baik dan cepat senang belanja di sini semoga sukses selalu untuk tokopedianya,Positive,Positive,0.9996377229690552
+PRD-03434,Packaging,bakal langganan packing amaannnnnnn,Neutral,Neutral,0.9998884201049805
+PRD-03435,Packaging,free kardus dan bubble didlamnya,Neutral,Neutral,0.9998317956924438
+PRD-03440,Pengiriman,paket sampai dgn selamat,Neutral,Neutral,0.9741966724395752
+PRD-03448,Produk / Barang,barang ORI,Positive,Positive,0.9998762607574463
+PRD-03448,Pengiriman,cuma pengiriman nya lamaAman buat kulit bayi,Neutral,Neutral,0.9999665021896362
+PRD-03448,Produk / Barang,Menggunakan bahan alami,Neutral,Neutral,0.9998307228088379
+PRD-03448,Packaging,Packaging aman,Positive,Positive,0.9999843835830688
+PRD-03452,Pengiriman,pengiriman cepat,Positive,Positive,0.9999804496765137
+PRD-03452,Packaging,dan packing juga rapi,Positive,Positive,0.9999856948852539
+PRD-03460,Produk / Barang,bahannya bagus,Positive,Positive,0.9999713897705078
+PRD-03465,Penjual / Toko,"thankyou seller,bahannya adem cocok buat anak anak",Neutral,Neutral,0.6976078748703003
+PRD-03470,Produk / Barang,"bajunya bagus, bahannya adem, oke banget",Positive,Positive,0.9999513626098633
+PRD-03482,Packaging,packing rapih,Positive,Positive,0.999983549118042
+PRD-03482,Pengiriman,pengiriman juga lumayan cepat,Neutral,Neutral,0.999803364276886
+PRD-03483,Pengiriman,pengiriman lumayan cepat,Neutral,Neutral,0.9998466968536377
+PRD-03483,Produk / Barang,gak slah ukuran juga,Neutral,Neutral,0.999977707862854
+PRD-03494,Kesesuaian Produk,Sesuai order,Positive,Positive,0.9999861717224121
+PRD-03494,Kesesuaian Produk,Modelnya bagus dan nyaman,Positive,Positive,0.9999898672103882
+PRD-03498,Produk / Barang,Bahannya nyaman,Positive,Positive,0.9999825954437256
+PRD-03501,Kesesuaian Produk,�Produk sesuai deskripsi,Positive,Positive,0.9999841451644897
+PRD-03501,Produk / Barang,dan normal no minus �wow diluar ekspetasi �Semua fitur berfungsi baik,Positive,Positive,0.999893069267273
+PRD-03514,Penjual / Toko,best seller,Neutral,Neutral,0.9999172687530518
+PRD-03514,Pengiriman,terima kasih untuk pengiriman cepat,Positive,Positive,0.9999535083770752
+PRD-03516,Produk / Barang,"tapi mungkin ukurannya agak awkward untuk disimpan di saku (kecil engga, besar juga engga)",Neutral,Neutral,0.9997532963752747
+PRD-03516,Pengiriman,Pengirimannya juga cepat,Positive,Positive,0.9999591112136841
+PRD-03516,Produk / Barang,"Overall, puas belanja barang ini di sini",Positive,Positive,0.9999730587005615
+PRD-03519,Pengiriman,Alhamdulillah untuk pengiriman yang kedua tidak pecah,Positive,Positive,0.9999401569366455
+PRD-03519,Pengiriman,dan aman sampai tujuan,Positive,Positive,0.999984860420227
+PRD-03520,Pengiriman,bagus pengiriman rapi cuma ga sameday ya kayanya kemarin saya minta same day,Positive,Positive,0.9999814033508301
+PRD-03520,Penjual / Toko,tapi suka sama sellernya sesuai ekspetasi,Positive,Positive,0.9999507665634155
+PRD-03544,Produk / Barang,"Barang ok, pengiriman lamaa",Neutral,Neutral,0.9999767541885376
+PRD-03544,Packaging,"konfirmasi aja butuh 2 hari, packing ga banget, ga pake buble",Neutral,Neutral,0.9999279975891113
+PRD-03549,Packaging,Ini juga sama krn pesannya barengan packing baik,Positive,Positive,0.9999719858169556
+PRD-03549,Packaging,tp sbnernya bs suapaya aman di bubble wrap aja sedikit mungkin ya,Positive,Positive,0.9999428987503052
+PRD-03549,Pengiriman,soalnya saya pake grab express,Neutral,Neutral,0.9998785257339478
+PRD-03549,Packaging,klo di masukin ke kantong doang kyknya kurang aman aja,Negative,Negative,0.9998359680175781
+PRD-03549,Produk / Barang,"Tapi produk bagus, ga ada kerusakan",Positive,Positive,0.9998974800109863
+PRD-03549,Penjual / Toko,respon penjual cepat,Positive,Positive,0.9999475479125977
+PRD-03559,Kesesuaian Produk,Produk sesuai deskripsi,Positive,Positive,0.9999746084213257
+PRD-03559,Packaging,packingnya aman,Positive,Positive,0.9999771118164062
+PRD-03559,Penjual / Toko,thank's tokopedia dan toko yg terkait,Neutral,Neutral,0.9999094009399414
+PRD-03565,Pengiriman,"Pengiriman cepat, packaging oke",Positive,Positive,0.9999769926071167
+PRD-03565,Penjual / Toko,"seller ramah, recommended sih, udah berkali-kali beli di sini",Positive,Positive,0.9999552965164185
+PRD-03565,Produk / Barang,"Kualitas juga oke, mantapp min, tingkatkan",Neutral,Neutral,0.9999197721481323
+PRD-03571,Packaging,Packing,Neutral,Neutral,0.9998531341552734
+PRD-03571,Packaging,dan kemasan Baik,Positive,Positive,0.9999760389328003
+PRD-03571,Kesesuaian Produk,"dan aman, Jumlah order sesuai",Positive,Positive,0.9999899864196777
+PRD-03571,Pengiriman,dan telah diterima komplit,Neutral,Neutral,0.9853830337524414
+PRD-03571,Produk / Barang,Terima kasih semoga batere dan lainnya awet digunakan,Positive,Positive,0.9999288320541382
+PRD-03572,Produk / Barang,udah di tes baterai compatibel ane pake DSLR 1100D,Neutral,Neutral,0.9999589920043945
+PRD-03585,Produk / Barang,kameranya bagus banget,Positive,Positive,0.9999805688858032
+PRD-03585,Pengiriman,"pengirimannya cepat, penjualnya",Positive,Positive,0.9999674558639526
+PRD-03585,Penjual / Toko,"juga ramah banget, suka banget belanja disini",Positive,Positive,0.999729335308075
+PRD-03597,Produk / Barang,Barang sesuai,Positive,Positive,0.9999865293502808
+PRD-03597,Produk / Barang,Bahannya spundbond,Neutral,Neutral,0.9999527931213379
+PRD-03597,Produk / Barang,"Pesen 1, dpt ukuran -+ 110cm�160cm",Neutral,Neutral,0.9999547004699707
+PRD-03601,Produk / Barang,"barang sesuai kualitas oke, rekomendasi seller ni",Positive,Positive,0.9999861717224121
+PRD-03607,Produk / Barang,barang sesuai,Positive,Positive,0.9999902248382568
+PRD-03607,Packaging,packing aman,Positive,Positive,0.9999805688858032
+PRD-03607,Pengiriman,cepat sampai,Positive,Positive,0.999984622001648
+PRD-03622,Produk / Barang,Teksturnya creamy,Neutral,Neutral,0.9999434947967529
+PRD-03622,Packaging,Packaging aman,Positive,Positive,0.9999680519104004
+PRD-03626,Produk / Barang,tapi warna yang ini ga terlalu out as much i expected,Neutral,Neutral,0.9998821020126343
+PRD-03629,Kesesuaian Produk,diluar ekspektasi,Neutral,Neutral,0.9999582767486572
+PRD-03650,Produk / Barang,barang ny lumayan sesuai dgn harga,Neutral,Neutral,0.9996277093887329
+PRD-03652,Produk / Barang,Mohon pendataan barang lebih cermat lagi,Neutral,Neutral,0.8218388557434082
+PRD-03659,Produk / Barang,Barang sampenya lama,Negative,Negative,0.9999727010726929
+PRD-03659,Packaging,Box diterima dalam kondisi yang sudah rusak,Negative,Negative,0.9999474287033081
+PRD-03660,Produk / Barang,tapi ternyata produknya belum saya terima sampai hari ini,Neutral,Neutral,0.9994810223579407
+PRD-03664,Pengiriman,jujur kecewa karena yg di kirim bukam Choco Brown,Negative,Negative,0.9999725818634033
+PRD-03664,Pengiriman,tapi yg di kirim malah Sunny Gold,Neutral,Neutral,0.9999161958694458
+PRD-03679,Packaging,di packing luar,Neutral,Neutral,0.9999072551727295
+PRD-03679,Produk / Barang,dan dalam produk nya tidak bersegel,Neutral,Neutral,0.9996176958084106
+PRD-03679,Penjual / Toko,info dari admin seller setelah chat,Neutral,Neutral,0.9998911619186401
+PRD-03679,Produk / Barang,produk memang tidak bersegel,Neutral,Neutral,0.9997724890708923
+PRD-03679,Penjual / Toko,dan info nya di klaim oleh admin penjual original,Positive,Positive,0.9999524354934692
+PRD-03679,Kesesuaian Produk,"agar di cantum kan di deskripsi agar pembeli jadi tau, dan layak jadi pilihan atau tidak nya untuk di kulit wajah nya",Neutral,Neutral,0.9984410405158997
+PRD-03682,Pengiriman,masalah pada pengiriman seperti biasa,Neutral,Neutral,0.9969409108161926
+PRD-03684,Produk / Barang,"pesanan udh selesai apaan, orang barang tidak di Terima, sudah ajukan komplain, nungguin lama, sampe saiki ga dpt barang malah di minta penilaian barang",Negative,Neutral,0.9270579218864441
+PRD-03687,Packaging,"Segelnya sudah terbuka, maskernya crumpled, dan karena beli yg hitam jadi ga keliatan apakah ini beneran masker baru atau bukan/sudah kotor :(",Negative,Negative,0.9884155988693237
+PRD-03701,Produk / Barang,kualitas barang mengecewakan,Negative,Negative,0.9999796152114868
+PRD-03715,Produk / Barang,saran saja kepada pihak penjual untuk cek terlebih dahulu barang yg mau dikirim jangan barang yg gak sesuai dikirim,Negative,Negative,0.7022895812988281
+PRD-03718,Produk / Barang,botol pecah,Negative,Negative,0.9999485015869141
+PRD-03721,Produk / Barang,kecewa krn barang di dlm box ketika dibuka sudah pecah,Negative,Negative,0.9999411106109619
+PRD-03721,Produk / Barang,botol pecah dibagian bawah sehingga isinya tdk ada yg tersisa,Negative,Negative,0.9998657703399658
+PRD-03748,Produk / Barang,jadi sprt barang udah lama,Negative,Negative,0.9999580383300781
+PRD-03755,Pengiriman,"FREE ONGKIR, BIASANYA DIKIRIM DNG SI CEPAT REGULER",Positive,Positive,0.9998576641082764
+PRD-03755,Pengiriman,Tapi KALI INI DIKIRIMNYA DENGAN SI CEPAT HALU,Positive,Positive,0.9996138215065002
+PRD-03755,Packaging,"KARDUS PENYOK,TERBUKA, BERANTAKAN",Negative,Negative,0.9999698400497437
+PRD-03755,Kesesuaian Produk,SANGAT BURUK DAN JENIS DELIVERY TIDAK SESUAI DENGAN YG ADA DIAPLIKASI,Negative,Negative,0.9999884366989136
+PRD-03757,Produk / Barang,"saya sungguh kecewa dg membeli masker produk ini, krn isinya yh seharusnya 1 dos 20 pieces, ternyata ada 5 pieces masker tdk ada talinya shg tdk bisa digunakan sebagaimana mestinya, mohon perhatiannya, tks",Negative,Negative,0.9998321533203125
+PRD-03767,Produk / Barang,"rupanya cairan ini mengandung oil yg buat korosi material f600 dan garansi diffuser nya pun jd void, parah ah",Negative,Negative,0.9995701909065247
+PRD-03772,Pengiriman,Pengiriman lama,Negative,Negative,0.9999673366546631
+PRD-03805,Produk / Barang,tp dr 2 barang yg saya pesan,Neutral,Neutral,0.999944806098938
+PRD-03805,Pengiriman,"cm dikirim 1 item, alat pel aja",Neutral,Neutral,0.9999673366546631
+PRD-03805,Pengiriman,jepitan jemurannya gak dikirim,Neutral,Neutral,0.9999747276306152
+PRD-03805,Penjual / Toko,dan trnyt penjualnya malah kasar yah,Negative,Negative,0.9999678134918213
+PRD-03805,Pengiriman,"pake ngancem kl ksh bintang 1, mrk tdk akan bantu ngecek ke bagian pengiriman",Neutral,Neutral,0.9999136924743652
+PRD-03806,Produk / Barang,barang yg dikirim beda jauh,Negative,Negative,0.9999637603759766
+PRD-03815,Produk / Barang,"Bahan kulitnya panas, kursi kurang empuk, standar aj",Negative,Negative,0.9999452829360962
+PRD-03819,Produk / Barang,sangat disayangkan Karna harga nya lumayan mahal utk yg kualitas yg seperti ini,Neutral,Negative,0.9915159940719604
+PRD-03821,Penjual / Toko,"kunci bagian depan kendur alias tidak kencang, dan respon seller sangat tidak memuaskan",Negative,Negative,0.9999514818191528
+PRD-03828,Packaging,"gak ngerti model kardusnya kyk apa, ada tanduknya",Neutral,Neutral,0.9998766183853149
+PRD-03828,Produk / Barang,tp kotaknya gak disesuaikan,Neutral,Neutral,0.999954342842102
+PRD-03828,Packaging,"kardusnya sampai bolong, tanduknya patah",Neutral,Neutral,0.9883042573928833
+PRD-03828,Packaging,pdhl bubble warpnya udh bnyk bngt,Neutral,Neutral,0.9999195337295532
+PRD-03828,Packaging,jd kardus kemasannya yg gak diperuntukan utk barangnya,Neutral,Neutral,0.9998958110809326
+PRD-03828,Packaging,better dikeluarkan packing kardus ulang biar aman,Positive,Positive,0.9998337030410767
+PRD-03832,Produk / Barang,beli pertama warna biru,Neutral,Neutral,0.9999171495437622
+PRD-03832,Packaging,packing hanya plastik hitam,Neutral,Neutral,0.9995724558830261
+PRD-03832,Pengiriman,kurir instant datang2 lemas,Neutral,Neutral,0.9999390840530396
+PRD-03832,Pengiriman,katanya paket sempat jatuh,Neutral,Neutral,0.9998869895935059
+PRD-03832,Packaging,"dan terseret sedikit, plastik dan bantal sobek",Neutral,Neutral,0.9996472597122192
+PRD-03832,Pengiriman,kurir beratnggung jawab,Neutral,Neutral,0.9999489784240723
+PRD-03832,Penjual / Toko,dan pesankan lagi warna hitam pakai toko online lain,Neutral,Neutral,0.9999251365661621
+PRD-03832,Pengiriman,hari ini tiba sama aja cuma dimasukkan plastik kresek,Neutral,Neutral,0.9999181032180786
+PRD-03832,Packaging,"boleh sedikit usaha bungkus agak tebalan lah, pakai bubble wrap murah kok",Positive,Positive,0.9925794005393982
+PRD-03832,Packaging,kalau yang pertama pakai bubble wrap pasti ngga akan sobek plastik dan sarung bantalnya,Neutral,Neutral,0.9992212057113647
+PRD-03832,Produk / Barang,barang lumayan karena pelit packing ya beginilah,Neutral,Neutral,0.966559886932373
+PRD-03850,Packaging,Tidak ada outer box & fastener,Neutral,Neutral,0.9999462366104126
+PRD-03850,Packaging,Barang sudah banyak goresan & segel kertas sobek,Neutral,Neutral,0.9209396243095398
+PRD-03858,Pengiriman,"charger nya ada di dalam alatnya, jadi jelas bukan kesalahan pengiriman",Positive,Positive,0.9999128580093384
+PRD-03860,Produk / Barang,Barang cuma bs dipakai seminggu,Neutral,Neutral,0.9999680519104004
+PRD-03860,Produk / Barang,barang cm tahan seminggu,Neutral,Positive,0.9929265379905701
+PRD-03861,Produk / Barang,kualitasnya jeles banget gak dicek dulu sebelum dikirim,Neutral,Neutral,0.9999536275863647
+PRD-03887,Produk / Barang,Barang nya robek,Negative,Negative,0.9999593496322632
+PRD-03887,Penjual / Toko,"dan penyok2, di chat ke penjualnya malah bilang wajar karna produksi masal",Negative,Negative,0.9999336004257202
+PRD-03887,Pengiriman,Kan sebelum di kirim harus nya di cek dulu,Neutral,Neutral,0.9999395608901978
+PRD-03902,Pengiriman,Pengiriman lama,Negative,Negative,0.9999592304229736
+PRD-03905,Pengiriman,"parah sih bukunya ada yang sobek, lain kali cek dulu kondisi bukunya sebelum kirim",Negative,Negative,0.999963641166687
+PRD-03940,Packaging,Packing jg kurang,Neutral,Neutral,0.9999371767044067
+PRD-03946,Produk / Barang,Produk belum diterima,Neutral,Neutral,0.999032735824585
+PRD-03946,Pengiriman,tetapi status sudah diterima,Neutral,Neutral,0.9999721050262451
+PRD-03946,Pengiriman,Pengiriman barangnya gak jelas,Negative,Negative,0.999985933303833
+PRD-03948,Penjual / Toko,Ini seller tidak berkualitas,Negative,Negative,0.9999338388442993
+PRD-03948,Produk / Barang,dan barang yg dikirim tidak semua nya,Neutral,Neutral,0.9999409914016724
+PRD-03948,Pengiriman,dan bertahap 2 x kirim,Neutral,Neutral,0.9999213218688965
+PRD-03948,Pengiriman,Dan ongkos kirim yg dibayar sameday ternyata dikirim berhari2 kemudian,Neutral,Neutral,0.9999147653579712
+PRD-03948,Penjual / Toko,"TIDAK RECOMMENDED SELLER, JANGAN BUANG WAKTU ANDA DENGAN SELLER INI",Negative,Negative,0.8729977011680603
+PRD-03959,Pengiriman,Awalnya salah kirim judul dulu jadi lama bolak-balikin yang salah kirim dulu,Negative,Negative,0.999963641166687
+PRD-03962,Pengiriman,"Lama sekali sampainya, pesan rabu baru hari senin sampai",Negative,Negative,0.9999808073043823
+PRD-03963,Packaging,"komiknya ada yg udah kuning kertasnya, stok lama sepertinya",Negative,Negative,0.9998946189880371
+PRD-03966,Produk / Barang,"Agak kecewa, pesan biru atau hitam datang yg warna merah",Negative,Negative,0.9999529123306274
+PRD-03997,Packaging,"Bagian dalam cover kotor, halaman terakhir kotor, juga packaging kurang aman, jd bagian atas buku agak terlipat",Negative,Negative,0.999964714050293
+PRD-04005,Produk / Barang,Barang yang dikirimkan tidak sesuai dengan orderan saya,Negative,Negative,0.9999817609786987
+PRD-04005,Produk / Barang,Lalu barang saya yang kurang bagaimana,Neutral,Neutral,0.9999487400054932
+PRD-04005,Penjual / Toko,Sudah saya komplain kalo penjual tidak merespon,Neutral,Neutral,0.9828057885169983
+PRD-04010,Penjual / Toko,harus lebih kompak lagi antara owner & admin,Neutral,Neutral,0.9954354166984558
+PRD-04010,Produk / Barang,"perhatikan stock barang, jangan kecewakan konsumen, Terima kasih",Neutral,Neutral,0.999754011631012
+PRD-04019,Produk / Barang,Barang bagus,Positive,Positive,0.9999765157699585
+PRD-04019,Pengiriman,tapi estimasi tiba dilokasi tidak sesuai di aplikasi,Negative,Negative,0.9999634027481079
+PRD-04019,Penjual / Toko,Semoga pelayanannya dapat ditingkatkan,Neutral,Neutral,0.9999383687973022
+PRD-04020,Produk / Barang,bahan katun,Neutral,Neutral,0.9999610185623169
+PRD-04020,Produk / Barang,minta warna hitam dan abu,Neutral,Neutral,0.9999290704727173
+PRD-04035,Produk / Barang,"Barang tdk sesuai yg sy pesan,otomatis tdk bisa dipakai",Negative,Negative,0.9999502897262573
+PRD-04049,Packaging,packing sangat kacau,Neutral,Neutral,0.85903400182724
+PRD-04049,Packaging,hanya bubble wrap tipis sehingga koper rusak,Negative,Negative,0.9999610185623169
+PRD-04053,Produk / Barang,Barangnya palsu atau gimana,Negative,Negative,0.9999481439590454
+PRD-04053,Produk / Barang,JANGAN MAU BELI PRODUK INI,Neutral,Neutral,0.9999570846557617
+PRD-04081,Penjual / Toko,pihak penjual tidak ada respon,Neutral,Neutral,0.999245285987854
+PRD-04087,Produk / Barang,"Hmmmm barang kurang kokoh, tidak bisa utk menyimpan barang berat",Negative,Negative,0.9999657869338989
+PRD-04091,Produk / Barang,over price dgn kualitas barang yg tidak kokoh dan melorot2,Negative,Negative,0.9998941421508789
+PRD-04091,Penjual / Toko,Untuk seller ini saya review jujur ya jgn sembarangan bilang gak jujur,Neutral,Neutral,0.9998530149459839
+PRD-04091,Produk / Barang,harga anda sama kualitas gak sesuai,Negative,Negative,0.9999210834503174
+PRD-04091,Penjual / Toko,"Yg gak jujur adalah anda sendiri yg membujuk saya via chat merubah review dengan iming2 free gift, saya tolak krn itu membohongi diri saya sendiri",Neutral,Neutral,0.9952735304832458
+PRD-04099,Penjual / Toko,TOKO PENIPU,Neutral,Negative,0.7192904949188232
+PRD-04106,Produk / Barang,tp nasi bau dan berair,Negative,Negative,0.9998620748519897
+PRD-04106,Produk / Barang,tp tidak bs di ganti barang baru dr toko ini tidak seperti toko2 lain yg kalo barang rusak itungan hari ada garansi toko bs di tukar dgn yg baru bukan diservice seperti yg di sarankan toko,Negative,Negative,0.9479058980941772
+PRD-04109,Produk / Barang,Harga di struk yang dimasukkan di kotaknya beda dengan harga yang ditampilkan di tokopedia,Negative,Negative,0.9999574422836304
+PRD-04109,Kesesuaian Produk,Di struk beda jauh harganya,Negative,Negative,0.9999431371688843
+PRD-04115,Produk / Barang,Lampunya sering error,Negative,Negative,0.9998537302017212
+PRD-04120,Produk / Barang,ada suara glodak glodak saat di hidupkan,Neutral,Neutral,0.9998294115066528
+PRD-04131,Produk / Barang,barang pecah,Negative,Negative,0.9999184608459473
+PRD-04131,Penjual / Toko,ndak tau dr seller apa ekspedisinya,Neutral,Neutral,0.9999767541885376
+PRD-04131,Produk / Barang,bgtu dibuka malah pecah,Negative,Negative,0.9999433755874634
+PRD-04131,Produk / Barang,barang cm dilapisi satu lapis bublewarp tipis,Negative,Negative,0.999980092048645
+PRD-04144,Produk / Barang,Lampu tidak berfungsi sebagaimana mestinya,Negative,Negative,0.9987503290176392
+PRD-04144,Produk / Barang,Tidak bisa berganti warna maupun dimatikan,Negative,Negative,0.9970672726631165
+PRD-04144,Produk / Barang,padahal sudah mengeklik tombol DPI,Neutral,Neutral,0.9999593496322632
+PRD-04144,Produk / Barang,Warna merah menyakitkan di mata saya dan malah mirip mouse 10an ribu,Neutral,Neutral,0.9997407793998718
+PRD-04144,Pengiriman,Sudah mengirim pesan ke seller,Neutral,Neutral,0.9999481439590454
+PRD-04144,Penjual / Toko,tapi tidak ada respon selama lebih dari 12 jam,Neutral,Neutral,0.994850218296051
+PRD-04144,Produk / Barang,Saya baru kali ini membeli produk dari aula dan merasa kecewa,Negative,Negative,0.9999649524688721
+PRD-04166,Produk / Barang,Alhamdulillah bos barangnya sesuai pesanan nyampe dalam waktu 3 hari luar biasa Terima kasih banyak Semoga lancar jaya,Positive,Positive,0.9999730587005615
+PRD-04166,Penjual / Toko,dan untuk teman-teman jangan ragu untuk belanja di toko ini terima kasih,Neutral,Neutral,0.9990707635879517
+PRD-04174,Produk / Barang,Mesin sesuai yg dibutuhkan,Positive,Positive,0.9999936819076538
+PRD-04174,Penjual / Toko,"Cs nya juga ramah, menjawab semua pertanyaan apa yg kita butuhkan",Positive,Positive,0.9999309778213501
+PRD-04186,Produk / Barang,keren banget barangnya,Positive,Positive,0.9999567270278931
+PRD-04186,Produk / Barang,batrenya sumpah awet banget,Positive,Positive,0.9999692440032959
+PRD-04186,Produk / Barang,volumenya juga gede dan ringan,Neutral,Neutral,0.9992520213127136
+PRD-04188,Produk / Barang,Makasi gan barang dah sampai aman,Positive,Positive,0.9999560117721558
+PRD-04188,Produk / Barang,"dan langsung dipakai, barangnya bagus, slalu memuaskan terus belanja disini",Positive,Positive,0.9999111890792847
+PRD-04212,Produk / Barang,Jamnya berfungsi normal,Neutral,Neutral,0.9996931552886963
+PRD-04212,Produk / Barang,Bahannya bagus,Positive,Positive,0.9999786615371704
+PRD-04212,Kesesuaian Produk,Ukuran sesuai,Positive,Positive,0.9999833106994629
+PRD-04217,Produk / Barang,kualitas sesuai harganya,Positive,Positive,0.9999779462814331
+PRD-04219,Produk / Barang,bahan,Neutral,Neutral,0.9999632835388184
+PRD-04219,Kesesuaian Produk,"dan model bagus, hanya saja size terlalu kecil udah up 1 size masih ngepas",Positive,Positive,0.999970555305481
+PRD-04219,Kesesuaian Produk,Modelnya kekinian,Neutral,Neutral,0.9999101161956787
+PRD-04221,Kesesuaian Produk,Ukuran sesuai,Positive,Positive,0.9999827146530151
+PRD-04221,Produk / Barang,Bahannya tebal,Positive,Positive,0.9998207688331604
+PRD-04221,Produk / Barang,Jahitannya rapi,Positive,Positive,0.9999873638153076
+PRD-04221,Kesesuaian Produk,Modelnya kekinian,Neutral,Neutral,0.99992835521698
+PRD-04221,Packaging,Packaging-nya rapi,Positive,Positive,0.9999837875366211
+PRD-04221,Packaging,Packaging aman,Positive,Positive,0.9999721050262451
+PRD-04222,Kesesuaian Produk,Ukuran sesuai,Positive,Positive,0.9999815225601196
+PRD-04222,Packaging,Packaging-nya rapi,Positive,Positive,0.999985933303833
+PRD-04226,Produk / Barang,barang sudah sampai,Neutral,Neutral,0.9998795986175537
+PRD-04226,Produk / Barang,tapi kualitas barang tdk ekonomis,Neutral,Negative,0.9920944571495056
+PRD-04226,Penjual / Toko,recommended seller nih,Positive,Positive,0.9998679161071777
+PRD-04229,Produk / Barang,Bahan tipis,Negative,Negative,0.9999783039093018
+PRD-04229,Penjual / Toko,"seller ramah, ekspedisi cpt",Positive,Positive,0.9999191761016846
+PRD-04238,Pengiriman,"pengiriman cepat, harga murah",Positive,Positive,0.9999693632125854
+PRD-04238,Produk / Barang,bahan sesuai harga,Positive,Positive,0.9999880790710449
+PRD-04245,Penjual / Toko,respon cepat barang sesuai pesanan,Positive,Positive,0.9999707937240601
+PRD-04270,Packaging,packing rapi,Positive,Positive,0.9999778270721436
+PRD-04270,Pengiriman,pengiriman cepat,Positive,Positive,0.9999758005142212
+PRD-04271,Penjual / Toko,seller jg baik,Positive,Positive,0.9999524354934692
+PRD-04271,Pengiriman,pengiriman jg kilat,Neutral,Neutral,0.9999170303344727
+PRD-04273,Penjual / Toko,penjual ramah n fast respon,Positive,Positive,0.9999086856842041
+PRD-04278,Produk / Barang,"bahannya halus, jahitan juga rapi",Positive,Positive,0.9999804496765137
+PRD-04288,Produk / Barang,"saya pesan 90 pcs , semuanya pas qty nya dan tidak ada yg cacat, 1 per 1 ada mainan nya",Negative,Negative,0.9959988594055176
+PRD-04288,Pengiriman,pengiriman brg juga cepat,Positive,Positive,0.999957799911499
+PRD-04288,Penjual / Toko,terima kasih yaahh seller,Neutral,Neutral,0.9999463558197021
+PRD-04297,Kesesuaian Produk,Lucu tasnya murah sesuai harga sih kualitasnya,Positive,Positive,0.999649167060852
+PRD-04300,Produk / Barang,barangnya bagus,Positive,Positive,0.9999749660491943
+PRD-04304,Produk / Barang,Tks barang sudah sampai,Neutral,Neutral,0.999874472618103
+PRD-04309,Produk / Barang,"bagus banget barang nya, aku kan pake promo lagi, jadi nya terjangkau banget buat anak sekolah kaya aku",Positive,Positive,0.99993896484375
+PRD-04318,Produk / Barang,barangnya bagus harganya murah,Positive,Positive,0.9998579025268555
+PRD-04319,Produk / Barang,Bahannya tipis & agak kasar,Negative,Negative,0.9999796152114868
+PRD-04319,Pengiriman,Pengiriman cepet,Neutral,Neutral,0.9999526739120483
+PRD-04320,Pengiriman,pengiriman oke,Neutral,Neutral,0.9999804496765137
+PRD-04320,Produk / Barang,"produk datang dalam kondisi baik, jumlah benar",Positive,Positive,0.9999680519104004
+PRD-04320,Produk / Barang,tetapi warna salah :( gapapa makasih yaa,Neutral,Negative,0.5280458927154541
+PRD-04332,Produk / Barang,Jahitan rapi,Positive,Positive,0.999984622001648
+PRD-04334,Kesesuaian Produk,"warnanya beda dgn gambar, Tidak menerawang",Negative,Negative,0.9999185800552368
+PRD-04334,Produk / Barang,Bahannya adem,Neutral,Neutral,0.9999374151229858
+PRD-04336,Produk / Barang,Bahannya tebal,Positive,Positive,0.999860405921936
+PRD-04336,Produk / Barang,Warnanya cantik,Neutral,Neutral,0.9999511241912842
+PRD-04336,Kesesuaian Produk,Ukuran sesuai,Positive,Positive,0.9999815225601196
+PRD-04336,Kesesuaian Produk,Modelnya Simple,Neutral,Neutral,0.9999282360076904
+PRD-04336,Produk / Barang,Bahannya adem,Neutral,Neutral,0.9999555349349976
+PRD-04347,Pengiriman,pesanan sdh diterima dengan baik,Positive,Positive,0.9999771118164062
+PRD-04353,Produk / Barang,Bahannya adem,Neutral,Neutral,0.9999649524688721
+PRD-04353,Produk / Barang,Warnanya cantik,Neutral,Neutral,0.9999526739120483
+PRD-04353,Kesesuaian Produk,Ukuran sesuai,Positive,Positive,0.9999790191650391
+PRD-04354,Kesesuaian Produk,Ukuran sesuai,Positive,Positive,0.9999825954437256
+PRD-04354,Produk / Barang,Bahannya adem,Neutral,Neutral,0.999948263168335
+PRD-04354,Produk / Barang,Jahitan rapi,Positive,Positive,0.9999879598617554
+PRD-04354,Produk / Barang,Warnanya cantik,Neutral,Neutral,0.999940037727356
+PRD-04354,Kesesuaian Produk,Modelnya cantik,Neutral,Neutral,0.9996581077575684
+PRD-04361,Produk / Barang,Warnanya cantik,Neutral,Neutral,0.9999513626098633
+PRD-04361,Kesesuaian Produk,Ukuran sesuai,Positive,Positive,0.9999803304672241
+PRD-04361,Produk / Barang,Bahannya lembut,Positive,Positive,0.9999746084213257
+PRD-04361,Kesesuaian Produk,maaf foto nya pocketnya aja,Neutral,Neutral,0.9999786615371704
+PRD-04363,Pengiriman,Alhamdulillah paketan nya sudah sampai,Neutral,Neutral,0.9995597004890442
+PRD-04363,Kesesuaian Produk,"sesuai gambar nya, trimakasih",Positive,Positive,0.9999821186065674
+PRD-04365,Produk / Barang,Bahan berkualitas,Positive,Positive,0.9999817609786987
+PRD-04365,Kesesuaian Produk,Ukuran sesuai,Positive,Positive,0.9999847412109375
+PRD-04365,Produk / Barang,Warnanya sesuai,Positive,Positive,0.9999822378158569
+PRD-04365,Kesesuaian Produk,Modelnya keren,Positive,Positive,0.9999629259109497
+PRD-04365,Produk / Barang,Bahan menyerap keringat,Neutral,Neutral,0.9994648098945618
+PRD-04371,Produk / Barang,Jahitan rapi,Positive,Positive,0.9999867677688599
+PRD-04371,Produk / Barang,Warnanya cantik,Neutral,Neutral,0.9999152421951294
+PRD-04381,Produk / Barang,Warnanya cantik,Neutral,Neutral,0.9999517202377319
+PRD-04381,Pengiriman,pesanan cepat sampai,Positive,Positive,0.9999735355377197
+PRD-04381,Penjual / Toko,Baru pertama belanja d toko ini tidak mengecewakan,Positive,Positive,0.9982764720916748
+PRD-04391,Produk / Barang,Jahitan rapi,Positive,Positive,0.9999868869781494
+PRD-04391,Produk / Barang,Bahannya adem,Neutral,Neutral,0.9999396800994873
+PRD-04391,Produk / Barang,Warnanya cantik,Neutral,Neutral,0.9999490976333618
+PRD-04391,Kesesuaian Produk,Modelnya cantik,Neutral,Neutral,0.9996137022972107
+PRD-04392,Produk / Barang,barang bagus,Positive,Positive,0.9999761581420898
+PRD-04392,Produk / Barang,Bahannya adem,Neutral,Neutral,0.9999608993530273
+PRD-04392,Kesesuaian Produk,Modelnya cantik,Neutral,Neutral,0.9995195865631104
+PRD-04395,Produk / Barang,Bahannya adem,Neutral,Neutral,0.9998996257781982
+PRD-04395,Produk / Barang,Jahitan rapi,Positive,Positive,0.9999868869781494
+PRD-04398,Produk / Barang,Bahannya adem,Neutral,Neutral,0.9999631643295288
+PRD-04398,Produk / Barang,Jahitan rapi,Positive,Positive,0.9999878406524658
+PRD-04398,Produk / Barang,Warnanya cantik,Neutral,Neutral,0.9999430179595947
+PRD-04412,Penjual / Toko,respon sebenernya cepet,Neutral,Neutral,0.999941349029541
+PRD-04412,Produk / Barang,tapi pas sampe barang nya ada penyok dikit tp g masalah,Negative,Negative,0.9958491325378418
+PRD-04412,Pengiriman,untuk kuncian sampai sekrang g bisa,Neutral,Neutral,0.9994024038314819
+PRD-04419,Kesesuaian Produk,Fittingnya kurang sesuai dgn apa yg diharapkan sih,Negative,Negative,0.9999115467071533
+PRD-04419,Produk / Barang,Tapi bahannya enak lah,Neutral,Neutral,0.9999535083770752
+PRD-04422,Produk / Barang,Barang nya kotor banyak bintik hitam dan bintik putih mungkin jamuran,Negative,Negative,0.9998973608016968
+PRD-04424,Produk / Barang,barang sudah sampai beberapa hari,Neutral,Neutral,0.9994891881942749
+PRD-04424,Produk / Barang,dan mau dipakai ternyata ada jahitan di dalam yg terbuka,Neutral,Neutral,0.9999507665634155
+PRD-04426,Produk / Barang,"jahitan tidak rapih, Ada 2 jahitan sambungan depan Dan samping",Negative,Negative,0.9999843835830688
+PRD-04427,Produk / Barang,ada sedikit cacat lipatan jahitannya,Negative,Negative,0.9999388456344604
+PRD-04442,Produk / Barang,Produk swallow,Neutral,Neutral,0.9999668598175049
+PRD-04442,Kesesuaian Produk,tp ukuran yg dikirim tdk sesuai deskripsi,Negative,Negative,0.9999752044677734
+PRD-04442,Penjual / Toko,"Saya tanya, seller ga respon",Neutral,Neutral,0.9999133348464966
+PRD-04483,Pengiriman,Minta size 43 42 40 dikirim 42 semuanya tanpa ada konfirmasi dahulu,Neutral,Neutral,0.9999490976333618
+PRD-04490,Penjual / Toko,Pelayanan sangat buruk,Negative,Negative,0.999987006187439
+PRD-04490,Kesesuaian Produk,Sampe salah warna hal yg fatal sekali,Neutral,Negative,0.9999517202377319
+PRD-04492,Pengiriman,"minta size 43 yg dikirim size 44, kebesaran gk bs saya pakai,bagaimna",Negative,Neutral,0.9999425411224365
+PRD-04499,Packaging,tidak dikemas dobel plastik seperti beli gorengan,Neutral,Neutral,0.999907374382019
+PRD-04499,Produk / Barang,dan jahitan ada yg tidak rapih,Negative,Negative,0.9999657869338989
+PRD-04506,Pengiriman,yg dikirim graay sih hmmm,Neutral,Neutral,0.9999767541885376
+PRD-04512,Kesesuaian Produk,ukuran tidak sesuai,Negative,Negative,0.9999836683273315
+PRD-04517,Pengiriman,Pengiriman lama sekali,Negative,Negative,0.9999740123748779
+PRD-04517,Penjual / Toko,Respon penjual jg lambat,Negative,Negative,0.9999784231185913
+PRD-04518,Produk / Barang,Bahan bukan katun asli,Positive,Positive,0.9950258135795593
+PRD-04552,Produk / Barang,"bahannya jujur kurang puas,warna sih oklah",Negative,Negative,0.9998589754104614
+PRD-04563,Produk / Barang,"yg hitam beli disini bahan kaku, embos ga ada di dalam, saku untuk uang hanya ada 1 tdk 2 seperti yg coklat",Neutral,Neutral,0.9737010598182678
+PRD-04563,Produk / Barang,dan jahitan lebih rapih,Positive,Positive,0.9999370574951172
+PRD-04567,Produk / Barang,bahan tipis,Negative,Negative,0.9999803304672241
+PRD-04582,Produk / Barang,bahan nya tipis,Negative,Negative,0.9999862909317017
+PRD-04619,Penjual / Toko,kalo udah bayar dicuekin sama penjualnya,Neutral,Neutral,0.9999463558197021
+PRD-04619,Penjual / Toko,- chat 3 januari 2021 di respon,Neutral,Neutral,0.9996974468231201
+PRD-04619,Pengiriman,- order 3 januari 2021 jam 11 siang dengan kurir grab same-day - barang sampai 4 januari 2021 jam 3 sore,Neutral,Neutral,0.9995500445365906
+PRD-04619,Pengiriman,KALO UJUNG UJUNGNYA GAK SAMPAI TUJUAN DI HARI YG SAMA NGAPAIN BAYAR ONGKIR MAHAL PAKAI GRAB,Negative,Negative,0.9999774694442749
+PRD-04632,Produk / Barang,speaker dan mic nya ga bunyi,Neutral,Neutral,0.9999349117279053
+PRD-04635,Produk / Barang,Memang sih murah barangnya,Positive,Positive,0.999850869178772
+PRD-04635,Produk / Barang,Btw ini sy yg ga bisa make nya apa barangnya yg rusak ya,Negative,Negative,0.9997397065162659
+PRD-04635,Produk / Barang,Udh pake splitter jg ga fungsi,Neutral,Neutral,0.9998893737792969
+PRD-04647,Produk / Barang,Tidak ada pengaruh besar kecil suara,Neutral,Neutral,0.9980283379554749
+PRD-04658,Produk / Barang,"Suaranya bagus, jernih",Positive,Positive,0.9999614953994751
+PRD-04660,Penjual / Toko,"bagus kokoh, sellernya ramah beut eyyy puas deh bakal repurchase lagi",Positive,Positive,0.9999562501907349
+PRD-04667,Produk / Barang,barang sudah sampai,Neutral,Neutral,0.9998319149017334
+PRD-04668,Penjual / Toko,pelayanan memuaskan,Positive,Positive,0.999971866607666
+PRD-04668,Produk / Barang,dan barang sesuai,Positive,Positive,0.9999856948852539
+PRD-04698,Produk / Barang,Barangnya mulus,Positive,Positive,0.9999758005142212
+PRD-04700,Produk / Barang,barang ok,Neutral,Neutral,0.9999666213989258
+PRD-04700,Pengiriman,pengiriman cepat recommended seller,Positive,Positive,0.9999526739120483
+PRD-04703,Packaging,Packing Bagus,Positive,Positive,0.9999638795852661
+PRD-04703,Kesesuaian Produk,kelengkapan sesuai,Positive,Positive,0.9999762773513794
+PRD-04710,Kesesuaian Produk,kelengkapan sesuai,Positive,Positive,0.9999815225601196
+PRD-04710,Produk / Barang,Sudah dites dan berfungsi normal,Neutral,Neutral,0.9990429282188416
+PRD-04710,Penjual / Toko,thank you seller,Neutral,Neutral,0.9999511241912842
+PRD-04720,Penjual / Toko,baik pelayanan maupun produk dan packaging nya,Positive,Positive,0.9368643164634705
+PRD-04720,Produk / Barang,Barang sesuai dengan yang di request + original,Positive,Positive,0.9999761581420898
+PRD-04720,Packaging,Packaging nya bagus,Positive,Positive,0.9999788999557495
+PRD-04720,Packaging,dengan bubble wrap yang tebal juga dilapisi kardus,Positive,Positive,0.998604953289032
+PRD-04720,Pengiriman,jadi aman deh selama pengiriman,Positive,Positive,0.999981164932251
+PRD-04729,Produk / Barang,Barangnya bagus pengirimannya cepat,Positive,Positive,0.9999700784683228
+PRD-04729,Penjual / Toko,cuma kekurangan agan satu ini yaitu terlalu baik dan ramah,Positive,Positive,0.9561429023742676
+PRD-04729,Pengiriman,bahkan pengiriman di hari Minggupun dijalankan,Neutral,Neutral,0.9999300241470337
+PRD-04738,Produk / Barang,"BARANG MULUS, PACKINGAN OK, KELENGKAPAN BARANG JUGA OK, TINGGAL KENDALA DI TV SENDIRI WKWKWK, UNTUK MASALAH PS2NYA REKOMENDASI LAH BAGI YG MAU BELI PS2 DISINI",Positive,Positive,0.999927282333374
+PRD-04745,Produk / Barang,Barang sudah diterima,Neutral,Neutral,0.9999579191207886
+PRD-04745,Produk / Barang,sudah dites dan berfungsi dg baik + mantaaaaap,Positive,Positive,0.9999364614486694
+PRD-04745,Penjual / Toko,recomended seller,Neutral,Neutral,0.9999270439147949
+PRD-04749,Packaging,packaging ok,Neutral,Neutral,0.999924898147583
+PRD-04749,Pengiriman,"sealed, mulus, sampai dengan selamat",Positive,Positive,0.9998958110809326
+PRD-04751,Penjual / Toko,Sudah tidak perlu diragukan lagi Seller ini,Neutral,Neutral,0.9998378753662109
+PRD-04751,Packaging,Packing superrrr aman dan kondisi BNIB segel aman,Positive,Positive,0.9999761581420898
+PRD-04755,Penjual / Toko,"respon sellernya cepet banget, malem aja diladenin",Neutral,Neutral,0.9999024868011475
+PRD-04767,Kesesuaian Produk,"1st impresi nya: kok joystick nya waktu di pegang rasanya kecil bgt, beda dari tetangga nya",Negative,Negative,0.9994516968727112
+PRD-04771,Penjual / Toko,Terima kasih bosque� semoga tokonya lancar jaya,Neutral,Neutral,0.8601436018943787
+PRD-04774,Penjual / Toko,"seller super ramah, nanya apapun dibalas, kooperatif, sukses terus gaaaan mantap",Positive,Positive,0.9999226331710815
+PRD-04781,Penjual / Toko,Komunikasi lancar,Neutral,Positive,0.9889670014381409
+PRD-04783,Penjual / Toko,Recommended seller,Positive,Positive,0.9998977184295654
+PRD-04787,Penjual / Toko,respon cepat pengiriman cepat,Positive,Positive,0.9999693632125854
+PRD-04787,Pengiriman,sampai dengan baik dan bisa dimainkan,Positive,Positive,0.9998282194137573
+PRD-04798,Penjual / Toko,"Mantapp, paling terjangkau diantara seller lain, bener bener baru, sudah dimainkan tidak ada masalah",Positive,Positive,0.9999655485153198
+PRD-04802,Penjual / Toko,Seller fast respon,Positive,Positive,0.9998723268508911
+PRD-04802,Pengiriman,Pengiriman super cepat,Positive,Positive,0.9999203681945801
+PRD-04827,Produk / Barang,barang sudah mendarat dengan selamat,Neutral,Neutral,0.9999308586120605
+PRD-04832,Penjual / Toko,penjual sangat fast respon,Positive,Positive,0.999785840511322
+PRD-04832,Pengiriman,dan dari proses sampai pengiriman juga cepat,Positive,Positive,0.999947190284729
+PRD-04832,Penjual / Toko,pelayanan,Neutral,Neutral,0.999858021736145
+PRD-04832,Produk / Barang,dan produk sangat memuaskan,Positive,Positive,0.9999682903289795
+PRD-04833,Pengiriman,pengiriman cepat,Positive,Positive,0.9999794960021973
+PRD-04833,Produk / Barang,power banknya berfungsi baik,Positive,Positive,0.9999496936798096
+PRD-04833,Produk / Barang,mudah 2 awet,Positive,Positive,0.9999637603759766
+PRD-04853,Produk / Barang,Berfungsi dengan baik,Positive,Positive,0.9999675750732422
+PRD-04853,Produk / Barang,Kualitas sesuai harga,Positive,Positive,0.9999897480010986
+PRD-04858,Produk / Barang,Kualitas sesuai harga,Positive,Positive,0.9999890327453613
+PRD-04858,Produk / Barang,Berfungsi dengan baik,Positive,Positive,0.9999569654464722
+PRD-04859,Pengiriman,Pengiriman cepat,Positive,Positive,0.9999836683273315
+PRD-04859,Produk / Barang,Kabel sesuai plus dikasih bonus pelindung kabel,Positive,Positive,0.9999864101409912
+PRD-04864,Produk / Barang,Kabel nya original hanya untuk iphone seri tinggi harus di bolak balik saat di cas baru bisa masuk,Positive,Positive,0.9999208450317383
+PRD-04865,Produk / Barang,Semoga cepat awet barang sesuai,Positive,Positive,0.9999028444290161
+PRD-04867,Produk / Barang,Suaranya jernih,Neutral,Neutral,0.999958872795105
+PRD-04872,Pengiriman,paket sdh sy terima,Neutral,Neutral,0.9999547004699707
+PRD-04872,Produk / Barang,"belum dicoba smg anak sy suka, semoga berfungsi",Positive,Positive,0.9800515174865723
+PRD-04872,Produk / Barang,"dan awet, makasih ya kak",Positive,Positive,0.9999691247940063
+PRD-04878,Kesesuaian Produk,Kelengkapan sesuai,Positive,Positive,0.9999822378158569
+PRD-04878,Packaging,Kemasan disegel,Neutral,Neutral,0.9999107122421265
+PRD-04878,Kesesuaian Produk,Spesifikasi sesuai,Positive,Positive,0.9999792575836182
+PRD-04883,Penjual / Toko,Respon penjualnya top Packaging aman,Positive,Positive,0.9999750852584839
+PRD-04883,Produk / Barang,Proses pesanan cepat Kualitas bahan bagus,Positive,Positive,0.9999673366546631
+PRD-04895,Penjual / Toko,Seller bertanggung jawab keren,Positive,Positive,0.9954934120178223
+PRD-04900,Penjual / Toko,pelayanan gercep,Neutral,Neutral,0.9999399185180664
+PRD-04900,Produk / Barang,"dan mantep, cuman kualitas suara kurang",Neutral,Neutral,0.9999195337295532
+PRD-04904,Pengiriman,dikirimnya lamaaa,Neutral,Neutral,0.9999723434448242
+PRD-04940,Penjual / Toko,"hadiah gak di kirim , toko offical",Neutral,Neutral,0.9999418258666992
+PRD-04941,Produk / Barang,tolong dicek dulu sebelum barang dikirim jgn sampe salah,Neutral,Neutral,0.9998730421066284
+PRD-04941,Pengiriman,tp yg dikirim satunya nutrilon 4,Neutral,Neutral,0.9999463558197021
+PRD-04944,Produk / Barang,bahan tipis,Negative,Negative,0.9999827146530151
+PRD-04944,Pengiriman,pengiriman lama,Negative,Negative,0.9999788999557495
+PRD-04944,Penjual / Toko,chat ga pernah di bls,Neutral,Neutral,0.9999338388442993
+PRD-04963,Penjual / Toko,pesenan sy g di respon,Neutral,Neutral,0.9999032020568848
+PRD-04963,Penjual / Toko,giliran sy cancel langsung di respon dan di kirim,Neutral,Neutral,0.9996191263198853
+PRD-04963,Penjual / Toko,jika msh ada toko ky gini lagi berhenti sy pake aplikasi tokped,Neutral,Neutral,0.9999148845672607
+PRD-04964,Packaging,Pampers nya yaampun di packing asal-asalan sampe kebuka danpampersnya pun sobek jujur kecewa banget,Negative,Negative,0.999921441078186
+PRD-04965,Kesesuaian Produk,kenapa pesananya ndk sesuai ukuran yg di pesan,Positive,Positive,0.9999206066131592
+PRD-04978,Packaging,paket datang kardus penyok & robek,Negative,Negative,0.9999822378158569
+PRD-04979,Pengiriman,rugi dikirimnya lama,Negative,Negative,0.9999511241912842
+PRD-04984,Packaging,Packingnya sangat jelek,Negative,Negative,0.9999837875366211
+PRD-04984,Produk / Barang,barang yg diterima kotaknya sudah peot peot,Neutral,Neutral,0.9999465942382812
+PRD-04984,Produk / Barang,karena rencananya barang ini untuk hadiah,Neutral,Neutral,0.9998667240142822
+PRD-04990,Penjual / Toko,ga bisa baca kayanya ni penjual,Neutral,Neutral,0.9839028120040894
+PRD-05004,Penjual / Toko,"bagi temen mending ga usah beli drone disini, drone yang saya pakai baru dipakai 1 hari terbangnya udah miring, pas take off malah jungkir balik sendiri, baling-baling kadang mati kadang hidup, chat ke penjual cuma diread",Negative,Negative,0.9506555199623108
+PRD-05004,Penjual / Toko,"dan ga direspon, klo ada bintang 0 mah udah tak kasi bintang 0 ni toko",Neutral,Neutral,0.9975964426994324
+PRD-05011,Pengiriman,awal dikirim brg sih packing rapih ya,Positive,Positive,0.99994957447052
+PRD-05011,Packaging,tp ada bocel sm kaki tripod karetnya ada yg ilang,Neutral,Neutral,0.9996625185012817
+PRD-05011,Produk / Barang,trs saya balikim barangnya (saya kasih bubble wrap buat balikin),Neutral,Neutral,0.9999054670333862
+PRD-05011,Penjual / Toko,tp seller kirim brg barunya sama sekali ga pake bubble wrap,Neutral,Neutral,0.9999233484268188
+PRD-05011,Penjual / Toko,dibilang dr seller ktnya hrs xtra bubble wrap,Neutral,Neutral,0.9999370574951172
+PRD-05011,Packaging,tau gt saya balikinnya gausa make bubble wrap,Neutral,Neutral,0.9998997449874878
+PRD-05023,Pengiriman,kenapa ya makin ke sini pengiriman barang nya makin jelek,Negative,Negative,0.9999840259552002
+PRD-05023,Produk / Barang,"barang banyak yg keriput, kusut, rusak",Negative,Negative,0.9998928308486938
+PRD-05033,Produk / Barang,kamera yang saya beli baru dipakai 1 hari sudah layarnya rusak,Negative,Negative,0.9998456239700317
+PRD-05033,Produk / Barang,dengan harga yg cukup mahal barangnya tidak bagus mutunya,Negative,Negative,0.9998834133148193
+PRD-05039,Produk / Barang,Bahannya jelek,Negative,Negative,0.999976396560669
+PRD-05039,Kesesuaian Produk,yah memang sesuai dgn harganya sih,Positive,Positive,0.9999749660491943
+PRD-05049,Kesesuaian Produk,"Tidak bisa digunakan secara native, harus menggunakan aplikasi tertentu (tidak disebutkan di deskripsi)",Negative,Negative,0.8675388693809509
+PRD-05049,Produk / Barang,Windshield rusak on arrival,Negative,Negative,0.9999440908432007
+PRD-05053,Produk / Barang,"Agak penyok dikit yg sebelah kiri, usb gak berfungsi jadi mesti ganti usb sendiri",Negative,Negative,0.9998507499694824
+PRD-05057,Produk / Barang,Miniboxnya sih ok lampu led berfungsi dan menyala semua,Neutral,Neutral,0.9950940608978271
+PRD-05057,Produk / Barang,saya komplain dengan maksud tinggal kirim saja kabelnya,Neutral,Neutral,0.9999065399169922
+PRD-05068,Produk / Barang,"kurang bagus buat kamera mirrorless, masih goyang goyang",Negative,Negative,0.9999345541000366
+PRD-05083,Pengiriman,Pengiriman cepat,Positive,Positive,0.9999817609786987
+PRD-05083,Packaging,cma packingnya ndak rapi,Positive,Negative,0.9987266659736633
+PRD-05083,Produk / Barang,"trus barangnya mudah patah, blom di pkai sudah patah",Neutral,Neutral,0.9943008422851562
+PRD-05094,Produk / Barang,tidak berfungsi,Negative,Negative,0.9998835325241089
+PRD-05094,Pengiriman,tapi berat di ongkir,Neutral,Neutral,0.9981482028961182
+PRD-05094,Pengiriman,mungkin kedepannya boleh di test terlebih dahulu sebelum kirim,Neutral,Neutral,0.999969482421875
+PRD-05110,Pengiriman,Saya pesan 2 paket,Neutral,Neutral,0.9999281167984009
+PRD-05116,Produk / Barang,barang yg di datang tdk sesuai pesanan,Negative,Negative,0.9999696016311646
+PRD-05119,Produk / Barang,barangnya sih bagus,Positive,Positive,0.9999798536300659
+PRD-05119,Penjual / Toko,cuma sellernya aja yg nyebelin,Neutral,Neutral,0.9999532699584961
+PRD-05119,Pengiriman,maksudnya pengen ganti alamat doang,Neutral,Neutral,0.9999207258224487
+PRD-05131,Pengiriman,kecewa banget pengiriman hanya dibungkus buble wrap doang sehinga ptodak ada yg pecah,Negative,Negative,0.9999812841415405
+PRD-05131,Pengiriman,dan ada prodak yg bocor tetap dikirim ketika dikomplain disuruh kirim balik bayar ongkosnya rp 10 ribu,Negative,Negative,0.999971866607666
+PRD-05138,Produk / Barang,"Beli 3 barang, hanya dikirim 2",Neutral,Neutral,0.9999479055404663
+PRD-05138,Produk / Barang,Saat komplain dijanjikan barang akan dikirim yg kurangnya,Neutral,Neutral,0.9999583959579468
+PRD-05138,Pengiriman,"Sepertinya tidak mau rugi bayar ongkir lagi,jd barang tdk dikirim",Neutral,Neutral,0.9996242523193359
+PRD-05142,Produk / Barang,tp uang melayang barang tak sampai,Neutral,Negative,0.9780057668685913
+PRD-05143,Pengiriman,"pengiriman sehari ,awalnya beli ini krn ekspektasi kaya di review youtuber yg bilang awet",Positive,Positive,0.9998371601104736
+PRD-05165,Produk / Barang,Warnanya pekat,Neutral,Neutral,0.9998844861984253
+PRD-05169,Produk / Barang,makasih gun barang nya udh sampai sesuai pesanan,Positive,Positive,0.9999607801437378
+PRD-05171,Produk / Barang,barangnya cukup bagus,Neutral,Neutral,0.9994282126426697
+PRD-05202,Pengiriman,kiriman sdh sampai,Neutral,Neutral,0.9998432397842407
+PRD-05202,Pengiriman,proses n pengiriman cepat,Positive,Positive,0.9999830722808838
+PRD-05202,Produk / Barang,barang bagus sesuai pesanan n packing rapih,Positive,Positive,0.999985933303833
+PRD-05212,Penjual / Toko,"Penjual koperatif, pengiriman lmyn cpt",Neutral,Neutral,0.9999302625656128
+PRD-05212,Produk / Barang,bau ny harum seperti di hotel,Negative,Positive,0.6463444828987122
+PRD-05215,Produk / Barang,"produk sudah di Terima dgn baik, exp aman masih jauh",Positive,Positive,0.9999793767929077
+PRD-05216,Produk / Barang,barang sudah sampai,Neutral,Neutral,0.9997568726539612
+PRD-05216,Packaging,packing aman pke bublewrap,Positive,Positive,0.9999856948852539
+PRD-05216,Pengiriman,"pengiriman cepat, pesan kmren pgi",Positive,Positive,0.999977707862854
+PRD-05216,Pengiriman,"kurir ramah dan langganan, terimakasih tokopedia",Positive,Positive,0.9999583959579468
+PRD-05240,Produk / Barang,bagus so far berfungsi dengan baik,Positive,Positive,0.9999535083770752
+PRD-05244,Produk / Barang,wanginya enak bangeettttt,Neutral,Neutral,0.9995008707046509
+PRD-05247,Packaging,packing rapih aman makasih,Positive,Positive,0.9999667406082153
+PRD-05250,Kesesuaian Produk,Mantap sesuai pesanan trimakasih,Positive,Positive,0.9999666213989258
+PRD-05267,Produk / Barang,barang selalu ok sdh repeat order bbrp kali selalu ok,Neutral,Neutral,0.9996762275695801
+PRD-05269,Produk / Barang,Mantap barangnya next order lagi Barangnya original,Positive,Positive,0.9999610185623169
+PRD-05280,Produk / Barang,mantap wangi nya segerrr,Positive,Positive,0.9999581575393677
+PRD-05285,Packaging,packaging rapi lengkap dengan kotak masih berprelastik,Positive,Positive,0.9999783039093018
+PRD-05293,Penjual / Toko,makasi seller,Neutral,Neutral,0.9999580383300781
+PRD-05315,Produk / Barang,fix aku cinta sama ini produk bahannya solid,Neutral,Neutral,0.9998725652694702
+PRD-05315,Kesesuaian Produk,dan bekerja sesuai deskripsi,Positive,Positive,0.9999731779098511
+PRD-05317,Produk / Barang,tp kualitasnya bagus bgt,Positive,Positive,0.9999274015426636
+PRD-05319,Penjual / Toko,respon,Neutral,Neutral,0.9999110698699951
+PRD-05319,Pengiriman,dan pengiriman cepat,Positive,Positive,0.9999804496765137
+PRD-05319,Produk / Barang,barang sesuai pesanan,Positive,Positive,0.9999902248382568
+PRD-05322,Pengiriman,dan pengiriman ok sih rapi dlm box,Positive,Positive,0.9999786615371704
+PRD-05323,Produk / Barang,"semoga awet, murah meriah",Positive,Positive,0.9999629259109497
+PRD-05323,Produk / Barang,tp fungsi nya sangat mbantu sekali utk pekerjaan rumah,Neutral,Neutral,0.9987607002258301
+PRD-05325,Produk / Barang,Bahannya kuat,Positive,Positive,0.9999749660491943
+PRD-05326,Penjual / Toko,"Seller komunikatif dan koperatif, harga kompetitif,kursi sangat nyaman dipakai apalagi untuk wfh",Positive,Positive,0.9948614239692688
+PRD-05326,Produk / Barang,harapan saya semoga barangnya kuat dan awet,Positive,Positive,0.9999592304229736
+PRD-05327,Kesesuaian Produk,Sesuai pic,Positive,Positive,0.9999829530715942
+PRD-05327,Kesesuaian Produk,dan bisa disetting rebahannya sesuai kemauan kita,Positive,Positive,0.9999792575836182
+PRD-05331,Produk / Barang,tapi warnanya seharusnya yg ungu,Neutral,Neutral,0.9999649524688721
+PRD-05331,Produk / Barang,Kualitas Product Bagus,Positive,Positive,0.9999793767929077
+PRD-05331,Produk / Barang,Material bagus,Positive,Positive,0.9999803304672241
+PRD-05345,Kesesuaian Produk,barang bagus sesuai deskripsi,Positive,Positive,0.9999827146530151
+PRD-05345,Kesesuaian Produk,tinggal setting sesuai kertas petunjuk,Positive,Positive,0.9999864101409912
+PRD-05345,Pengiriman,pengiriman cuma sehari pdahal jkt-sby,Neutral,Neutral,0.9999407529830933
+PRD-05348,Kesesuaian Produk,model juga unik,Neutral,Positive,0.8990071415901184
+PRD-05348,Penjual / Toko,adminnya sangat ramah serta cepat responnya,Positive,Positive,0.9999252557754517
+PRD-05349,Produk / Barang,jam digital Unik ini lebih ke fungsi alaram yg lengkap,Positive,Positive,0.9999780654907227
+PRD-05349,Produk / Barang,syg tdk ad fungsi penunjuk tgl,Neutral,Neutral,0.9999568462371826
+PRD-05349,Kesesuaian Produk,petunjuk di deskripsi sangat membantu permudah mengenal fungsi2 jam alarm ini,Positive,Positive,0.9951958060264587
+PRD-05349,Penjual / Toko,respon penjual,Neutral,Neutral,0.9999003410339355
+PRD-05349,Pengiriman,dan pengiriman cepat,Positive,Positive,0.9999737739562988
+PRD-05363,Produk / Barang,Alhamdulillah barang diterima dlm keadaan baik,Positive,Positive,0.9999721050262451
+PRD-05363,Kesesuaian Produk,warna sesuai,Positive,Positive,0.9999803304672241
+PRD-05367,Packaging,Ok nih seal tutup nya juga kuat pas di pencet2 utk keluarin angin dari kantong gak kebuka,Positive,Positive,0.9997283816337585
+PRD-05370,Packaging,Packingnya BEST banget deh pokoknya aman,Positive,Positive,0.9999204874038696
+PRD-05370,Produk / Barang,"Kotak juga di double in, ada sterofoam didalam kotak jadi botol aman",Positive,Positive,0.9999502897262573
+PRD-05371,Produk / Barang,"Produk sangat bagus utk lantai marmer, dan parket",Positive,Positive,0.9996819496154785
+PRD-05387,Pengiriman,"Pengirimannya cepat, besok langsung sampai",Positive,Positive,0.9994373917579651
+PRD-05387,Produk / Barang,"Bahannya lembut banget, gelap oke buat nutup mata + ternyata ada gelnya juga, kirain gaada hehe",Positive,Positive,0.9999501705169678
+PRD-05394,Produk / Barang,Barangnya sudah sampai,Neutral,Neutral,0.9995918869972229
+PRD-05394,Pengiriman,dan diterima dengan baik,Positive,Positive,0.9999867677688599
+PRD-05394,Produk / Barang,sudah dicoba dan berfungsi dengan baik,Positive,Positive,0.999940037727356
+PRD-05394,Produk / Barang,"cocok untuk ambil barang dibawah tidak perlu menunduk dan jepitnya lumayan kuat, semoga awet barangnya",Positive,Positive,0.9707711338996887

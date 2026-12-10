@@ -22,10 +22,8 @@ models/aspect_detection/tfidf_logistic_regression/
 models/aspect_sentiment/indobertweet/
 models/aspect_sentiment/tfidf_logistic_regression/
 
-# Experimental multitask R&D artifacts (not used by production API)
+# Experimental multitask training notebook (kept local, lightweight evaluation CSVs stay tracked)
 notebooks/training_1file.ipynb
-output/evaluation/absa_multitask/
-output/predictions/absa_multitask_*.csv
 
 # Local AI tooling and session logs
 .agents/
