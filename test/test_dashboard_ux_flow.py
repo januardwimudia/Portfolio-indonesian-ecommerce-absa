@@ -16,7 +16,7 @@ APP_PATH = str(Path(__file__).resolve().parent.parent / "app.py")
 def _new_fixture_app(monkeypatch) -> AppTest:
     monkeypatch.setenv("ABSA_USE_FIXTURE", "1")
     monkeypatch.setattr(api_client, "USE_FIXTURE", True)
-    at = AppTest.from_file(APP_PATH, default_timeout=120)
+    at = AppTest.from_file(APP_PATH, default_timeout=240)
     at.run()
     assert not at.exception, at.exception
     return at

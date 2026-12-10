@@ -10,7 +10,7 @@ This system decomposes each Indonesian e-commerce review into five operational a
 
 ## 2. Target KPIs & Estimated Operational Impact
 
-Evaluation combines end-to-end held-out testing (`N = 662` unique reviews, `1,106` aspect-level rows in `output/absa_pipeline/pipeline_results.csv`) with a calibrated 50/50 operational simulation (`output/ab_testing/ab_test_summary.json`) under pre-registered baseline assumptions (`25%` capture on mixed complaints, `80%` capture on pure-negative reviews, `Rp 45,000/hour` CS/ops agent rate):
+Evaluation combines end-to-end held-out testing (`N = 662` unique reviews, `1,106` aspect-level rows in `output/absa_pipeline/pipeline_results.csv`) with a calibrated 50/50 operational simulation (`output/ab_testing/ab_test_summary.json`) under calibrated baseline assumptions (evaluated across 20% to 60% via sensitivity analysis: `25%` base capture on mixed complaints, `80%` capture on pure-negative reviews, `Rp 45,000/hour` CS/ops agent rate):
 
 | KPI / Business Metric | Baseline (Control) | ABSA Auto-Triage (Treatment) | Observed Delta / Impact |
 |---|---|---|---|
