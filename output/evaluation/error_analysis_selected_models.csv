@@ -1,0 +1,21 @@
+task,model,review_id,missed_aspects,spurious_aspects,review_snippet,true_label,predicted_label
+aspect_detection,indobert,PRD-00046,[],['Kesesuaian Produk'],"pas beli nanya dulu tipe untuk macbook pro 13inch M1 yang mana di variasi nya, kata penjualnya yang �new pro 13�. pas dateng casing kekecilan karena salah tipe ",,
+aspect_detection,indobert,PRD-00170,[],['Kesesuaian Produk'],"Produk ini, chip di dalamnya didaur ulang dan dipasang kembali setelah menggiling kata-kata aslinya. Pembeli harap perhatikan Teman-teman, tolong beri perhatian",,
+aspect_detection,indobert,PRD-00172,['Produk / Barang'],['Kesesuaian Produk'],"isi paket via link aja yg di rekomendasikan aja selalu gagal,via ovo,mandiri sampe BCA aja selalu gagal..ga siap system' nya jangan jualan..",,
+aspect_detection,indobert,PRD-00184,[],['Penjual / Toko'],"ga jelas, info bohong yang bikin pengalaman tidak menyenangkan, kalo mau beli produk dbe cari toko laen, yang ini tipu tipu, headphone dateng dengan keadaan bik",,
+aspect_detection,indobert,PRD-00206,[],['Pengiriman'],"Barang sesuai pesanan, kondisi berfungsi dengan baik. Seller responsif proses kirim cepat. Recommended!!!",,
+aspect_detection,indobert,PRD-00245,[],['Pengiriman'],kecewa. kok brg rusak dikirim. di chat lama responnya sampai batas waktu otomatis habis. padahal sdh langganan lama ditoko ini..,,
+aspect_detection,indobert,PRD-00333,[],['Pengiriman'],barang sesuai deskripsi pengiriman cepat??????????????????????????????????????????????????????????????????????????????????????????,,
+aspect_detection,indobert,PRD-00392,['Produk / Barang'],[],Kecewa robot nya lemot kyaxnya ini yg kw ny  ga lagi dah blanja disini,,
+aspect_detection,indobert,PRD-00393,[],['Produk / Barang'],"hati hati ada jebakan. be careful. judul dan deskripsi tertulis Dart Game Besar 17 isi paket : 1 buah papan Dart 17 INCH, kenyataannya, yg dikirim hanya ukuran ",,
+aspect_detection,indobert,PRD-00470,['Produk / Barang'],[],"mon maap, pemesanan ke-2 ini rasanya beda dg pemesanan pertama yg luar biasa enaknya. yg ini lebih pahit drpd sblmnya. lagipula pada pemesanan ini saya menemuka",,
+aspect_sentiment,indobert,PRD-00621,,,barang sesuai deskripsi pengiriman cepat seller responship dan ramahterimakasih seller dan tokopedia,Neutral,Positive
+aspect_sentiment,indobert,PRD-00755,,,"Produknya bagus n sesuai dgn pesanan sya, seller mantul makasih skss selalu",Positive,Neutral
+aspect_sentiment,indobert,PRD-00847,,,Kecewa deh beli helm sudah pakai bubble wrap tp masih lecet di bagian dalam visor helm lg. Berarti bukan lecet dari pengiriman. Tanggapan penjual juga tidak bai,Positive,Negative
+aspect_sentiment,indobert,PRD-01260,,,"Kesalahan Informasi dr penjual krn tdnya mau tuker gel ke yg cair, saya tanya apa bisa tukar order dijawab bisa, tp ternyata tidak bisa krn bisa atau tidaknya t",Negative,Neutral
+aspect_sentiment,indobert,PRD-01482,,,"packing tidak rapih.. balon foil kusut, tidak dilipat, hanya dikuntal-kuntal dimasukkan kedalam plastik.. kalau yg size kecil masih oke.. tp yg size besar jadi ",Neutral,Negative
+aspect_sentiment,indobert,PRD-01998,,,"Kualitas bukan foto asli, tapi hanya cetakan foto digital dgn kretas kualitas rendah. Kami tidak bisa menggunakan ini untuk exhibition kami karena kualitasnya t",Negative,Neutral
+aspect_sentiment,indobert,PRD-02604,,,"Pemrosesan serta pengiriman produk cepat, padahal bukan di daerah JABODETABEK. Produk diterima dengan sempurna, 3 buah micro USB Data Cable kualitas premium, da",Neutral,Positive
+aspect_sentiment,indobert,PRD-02674,,,"Seller 2x masalah dalam pengiriman barang. Pertama, saya beli 3 macam barang yg di kirim cuman 1 macam. Kedua, barang yg kurang sudah dikirim tetapi tidak seusa",Negative,Neutral
+aspect_sentiment,indobert,PRD-02908,,,"Puas banget, murah tapi ga murahan.. Gradasi warnanya elegan.. Melebihi ekspektasi saya..",Positive,Neutral
+aspect_sentiment,indobert,PRD-03195,,,produk tiruan cacad .gx bisa ricord .untuk pembeli lain sebaiknya jangan beli produk ini kalo tidak ingin rugi. lebih baik beli merk taffware atau taffstudio ya,Negative,Neutral

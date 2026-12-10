@@ -1,0 +1,143 @@
+review_id,review,aspect,aspect_span,sentiment,confidence,detection_prob,span_method,status
+R001,Produk sangat bagus dan sesuai deskripsi.,Kesesuaian Produk,dan sesuai deskripsi,Positive,0.9999686479568481,0.9989379048347473,model_span,ok
+R002,Barang rusak ketika sampai.,Produk / Barang,Barang rusak ketika sampai.,Negative,0.9999420642852783,0.997553288936615,heuristic_sentence,ok
+R003,Pengiriman sangat cepat.,Pengiriman,Pengiriman sangat cepat.,Positive,0.9945188164710999,0.9917765855789185,heuristic_sentence,ok
+R004,Kualitas produk mengecewakan.,Produk / Barang,Kualitas produk mengecewakan.,Negative,0.9999264478683472,0.9927358627319336,heuristic_sentence,ok
+R005,Penjual ramah dan responsif.,Penjual / Toko,Penjual ramah dan responsif.,Positive,0.9999222755432129,0.9994181394577026,heuristic_sentence,ok
+R006,Barang biasa saja tidak terlalu istimewa.,Produk / Barang,Barang biasa saja tidak terlalu istimewa.,Neutral,0.999600350856781,0.9740707874298096,heuristic_sentence,ok
+R007,Packing rapi dan aman.,Packaging,Packing rapi dan aman.,Positive,0.9999693632125854,0.9993391633033752,heuristic_sentence,ok
+R008,Produk tidak sesuai dengan foto.,Kesesuaian Produk,Produk tidak sesuai dengan foto.,Negative,0.9999827146530151,0.9978887438774109,heuristic_sentence,ok
+R009,Harga murah dan kualitas bagus.,Produk / Barang,Harga murah dan kualitas bagus.,Positive,0.9999346733093262,0.9940769672393799,heuristic_sentence,ok
+R010,Pesanan datang terlambat.,—,—,—,,,—,no_aspect
+R011,Produk berfungsi dengan baik.,Produk / Barang,Produk berfungsi dengan baik.,Positive,0.9966269731521606,0.9986364245414734,heuristic_sentence,ok
+R012,Saya tidak puas dengan pelayanan toko.,Penjual / Toko,Saya tidak puas dengan pelayanan toko.,Negative,0.9999608993530273,0.9880395531654358,heuristic_sentence,ok
+R013,Barang diterima dalam kondisi baik.,Produk / Barang,Barang diterima dalam kondisi baik.,Positive,0.9981398582458496,0.9964775443077087,heuristic_sentence,ok
+R014,Kualitasnya buruk dan mudah rusak.,Produk / Barang,Kualitasnya buruk dan mudah rusak.,Negative,0.9999048709869385,0.9980390667915344,heuristic_sentence,ok
+R015,Sangat direkomendasikan untuk dibeli.,—,—,—,,,—,no_aspect
+R016,Respon seller sangat cepat dan membantu.,Penjual / Toko,Respon seller sangat cepat dan membantu.,Positive,0.9998277425765991,0.9997044205665588,heuristic_sentence,ok
+R017,Bahan produk halus dan nyaman digunakan.,Produk / Barang,Bahan produk halus dan nyaman digunakan.,Positive,0.9999483823776245,0.9978554844856262,heuristic_sentence,ok
+R018,Ukurannya agak kekecilan dibandingkan deskripsi.,Kesesuaian Produk,Ukurannya agak kekecilan dibandingkan deskripsi.,Neutral,0.9437388777732849,0.9854243397712708,heuristic_sentence,ok
+R019,Kurir ramah dan barang sampai tepat waktu.,Pengiriman,Kurir ramah,Positive,0.9999587535858154,0.9992085099220276,model_span,ok
+R020,Kurang suka dengan warnanya beda sama etalase.,Kesesuaian Produk,Kurang suka dengan warnanya beda sama etalase.,Negative,0.9999616146087646,0.9339004755020142,heuristic_sentence,ok
+R021,Sangat puas produk berfungsi normal tanpa kendala.,Produk / Barang,Sangat puas produk berfungsi normal tanpa kendala.,Positive,0.9999111890792847,0.9959514141082764,heuristic_sentence,ok
+R022,Pengiriman agak lambat tapi barang sampai aman.,Pengiriman,Pengiriman agak lambat,Negative,0.9999871253967285,0.9991475343704224,model_span,ok
+R022,Pengiriman agak lambat tapi barang sampai aman.,Produk / Barang,tapi barang sampai aman,Positive,0.9999759197235107,0.7216496467590332,model_span,ok
+R023,Jahitan tidak rapi dan banyak benang terlepas.,Produk / Barang,Jahitan tidak rapi dan banyak benang terlepas.,Negative,0.9999879598617554,0.8895665407180786,heuristic_full_review,ok
+R024,Kemasan agak penyok tapi isi di dalamnya aman.,Packaging,Kemasan agak penyok,Negative,0.9999738931655884,0.999823272228241,model_span,ok
+R025,Harganya terjangkau untuk kualitas sebaik ini.,Produk / Barang,Harganya terjangkau untuk kualitas sebaik ini.,Positive,0.999640941619873,0.9765121936798096,heuristic_sentence,ok
+R026,Kecewa banget baru dipakai sekali langsung rusak.,Produk / Barang,Kecewa banget baru dipakai sekali langsung rusak.,Negative,0.9999496936798096,0.9401389360427856,heuristic_sentence,ok
+R027,Barang original dan ada garansi resminya.,Produk / Barang,Barang original,Positive,0.9999735355377197,0.9967949986457825,model_span,ok
+R028,Proses pengemasan memakan waktu terlalu lama.,—,—,—,,,—,no_aspect
+R029,Sesuai ekspektasi bakal langganan di toko ini.,Penjual / Toko,Sesuai ekspektasi bakal langganan di toko ini.,Positive,0.9999802112579346,0.510998010635376,heuristic_sentence,ok
+R029,Sesuai ekspektasi bakal langganan di toko ini.,Kesesuaian Produk,Sesuai ekspektasi bakal langganan di toko ini.,Positive,0.9999866485595703,0.9894953370094299,heuristic_sentence,ok
+R030,Produk biasa aja standar sesuai harganya.,Produk / Barang,Produk biasa aja standar sesuai harganya.,Positive,0.9999324083328247,0.6010922789573669,heuristic_sentence,ok
+R030,Produk biasa aja standar sesuai harganya.,Kesesuaian Produk,Produk biasa aja standar sesuai harganya.,Positive,0.9998551607131958,0.8733850121498108,heuristic_sentence,ok
+R031,Pengiriman cepat packing tebal memakai bubble wrap.,Pengiriman,Pengiriman cepat packing tebal memakai bubble wrap.,Positive,0.9999758005142212,0.9656597375869751,heuristic_sentence,ok
+R031,Pengiriman cepat packing tebal memakai bubble wrap.,Packaging,Pengiriman cepat packing tebal memakai bubble wrap.,Positive,0.9999539852142334,0.990894079208374,heuristic_sentence,ok
+R032,Fungsi produk tidak sesuai dengan penjelasan seller.,Produk / Barang,Fungsi produk tidak sesuai dengan penjelasan seller.,Negative,0.9999731779098511,0.8661466836929321,heuristic_sentence,ok
+R032,Fungsi produk tidak sesuai dengan penjelasan seller.,Penjual / Toko,Fungsi produk tidak sesuai dengan penjelasan seller.,Negative,0.9999688863754272,0.614655613899231,heuristic_sentence,ok
+R032,Fungsi produk tidak sesuai dengan penjelasan seller.,Kesesuaian Produk,Fungsi produk tidak sesuai dengan penjelasan seller.,Negative,0.9999785423278809,0.7955013513565063,heuristic_sentence,ok
+R033,Warna dan motif sangat cantik suka banget!,Kesesuaian Produk,Warna dan motif sangat cantik suka banget!,Positive,0.9541035294532776,0.8261628150939941,heuristic_sentence,ok
+R034,Seller kurang responsif saat ditanya lewat chat.,Penjual / Toko,Seller kurang responsif saat ditanya lewat chat.,Negative,0.9999246597290039,0.9996253252029419,heuristic_sentence,ok
+R035,Barang sampai tanpa ada cacat sedikit pun.,Produk / Barang,Barang sampai tanpa ada cacat sedikit pun.,Negative,0.8847907185554504,0.9985678195953369,heuristic_sentence,ok
+R036,Kualitas bahan lumayan tebal dan kokoh.,Produk / Barang,Kualitas bahan lumayan tebal dan kokoh.,Neutral,0.9765443801879883,0.9952837824821472,heuristic_sentence,ok
+R037,Aroma produk sangat wangi dan tahan lama.,Produk / Barang,Aroma produk sangat wangi dan tahan lama.,Positive,0.9996707439422607,0.9820649027824402,heuristic_sentence,ok
+R038,Masa kadaluarsa masih panjang mantap.,—,—,—,,,—,no_aspect
+R039,Barang mati total tidak bisa dinyalakan.,Produk / Barang,Barang mati total tidak bisa dinyalakan.,Negative,0.9999678134918213,0.992675244808197,heuristic_sentence,ok
+R040,Instruksi penggunaan sangat jelas dan mudah dipahami.,—,—,—,,,—,no_aspect
+R041,Ukuran pas di badan dan pas banget dipakainya.,—,—,—,,,—,no_aspect
+R042,Sangat kecewa pelayanan toko ini sangat buruk.,Penjual / Toko,Sangat kecewa pelayanan toko ini sangat buruk.,Negative,0.999976634979248,0.9931121468544006,heuristic_sentence,ok
+R043,Produk ini worth it banget untuk dibeli.,Produk / Barang,Produk ini worth it banget untuk dibeli.,Neutral,0.9932129383087158,0.9603842496871948,heuristic_sentence,ok
+R044,Bonusnya lumayan banyak terima kasih seller.,Penjual / Toko,Bonusnya lumayan banyak terima kasih seller.,Neutral,0.9999573230743408,0.9903940558433533,heuristic_sentence,ok
+R045,Pengiriman terhambat karena kendala di ekspedisi.,Pengiriman,Pengiriman terhambat karena kendala di ekspedisi.,Negative,0.9896790981292725,0.9983263611793518,heuristic_sentence,ok
+R046,Barang dikirim tidak sesuai dengan varian yang dipilih.,Produk / Barang,Barang dikirim tidak sesuai dengan varian yang dipilih.,Negative,0.9999862909317017,0.9561956524848938,heuristic_sentence,ok
+R047,Packing super tebal aman dari guncangan.,Packaging,Packing super tebal aman dari guncangan.,Positive,0.9999384880065918,0.9994757771492004,heuristic_sentence,ok
+R048,Tidak ada komplain semua fitur berfungsi baik.,Produk / Barang,Tidak ada komplain semua fitur berfungsi baik.,Positive,0.985782265663147,0.9958512783050537,heuristic_sentence,ok
+R049,Harga agak mahal tapi kualitas memang juara.,Produk / Barang,tapi kualitas memang juara,Neutral,0.9989954829216003,0.926678478717804,model_span,ok
+R050,Barang bekas pakai ada banyak goresan.,Produk / Barang,Barang bekas pakai ada banyak goresan.,Neutral,0.9996564388275146,0.9634564518928528,heuristic_sentence,ok
+R051,Penjual jujur dan komunikatif jika ada stok kosong.,Penjual / Toko,Penjual jujur,Neutral,0.7030556201934814,0.9998730421066284,model_span,ok
+R052,Fungsinya lancar jaya tidak ada kendala sama sekali.,Produk / Barang,Fungsinya lancar jaya tidak ada kendala sama sekali.,Neutral,0.9995323419570923,0.9770742058753967,heuristic_sentence,ok
+R053,Pengiriman instant benar-benar cepat sampai.,Pengiriman,Pengiriman instant benar-benar cepat sampai.,Positive,0.9999688863754272,0.9983141422271729,heuristic_sentence,ok
+R054,Detail finishing produk sangat halus dan rapi.,Produk / Barang,Detail finishing produk sangat halus dan rapi.,Positive,0.9999032020568848,0.887512743473053,heuristic_sentence,ok
+R055,Respon komplain sangat cepat dan ada solusi replacement.,Penjual / Toko,Respon komplain sangat cepat,Positive,0.9999040365219116,0.9975875616073608,model_span,ok
+R056,Bentuknya sesuai gambar di toko memuaskan.,Kesesuaian Produk,Bentuknya sesuai gambar di toko memuaskan.,Positive,0.999983549118042,0.9973478317260742,heuristic_sentence,ok
+R057,Kurang direkomendasikan karena barang mudah patah.,Produk / Barang,Kurang direkomendasikan karena barang mudah patah.,Neutral,0.9982214570045471,0.9773436784744263,heuristic_sentence,ok
+R058,Pengalaman belanja yang menyenangkan di sini.,—,—,—,,,—,no_aspect
+R059,Sangat bermanfaat untuk kebutuhan sehari-hari.,—,—,—,,,—,no_aspect
+R060,Barang sampai sesuai estimasi waktu pengiriman.,Pengiriman,Barang sampai sesuai estimasi waktu pengiriman.,Positive,0.9999864101409912,0.8675518035888672,heuristic_sentence,ok
+R060,Barang sampai sesuai estimasi waktu pengiriman.,Produk / Barang,Barang sampai sesuai estimasi waktu pengiriman.,Positive,0.9999877214431763,0.9552029967308044,heuristic_sentence,ok
+R061,Baterai awet dan tidak cepat panas saat dipakai.,Produk / Barang,Baterai awet dan tidak cepat panas saat dipakai.,Positive,0.9998987913131714,0.9797648191452026,heuristic_sentence,ok
+R062,Aksesoris yang didapat kurang lengkap.,—,—,—,,,—,no_aspect
+R063,Dapat harga promo murah banget makin puas.,—,—,—,,,—,no_aspect
+R064,Kualitas material terasa solid dan premium.,Produk / Barang,Kualitas material terasa solid dan premium.,Neutral,0.9997978806495667,0.9667053818702698,heuristic_sentence,ok
+R065,Proses retur barang sangat rumit dan lama.,Produk / Barang,Proses retur barang sangat rumit dan lama.,Negative,0.8173850178718567,0.8009045124053955,heuristic_sentence,ok
+R066,Warna tidak luntur saat dicuci pertama kali.,Produk / Barang,Warna tidak luntur saat dicuci pertama kali.,Positive,0.9994251728057861,0.9628109931945801,heuristic_full_review,ok
+R067,Barang datang agak berdebu tapi tidak ada masalah.,Produk / Barang,Barang datang agak berdebu,Neutral,0.9997840523719788,0.9954932928085327,model_span,ok
+R068,Seller ramah dan kasih rekomendasi yang sesuai.,Penjual / Toko,Seller ramah,Positive,0.9999215602874756,0.9987107515335083,model_span,ok
+R068,Seller ramah dan kasih rekomendasi yang sesuai.,Kesesuaian Produk,dan kasih rekomendasi yang sesuai,Positive,0.9996335506439209,0.789169192314148,model_span,ok
+R069,Toko langganan selalu memuaskan tiap belanja.,Penjual / Toko,Toko langganan selalu memuaskan tiap belanja.,Positive,0.9999314546585083,0.9923386573791504,heuristic_sentence,ok
+R070,Suara unit agak bising tapi berfungsi baik.,Produk / Barang,berfungsi baik.,Positive,0.9994818568229675,0.9982940554618835,heuristic_sentence,ok
+R071,Banyak goresan halus di permukaan produk.,Produk / Barang,Banyak goresan halus di permukaan produk.,Positive,0.9028241038322449,0.9023222923278809,heuristic_sentence,ok
+R072,Respon penjual lumayan lambat kalau malam.,Penjual / Toko,Respon penjual lumayan lambat kalau malam.,Negative,0.8423687815666199,0.9996086955070496,heuristic_sentence,ok
+R073,Karetnya kencang dan tidak gampang melar.,Packaging,Karetnya kencang dan tidak gampang melar.,Positive,0.9921281337738037,0.5111953616142273,heuristic_full_review,ok
+R074,Pilihan warna menarik dan sesuai gambaran.,Kesesuaian Produk,Pilihan warna menarik dan sesuai gambaran.,Positive,0.9999527931213379,0.9956153631210327,heuristic_sentence,ok
+R075,Beli pas diskon besar hasilnya sangat memuaskan.,—,—,—,,,—,no_aspect
+R076,Barang datang terlambat dua hari dari jadwal.,Produk / Barang,Barang datang terlambat dua hari dari jadwal.,Negative,0.9887523055076599,0.987032413482666,heuristic_sentence,ok
+R077,Kualitas barang sebanding dengan harganya.,Produk / Barang,Kualitas barang sebanding dengan harganya.,Neutral,0.9998056292533875,0.9876331090927124,heuristic_sentence,ok
+R078,Sangat membantu pekerjaan rumah jadi lebih cepat.,—,—,—,,,—,no_aspect
+R079,Desain minimalis dan kelihatan mewah.,—,—,—,,,—,no_aspect
+R080,Produk tidak sesuai harapan.,Produk / Barang,Produk tidak sesuai harapan.,Negative,0.9999828338623047,0.8010329008102417,heuristic_sentence,ok
+R080,Produk tidak sesuai harapan.,Kesesuaian Produk,Produk tidak sesuai harapan.,Negative,0.9999827146530151,0.6223688125610352,heuristic_sentence,ok
+R081,Barang sampai dengan aman tanpa cacat sedikit pun.,Produk / Barang,Barang sampai dengan aman tanpa cacat sedikit pun.,Positive,0.999825656414032,0.9983463287353516,heuristic_sentence,ok
+R082,Kecewa pengiriman memakan waktu lebih dari seminggu.,Pengiriman,Kecewa pengiriman memakan waktu lebih dari seminggu.,Negative,0.999984860420227,0.9972379207611084,heuristic_sentence,ok
+R083,Respon toko sangat ramah dan memberikan garansi jelas.,Penjual / Toko,Respon toko sangat ramah,Positive,0.9998362064361572,0.9997305274009705,model_span,ok
+R084,Produk ini sangat direkomendasikan untuk penggunaan harian.,Produk / Barang,Produk ini sangat direkomendasikan untuk penggunaan harian.,Neutral,0.9998180270195007,0.9524443745613098,heuristic_sentence,ok
+R085,Fungsinya agak membingungkan dan tidak ada buku petunjuk.,Produk / Barang,Fungsinya agak membingungkan,Neutral,0.9999351501464844,0.7774413228034973,model_span,ok
+R086,Kualitas bahan sangat bagus halus dan nyaman.,Produk / Barang,Kualitas bahan sangat bagus halus dan nyaman.,Positive,0.9998897314071655,0.9947078227996826,heuristic_sentence,ok
+R087,Harga lumayan miring tapi kualitas tidak murahan.,Produk / Barang,tapi kualitas tidak murahan,Positive,0.9988633394241333,0.9931973218917847,model_span,ok
+R088,Barang tidak bekerja dengan baik sering error.,Produk / Barang,Barang tidak bekerja dengan baik sering error.,Negative,0.9996979236602783,0.9966225624084473,heuristic_sentence,ok
+R089,Seller sangat cepat memproses pesanan saya.,Penjual / Toko,Seller sangat cepat memproses pesanan saya.,Positive,0.9993352293968201,0.9968178272247314,heuristic_sentence,ok
+R090,Kurir kurang ramah paket ditaruh di pagar begitu saja.,Pengiriman,Kurir kurang ramah paket ditaruh di pagar begitu saja.,Negative,0.9999692440032959,0.9968871474266052,heuristic_sentence,ok
+R091,Warna asli agak berbeda dari gambar yang tertera.,Kesesuaian Produk,Warna asli agak berbeda dari gambar yang tertera.,Negative,0.9875661134719849,0.9982013702392578,heuristic_sentence,ok
+R092,Packing sangat tebal bubble wrap berlapis-lapis.,Packaging,Packing sangat tebal bubble wrap berlapis-lapis.,Positive,0.9556601643562317,0.9995822310447693,heuristic_sentence,ok
+R093,Barang original dan bersegel resmi.,Produk / Barang,Barang original dan bersegel resmi.,Positive,0.9999716281890869,0.9969616532325745,heuristic_sentence,ok
+R094,Produk kurang kokoh terasa ringkih saat dipegang.,Produk / Barang,Produk kurang kokoh terasa ringkih saat dipegang.,Negative,0.9999209642410278,0.9790528416633606,heuristic_sentence,ok
+R095,Sangat puas belanja di toko ini prosesnya super kilat.,Penjual / Toko,Sangat puas belanja di toko ini prosesnya super kilat.,Positive,0.9998732805252075,0.993882417678833,heuristic_sentence,ok
+R096,Ukurannya terlalu besar dari deskripsi produk.,Produk / Barang,Ukurannya terlalu besar dari deskripsi produk.,Neutral,0.999687671661377,0.8203877210617065,heuristic_sentence,ok
+R096,Ukurannya terlalu besar dari deskripsi produk.,Kesesuaian Produk,Ukurannya terlalu besar dari deskripsi produk.,Neutral,0.9971445202827454,0.8852441310882568,heuristic_sentence,ok
+R097,Minyak atau cairan di dalam kemasan bocor.,Packaging,Minyak atau cairan di dalam kemasan bocor.,Negative,0.9999321699142456,0.9948821067810059,heuristic_sentence,ok
+R098,Tampilan produk keren dan futuristik.,Produk / Barang,Tampilan produk keren dan futuristik.,Positive,0.9995083808898926,0.872711718082428,heuristic_sentence,ok
+R099,Semua fitur berfungsi sebagaimana mestinya.,Produk / Barang,Semua fitur berfungsi sebagaimana mestinya.,Neutral,0.9992827773094177,0.9881119728088379,heuristic_sentence,ok
+R100,Barang yang dikirim salah warna harap lebih teliti.,Produk / Barang,Barang yang dikirim salah warna harap lebih teliti.,Positive,0.993880033493042,0.9949691891670227,heuristic_sentence,ok
+R101,Harga agak tinggi tapi worth it dengan kualitasnya.,Produk / Barang,tapi worth it dengan kualitasnya,Positive,0.7769444584846497,0.993901252746582,model_span,ok
+R102,Sudah langganan beli di sini tidak pernah kecewa.,—,—,—,,,—,no_aspect
+R103,Produk terasa berat dan solid terasa mahal.,Produk / Barang,Produk terasa berat dan solid terasa mahal.,Negative,0.9997792840003967,0.9058709740638733,heuristic_sentence,ok
+R104,Tombol tidak responsif dan kadang macet.,Produk / Barang,Tombol tidak responsif dan kadang macet.,Negative,0.999942421913147,0.924968957901001,heuristic_full_review,ok
+R105,Penjual memberi info stok secara jujur dan terbuka.,Penjual / Toko,Penjual memberi info stok secara jujur dan terbuka.,Neutral,0.9981912970542908,0.9987601041793823,heuristic_sentence,ok
+R106,Beli saat promo tanggal kembar dapat potongan banyak.,—,—,—,,,—,no_aspect
+R107,Pengiriman super cepat cuma butuh satu hari.,Pengiriman,Pengiriman super cepat cuma butuh satu hari.,Positive,0.9983572363853455,0.9953078627586365,heuristic_sentence,ok
+R108,Bau bahan kimianya menyengat saat baru dibuka.,Produk / Barang,Bau bahan kimianya menyengat saat baru dibuka.,Negative,0.9997877478599548,0.986201822757721,heuristic_sentence,ok
+R109,Suara speaker sangat jernih dan bass terasa mantap.,Produk / Barang,Suara speaker sangat jernih dan bass terasa mantap.,Positive,0.9603453278541565,0.9136460423469543,heuristic_sentence,ok
+R110,Kaca produk ada retak halus di bagian pojok.,Produk / Barang,Kaca produk ada retak halus di bagian pojok.,Negative,0.9998421669006348,0.979705274105072,heuristic_sentence,ok
+R111,Bonus kabel charger bekerja dengan sangat baik.,Produk / Barang,Bonus kabel charger bekerja dengan sangat baik.,Positive,0.9968886971473694,0.9818964004516602,heuristic_full_review,ok
+R112,Jahitan di sudut-sudut kurang rapi.,Produk / Barang,Jahitan di sudut-sudut kurang rapi.,Negative,0.999961256980896,0.7320016622543335,heuristic_full_review,ok
+R113,Produk sangat multifungsi dan hemat tempat.,Produk / Barang,Produk sangat multifungsi dan hemat tempat.,Positive,0.9988183379173279,0.9889499545097351,heuristic_sentence,ok
+R114,Kecewa berat barang yang datang dalam kondisi mati.,Produk / Barang,Kecewa berat barang yang datang dalam kondisi mati.,Negative,0.9999622106552124,0.9924439787864685,heuristic_sentence,ok
+R115,Respon penjual lambat banget pas mau klaim garansi.,Penjual / Toko,Respon penjual lambat banget pas mau klaim garansi.,Negative,0.9999719858169556,0.9994974136352539,heuristic_sentence,ok
+R116,Bahan adem dan fleksibel untuk dipakai gerak.,Produk / Barang,Bahan adem dan fleksibel untuk dipakai gerak.,Neutral,0.9965401887893677,0.9912659525871277,heuristic_sentence,ok
+R117,Proses pengiriman sesuai dengan estimasi estimasi.,Pengiriman,Proses pengiriman sesuai dengan estimasi estimasi.,Positive,0.9999856948852539,0.9961165189743042,heuristic_sentence,ok
+R117,Proses pengiriman sesuai dengan estimasi estimasi.,Kesesuaian Produk,Proses pengiriman sesuai dengan estimasi estimasi.,Positive,0.9999876022338867,0.711310088634491,heuristic_sentence,ok
+R118,Toko menyertakan nota pembelian dan kartu garansi.,Penjual / Toko,Toko menyertakan nota pembelian,Neutral,0.999916672706604,0.9857213497161865,model_span,ok
+R119,Gampang dirakit dan instruksinya mudah dipahami.,—,—,—,,,—,no_aspect
+R120,Karet pelindung gampang terlepas dan longgar.,Produk / Barang,Karet pelindung gampang terlepas dan longgar.,Negative,0.9924920201301575,0.5421940684318542,heuristic_full_review,ok
+R120,Karet pelindung gampang terlepas dan longgar.,Packaging,Karet pelindung gampang terlepas dan longgar.,Negative,0.997200608253479,0.7037829756736755,heuristic_full_review,ok
+R121,Membantu banget buat aktivitas kerja harian.,—,—,—,,,—,no_aspect
+R122,Produk sampai dalam keadaan bersih dan rapi.,Produk / Barang,Produk sampai dalam keadaan bersih dan rapi.,Positive,0.9999724626541138,0.9925773739814758,heuristic_sentence,ok
+R123,Ada sedikit baret di bagian belakang body.,—,—,—,,,—,no_aspect
+R124,Hasil penggunaan sangat memuaskan dan efisien.,—,—,—,,,—,no_aspect
+R125,Penjual membalas chat dengan sangat detail.,Penjual / Toko,Penjual membalas chat dengan sangat detail.,Neutral,0.9663082361221313,0.9994305968284607,heuristic_sentence,ok
+R126,Barang lokal tapi kualitas setara produk impor.,Produk / Barang,tapi kualitas setara produk impor,Neutral,0.9999061822891235,0.9988540410995483,model_span,ok
+R127,Daya tahan baterai di luar ekspektasi sangat awet.,Produk / Barang,Daya tahan baterai di luar ekspektasi sangat awet.,Positive,0.9982549548149109,0.9792540073394775,heuristic_sentence,ok
+R128,Pengiriman sempat tertahan di ekspedisi lokal.,Pengiriman,Pengiriman sempat tertahan di ekspedisi lokal.,Neutral,0.9997848868370056,0.9975245594978333,heuristic_sentence,ok
+R129,Suka banget sama packaging-nya yang estetik.,Packaging,Suka banget sama packaging-nya yang estetik.,Positive,0.9985159039497375,0.9924474954605103,heuristic_sentence,ok
+R130,Bakal beli lagi varian lain di toko ini.,Penjual / Toko,Bakal beli lagi varian lain di toko ini.,Neutral,0.9999127388000488,0.9003822207450867,heuristic_sentence,ok

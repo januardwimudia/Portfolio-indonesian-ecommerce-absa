@@ -1,0 +1,4 @@
+stage,metric,value,threshold,pass
+detection,recall,0.9627450980392157,0.9,True
+sentiment,accuracy_given_detected,0.9107883817427386,0.85,True
+safety,missed_negative_aspect_share,0.041474654377880185,0.15,True

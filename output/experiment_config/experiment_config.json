@@ -1,0 +1,68 @@
+{
+  "initial_config": {
+    "random_state": 42,
+    "test_size": 0.1,
+    "validation_size": 0.1,
+    "max_features": 5000,
+    "max_length": 128,
+    "epochs": 3,
+    "train_batch_size": 16,
+    "eval_batch_size": 32,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "classification_threshold": 0.5
+  },
+  "final_frozen_config": {
+    "aspect_detection": {
+      "random_state": 42,
+      "test_size": 0.1,
+      "validation_size": 0.1,
+      "max_features": 5000,
+      "max_length": 128,
+      "epochs": 3,
+      "train_batch_size": 16,
+      "eval_batch_size": 32,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "classification_threshold": 0.5
+    },
+    "aspect_sentiment": {
+      "random_state": 42,
+      "test_size": 0.1,
+      "validation_size": 0.1,
+      "max_features": 5000,
+      "max_length": 128,
+      "epochs": 3,
+      "train_batch_size": 16,
+      "eval_batch_size": 32,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "classification_threshold": 0.5
+    }
+  },
+  "focused_tuning": {
+    "enabled": false,
+    "grid": {
+      "transformer": {
+        "learning_rate": [
+          2e-05,
+          3e-05
+        ],
+        "epochs": [
+          3,
+          4
+        ]
+      },
+      "tfidf": {
+        "classifier__C": [
+          0.5,
+          1.0,
+          2.0
+        ]
+      }
+    },
+    "tuned": {},
+    "reused_artifact_configs": {}
+  },
+  "random_state": 42
+}

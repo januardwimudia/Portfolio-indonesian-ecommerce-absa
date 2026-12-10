@@ -1,0 +1,5 @@
+task,artifact,dir_size_mb,load_time_seconds
+aspect_detection,models/aspect_detection/indobert,475.42,0.676
+aspect_sentiment,models/aspect_sentiment/indobert,475.42,0.779
+aspect_extraction,models/aspect_extraction/indobert,473.16,0.708
+absa_multitask_challenger (reference),models/absa_multitask/indobert,475.49,

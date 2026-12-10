@@ -1,0 +1,14 @@
+{
+  "task": "aspect_extraction",
+  "model_key": "indobert",
+  "checkpoint": "indobenchmark/indobert-base-p1",
+  "rows_train": 9309,
+  "rows_validation": 1305,
+  "num_labels": 2,
+  "span_status_counts": {
+    "span_verified": 10930,
+    "full_review": 964
+  },
+  "span_targets_fingerprint": "be513c484e43b2448aadfb0283880a7d7a494f03ec6c6fcaa0625ab8e75ad6df",
+  "random_state": 42
+}

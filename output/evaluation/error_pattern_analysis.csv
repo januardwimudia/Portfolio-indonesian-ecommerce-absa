@@ -1,0 +1,48 @@
+task,model,pattern,count,share_of_errors
+aspect_detection,indobert,Pengiriman: false positive,23,0.71875
+aspect_detection,indobert,Produk / Barang: false negative,20,0.5128205128205128
+aspect_detection,indobert,Kesesuaian Produk: false positive,20,0.7692307692307693
+aspect_detection,indobert,Produk / Barang: false positive,19,0.48717948717948717
+aspect_detection,indobert,Packaging: false positive,16,0.9411764705882353
+aspect_detection,indobert,Pengiriman: false negative,9,0.28125
+aspect_detection,indobert,Penjual / Toko: false positive,8,0.8
+aspect_detection,indobert,Kesesuaian Produk: false negative,6,0.23076923076923078
+aspect_detection,indobert,Penjual / Toko: false negative,2,0.2
+aspect_detection,indobert,Packaging: false negative,1,0.058823529411764705
+aspect_detection,indobertweet,Produk / Barang: false negative,27,0.5192307692307693
+aspect_detection,indobertweet,Pengiriman: false positive,26,0.7027027027027027
+aspect_detection,indobertweet,Produk / Barang: false positive,25,0.4807692307692308
+aspect_detection,indobertweet,Packaging: false positive,14,0.7368421052631579
+aspect_detection,indobertweet,Kesesuaian Produk: false positive,14,0.6363636363636364
+aspect_detection,indobertweet,Pengiriman: false negative,11,0.2972972972972973
+aspect_detection,indobertweet,Penjual / Toko: false positive,10,0.9090909090909091
+aspect_detection,indobertweet,Kesesuaian Produk: false negative,8,0.36363636363636365
+aspect_detection,indobertweet,Packaging: false negative,5,0.2631578947368421
+aspect_detection,indobertweet,Penjual / Toko: false negative,1,0.09090909090909091
+aspect_detection,tfidf_logistic_regression,Produk / Barang: false positive,86,0.6935483870967742
+aspect_detection,tfidf_logistic_regression,Pengiriman: false positive,49,0.7101449275362319
+aspect_detection,tfidf_logistic_regression,Produk / Barang: false negative,38,0.3064516129032258
+aspect_detection,tfidf_logistic_regression,Kesesuaian Produk: false negative,29,0.5
+aspect_detection,tfidf_logistic_regression,Kesesuaian Produk: false positive,29,0.5
+aspect_detection,tfidf_logistic_regression,Packaging: false positive,28,0.717948717948718
+aspect_detection,tfidf_logistic_regression,Pengiriman: false negative,20,0.2898550724637681
+aspect_detection,tfidf_logistic_regression,Penjual / Toko: false positive,19,0.5135135135135135
+aspect_detection,tfidf_logistic_regression,Penjual / Toko: false negative,18,0.4864864864864865
+aspect_detection,tfidf_logistic_regression,Packaging: false negative,11,0.28205128205128205
+aspect_sentiment,indobert,Negative -> Neutral,8,0.42105263157894735
+aspect_sentiment,indobert,Neutral -> Positive,4,0.21052631578947367
+aspect_sentiment,indobert,Positive -> Neutral,4,0.21052631578947367
+aspect_sentiment,indobert,Positive -> Negative,2,0.10526315789473684
+aspect_sentiment,indobert,Neutral -> Negative,1,0.05263157894736842
+aspect_sentiment,indobertweet,Neutral -> Positive,13,0.30952380952380953
+aspect_sentiment,indobertweet,Neutral -> Negative,12,0.2857142857142857
+aspect_sentiment,indobertweet,Negative -> Neutral,7,0.16666666666666666
+aspect_sentiment,indobertweet,Positive -> Negative,5,0.11904761904761904
+aspect_sentiment,indobertweet,Positive -> Neutral,4,0.09523809523809523
+aspect_sentiment,indobertweet,Negative -> Positive,1,0.023809523809523808
+aspect_sentiment,tfidf_logistic_regression,Negative -> Neutral,57,0.2676056338028169
+aspect_sentiment,tfidf_logistic_regression,Positive -> Neutral,52,0.24413145539906103
+aspect_sentiment,tfidf_logistic_regression,Neutral -> Positive,49,0.2300469483568075
+aspect_sentiment,tfidf_logistic_regression,Neutral -> Negative,43,0.20187793427230047
+aspect_sentiment,tfidf_logistic_regression,Positive -> Negative,10,0.046948356807511735
+aspect_sentiment,tfidf_logistic_regression,Negative -> Positive,2,0.009389671361502348

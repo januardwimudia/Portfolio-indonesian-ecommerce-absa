@@ -1,0 +1,3 @@
+task,selected_model,selection_metric,validation_score,runner_up
+aspect_detection,indobert,macro_f1,0.92120577329763,indobertweet
+aspect_sentiment,indobert,macro_f1,0.9800786149664985,indobertweet

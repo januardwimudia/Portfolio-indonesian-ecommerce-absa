@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-02T03:31:48.169006+00:00",
+  "random_state": 42,
+  "initial_config": {
+    "random_state": 42,
+    "test_size": 0.1,
+    "validation_size": 0.1,
+    "max_features": 5000,
+    "max_length": 128,
+    "epochs": 3,
+    "train_batch_size": 16,
+    "eval_batch_size": 32,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "classification_threshold": 0.5
+  },
+  "final_frozen_config": {
+    "aspect_detection": {
+      "random_state": 42,
+      "test_size": 0.1,
+      "validation_size": 0.1,
+      "max_features": 5000,
+      "max_length": 128,
+      "epochs": 3,
+      "train_batch_size": 16,
+      "eval_batch_size": 32,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "classification_threshold": 0.5
+    },
+    "aspect_sentiment": {
+      "random_state": 42,
+      "test_size": 0.1,
+      "validation_size": 0.1,
+      "max_features": 5000,
+      "max_length": 128,
+      "epochs": 3,
+      "train_batch_size": 16,
+      "eval_batch_size": 32,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "classification_threshold": 0.5
+    }
+  },
+  "split_manifest_fingerprint": "f46863a7d36ecc64fce4d05197a1589e10d99d74076a1a165115d272ad14cbce",
+  "aspect_detection_all_zero_exclusions": {
+    "train": {
+      "excluded_all_zero_rows": 0,
+      "supervised_rows": 5739,
+      "total_rows": 5739
+    },
+    "validation": {
+      "excluded_all_zero_rows": 0,
+      "supervised_rows": 792,
+      "total_rows": 792
+    },
+    "test": {
+      "excluded_all_zero_rows": 0,
+      "supervised_rows": 792,
+      "total_rows": 792
+    }
+  },
+  "experiments": [
+    {
+      "task": "aspect_detection",
+      "model": "tfidf_logistic_regression",
+      "status": "loaded_existing",
+      "best_epoch": null,
+      "best_validation_metric": null
+    },
+    {
+      "task": "aspect_detection",
+      "model": "indobert",
+      "status": "loaded_existing",
+      "best_epoch": 2,
+      "best_validation_metric": 0.914318379102429
+    },
+    {
+      "task": "aspect_detection",
+      "model": "indobertweet",
+      "status": "loaded_existing",
+      "best_epoch": 3,
+      "best_validation_metric": 0.9124967950333731
+    },
+    {
+      "task": "aspect_sentiment",
+      "model": "tfidf_logistic_regression",
+      "status": "loaded_existing",
+      "best_epoch": null,
+      "best_validation_metric": null
+    },
+    {
+      "task": "aspect_sentiment",
+      "model": "indobert",
+      "status": "loaded_existing",
+      "best_epoch": 2,
+      "best_validation_metric": 0.9800786149664985
+    },
+    {
+      "task": "aspect_sentiment",
+      "model": "indobertweet",
+      "status": "loaded_existing",
+      "best_epoch": 2,
+      "best_validation_metric": 0.9600057434564272
+    }
+  ],
+  "selected_models": {
+    "aspect_detection": "indobert",
+    "aspect_sentiment": "indobert"
+  },
+  "selection_metric": {
+    "aspect_detection": "macro_f1",
+    "aspect_sentiment": "macro_f1"
+  }
+}

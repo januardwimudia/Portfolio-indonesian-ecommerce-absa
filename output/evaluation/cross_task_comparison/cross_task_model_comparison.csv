@@ -1,0 +1,7 @@
+task,model,selected,validation_macro_f1,test_macro_f1
+aspect_detection,tfidf_logistic_regression,False,0.8276743779635666,0.8373303194566024
+aspect_detection,indobert,True,0.92120577329763,0.9342042847523452
+aspect_detection,indobertweet,False,0.9172082318878576,0.9281803247399608
+aspect_sentiment,tfidf_logistic_regression,False,0.809493365496493,0.8259333017852609
+aspect_sentiment,indobert,True,0.9800786149664985,0.9841277224359576
+aspect_sentiment,indobertweet,False,0.9600057434564272,0.9649213370049731

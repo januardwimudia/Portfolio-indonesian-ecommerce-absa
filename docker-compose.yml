@@ -1,0 +1,58 @@
+# Full local stack: FastAPI inference service + Streamlit dashboard.
+# Build:  docker compose build        (atau per service: docker compose build api / dashboard)
+# Run:    docker compose up -d
+# Stop:   docker compose down         (tambah -v untuk menghapus volume report)
+#
+# Model weights are NOT baked into the images; they are bind-mounted read-only
+# into the API container from ./models. Dashboard talks to the API over the
+# compose network (http://api:8000), so CORS is only needed for external callers.
+name: indonesian-review-absa
+
+services:
+  api:
+    image: absa-api:1.0.0
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: api
+    container_name: absa-api-container
+    ports:
+      - "8000:8000"
+    environment:
+      ABSA_MAX_CONCURRENT_REQUESTS: ${ABSA_MAX_CONCURRENT_REQUESTS:-2}
+      ABSA_MAX_LENGTH_SENTIMENT: ${ABSA_MAX_LENGTH_SENTIMENT:-128}
+      ABSA_QUEUE_TIMEOUT_SECONDS: ${ABSA_QUEUE_TIMEOUT_SECONDS:-10}
+      CORS_ALLOWED_ORIGINS: ${CORS_ALLOWED_ORIGINS:-}
+      TOKENIZERS_PARALLELISM: "false"
+    volumes:
+      - ./models/aspect_detection/indobert:/app/models/aspect_detection/indobert:ro
+      - ./models/aspect_sentiment/indobert:/app/models/aspect_sentiment/indobert:ro
+      - ./models/aspect_extraction/indobert:/app/models/aspect_extraction/indobert:ro
+    restart: unless-stopped
+
+  dashboard:
+    image: absa-dashboard:1.0.0
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: dashboard
+    container_name: absa-dashboard-container
+    ports:
+      - "8500:8501"
+    environment:
+      # Service DNS name inside the compose network, not localhost.
+      API_BASE_URL: http://api:8000
+      # Set ABSA_USE_FIXTURE=1 in .env for an offline demo (canned fixture responses).
+      ABSA_USE_FIXTURE: ${ABSA_USE_FIXTURE:-0}
+      ABSA_CSV_CHUNK_SIZE: ${ABSA_CSV_CHUNK_SIZE:-100}
+    depends_on:
+      api:
+        condition: service_healthy
+    volumes:
+      # Report history (JSON) must survive container re-creation.
+      - reports_data:/app/output/reports
+    restart: unless-stopped
+
+volumes:
+  reports_data:
+    name: absa-reports

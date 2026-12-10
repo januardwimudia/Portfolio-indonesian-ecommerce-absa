@@ -1,0 +1,6 @@
+priority,workstream,action,owner,success_measure,prerequisite,timing
+1,Gold ABSA evaluation set,"Human-adjudicate a stratified sample of (review, aspect, sentiment) triples to build a gold set.",Customer Experience + Data,Inter-annotator agreement; audited detection & sentiment accuracy,None,Immediate
+2,Reduce detection false negatives,Tune detection threshold/epochs to lower missed-aspect rate (currently 38 missed on test).,ML Engineering,Detection recall on the gold set,Gold ABSA set,0-30 days
+3,Pilot with human verification,Run the ABSA pipeline on a live slice with human verification of every detected negative aspect.,Operations + ML Engineering,"Missed-negative rate, sentiment accuracy, handling time",Reliability gate: PASS,30-60 days
+4,Operational integration,Route per-aspect predictions into a triage queue after pilot gates pass.,Product + Engineering,"Queue adoption, latency, human override rate",Pilot gates passed,60-90 days
+5,Continuous monitoring,"Monitor detection drift, per-aspect sentiment quality, and missed-negative rate over time.",ML Engineering + CX Analytics,Monthly model and operational review,Pilot gates passed,Ongoing

@@ -1,0 +1,11 @@
+stage,metric,value
+detection,precision,0.9194756554307116
+detection,recall,0.9627450980392157
+detection,f1,0.9406130268199234
+detection,true_positive,982.0
+detection,false_positive,86.0
+detection,false_negative_missed,38.0
+sentiment,accuracy_given_detected,0.9107883817427386
+end_to_end,full_recovery_accuracy,0.8762475049900199
+end_to_end,fully_recovered_pairs,878.0
+end_to_end,true_review_aspect_pairs,1002.0

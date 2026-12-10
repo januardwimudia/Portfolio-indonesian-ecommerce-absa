@@ -1,0 +1,27 @@
+{
+  "source": "/content/drive/MyDrive/Colab Notebooks/nlp v2/output/prepared_data/aspect_sentiment_prepared.csv",
+  "split_source": "provided_v3_split",
+  "rows_total": 11894,
+  "span_status_counts": {
+    "span_verified": 10930,
+    "full_review": 964
+  },
+  "trainable_rows": 11894,
+  "split_rows": {
+    "train": 9309,
+    "validation": 1305,
+    "test": 1280
+  },
+  "split_trainable_rows": {
+    "train": 9309,
+    "validation": 1305,
+    "test": 1280
+  },
+  "split_groups": {
+    "train": 4771,
+    "validation": 643,
+    "test": 645
+  },
+  "span_targets_fingerprint": "be513c484e43b2448aadfb0283880a7d7a494f03ec6c6fcaa0625ab8e75ad6df",
+  "random_state": 42
+}

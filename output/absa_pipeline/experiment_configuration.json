@@ -1,0 +1,19 @@
+{
+  "max_length": 128,
+  "detection_thresholds": {
+    "0": 0.7,
+    "1": 0.3,
+    "2": 0.4,
+    "3": 0.6,
+    "4": 0.7
+  },
+  "selected_models": {
+    "aspect_detection": "indobert",
+    "aspect_sentiment": "indobert"
+  },
+  "gate": {
+    "detection_min_recall": 0.9,
+    "sentiment_min_accuracy_given_detected": 0.85,
+    "max_missed_negative_share": 0.15
+  }
+}
