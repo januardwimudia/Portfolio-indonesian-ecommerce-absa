@@ -16,7 +16,9 @@ This 3-stage ABSA pipeline feeds an action and triage layer (`src/business_actio
 | Negative complaint capture | No aspect-level safety gate | **4.15%** missed negative share (**95.85%** captured), with Reliability Gate **PASSED (3/3)** |
 | Operational output | Charts and raw counts only | Auto-routed tickets across 5 owner teams (`High`/`Medium`/`Low`), split multi-aspect tickets, Human Review Queue, and CSV/JSON ticket exports |
 
-In daily batch triage, negative aspect mentions meeting the confidence threshold are routed to their owning team (`Logistics & Fulfillment`, `Product QA & Sourcing`, `Customer Service & Seller Ops`, `Warehouse & Packaging Ops`, `Catalog & Merchandising`). Uncertain or `sentiment_unresolved` mentions go to a separate **Human Review Queue** instead of guessing, and the dashboard tracks estimated triage time saved under explicit, adjustable assumptions.
+In daily batch triage, negative aspect mentions meeting the confidence threshold are routed to their owning team (`Logistics & Fulfillment`, `Product QA & Sourcing`, `Customer Service & Seller Ops`, `Warehouse & Packaging Ops`, `Catalog & Merchandising`). Uncertain or `sentiment_unresolved` mentions go to a separate **Human Review Queue** instead of guessing, and calibrated A/B modeling estimates **`Rp 61,094,531/year`** (`Rp 5,091,211/month`, `0.71 FTE`) in direct triage cost savings at `10,000` monthly reviews while boosting negative complaint capture by **`+17.80 pp`**. See the [Executive Summary](docs/EXECUTIVE_SUMMARY.md) and [Business Impact & Notebook Workflow](notebooks/README.md) for full details.
+
+![Layer 1 Annual IDR Cost Savings and Layer 2 Pareto Owner-Team Routing](output/figures/ab_testing/exp_a_business_impact_and_routing.png)
 
 ## Project Highlights
 
@@ -28,6 +30,41 @@ In daily batch triage, negative aspect mentions meeting the confidence threshold
 - **Production API (`api/app.py`):** FastAPI service exposing `/health`, `/ready`, `/absa/predict`, `/absa/predict/bulk`, and `/absa/predict/csv`, with thread-safe lazy model loading, request validation, and concurrency guards.
 - **Dashboard (`app.py`, `src/ui/`):** Streamlit interface with multiline/CSV uploads, one-click sample analysis, mention-based KPIs, static Plotly charts (including sentiment-stacked Top Words and Aspect Priority Matrix), evidence-based word clouds, **Action & Triage** exports, and aggregate report history.
 - **Deployment (`docker-compose.yml`):** CPU-oriented API and dashboard containers running as non-root users with read-only model volume mounts and healthchecks.
+
+## Dashboard & API Preview
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/dashboard_action_triage_summary.png" alt="Action and Triage KPIs" width="100%" />
+      <br /><strong>Action &amp; Triage Overview:</strong> Recovering hidden mixed-review complaints, tracking estimated triage hours saved, and surfacing the top-priority focus area.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/dashboard_action_ticket_queue.jpg" alt="Action Ticket Queue" width="100%" />
+      <br /><strong>Action Ticket Queue:</strong> Auto-routed complaints filtered by owner team and priority tier, splitting multi-aspect reviews into CSV and JSON exports.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/dashboard_aspect_priority_matrix.png" alt="Aspect Priority Matrix" width="100%" />
+      <br /><strong>Aspect Priority Matrix:</strong> Static priority ranking by negative mention volume, negative rate, and recommended operational action.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/dashboard_sentiment_per_aspect.png" alt="Sentiment Within Each Aspect" width="100%" />
+      <br /><strong>Sentiment Within Each Aspect:</strong> Stacked breakdown across all five Indonesian e-commerce aspects instead of collapsing into one score.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/dashboard_prediction_spans.jpg" alt="Prediction Results and Evidence Spans" width="100%" />
+      <br /><strong>Evidence-Grounded Predictions:</strong> Per-aspect rows showing exact extracted evidence spans, confidence scores, and detection probabilities.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/api_swagger_mixed_predict.png" alt="FastAPI Swagger Mixed Review Response" width="100%" />
+      <br /><strong>Production API (<code>/absa/predict/bulk</code>):</strong> Live Swagger execution decomposing a mixed review into <code>Pengiriman</code> (Negative) and <code>Produk / Barang</code>.
+    </td>
+  </tr>
+</table>
 
 ## Repository Structure
 
@@ -131,8 +168,6 @@ All 111 tests run without loading Transformer weights (API endpoints use FastAPI
 ## Documentation Index
 
 - [Executive Summary](docs/EXECUTIVE_SUMMARY.md)
-
-- [Architecture & Data Flow Map](MODELS.md)
 - [Architecture Details](docs/ARCHITECTURE.md)
 - [Evaluation & Model Selection](docs/EVALUATION.md)
 - [Aspect Modeling Transition Notes](docs/ASPECT_RULES_UPDATE.md)

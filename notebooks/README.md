@@ -40,11 +40,28 @@ Mixed reviews (positive product praise paired with a shipping or packaging failu
 
 Real artifacts rendered from executing Notebook `05` (`output/ab_testing/ab_test_summary.json` and `output/figures/ab_testing/`):
 
-![Experiment A: Negative Complaint Capture Rate with 95% CI](../output/figures/ab_testing/exp_a_capture_rate_ci.png)
-
-![Experiment A: 2-D Baseline Sensitivity Heatmap (26 SHIP vs 9 ITERATE)](../output/figures/ab_testing/exp_a_baseline_sensitivity.png)
-
-![Experiment B: 3-Stage Champion vs 1-File Multitask Challenger](../output/figures/ab_testing/exp_b_champion_vs_challenger.png)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="../output/figures/ab_testing/exp_a_capture_rate_ci.png" alt="Experiment A Capture Rate CI" width="100%" />
+      <br /><strong>Experiment A Primary Lift:</strong> Negative complaint capture rises from <code>66.67%</code> to <code>84.47%</code> (<code>+17.80 pp</code>, 95% CI).
+    </td>
+    <td width="50%" valign="top">
+      <img src="../output/figures/ab_testing/exp_a_triage_time_dist.png" alt="Experiment A Triage Time Distribution" width="100%" />
+      <br /><strong>Triage Time Reduction:</strong> Simulated triage latency drops from <code>48.56s</code> to <code>7.83s</code> per review (<code>-83.9%</code>).
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="../output/figures/ab_testing/exp_a_baseline_sensitivity.png" alt="Experiment A 2D Sensitivity Heatmap" width="100%" />
+      <br /><strong>2-D Baseline Sensitivity (35 Scenarios):</strong> Decision holds at <code>SHIP</code> across <code>26/35</code> cells and shifts to <code>ITERATE</code> in <code>9/35</code> high-baseline cells.
+    </td>
+    <td width="50%" valign="top">
+      <img src="../output/figures/ab_testing/exp_b_champion_vs_challenger.png" alt="Experiment B Champion vs Challenger" width="100%" />
+      <br /><strong>Experiment B Paired Model Audit:</strong> 3-stage Champion stays ahead on Detection (<code>86.11%</code> vs <code>80.68%</code>) and Sentiment (<code>98.52%</code> vs <code>97.27%</code>).
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -54,15 +71,24 @@ All notebooks auto-detect local clones (`SENTIMENT_PROJECT_ROOT` override suppor
 
 | Notebook | Exact Notebook Header | Input Contract | Exit / Gate Criteria | Main Handoff Artifacts |
 |---|---|---|---|---|
-| `01_eda_and_data_preparation.ipynb` | `# 01: EDA and Data Preparation` | `dataset/absa_v3/data/` and `dataset/raw/PRDECT-ID Dataset.csv` | Leakage-free `review_id` split check, aspect co-occurrence and mixed-sentiment audit, clean span QA tables | `output/prepared_data/` (`aspect_*_prepared.csv`, `span_extraction_*.csv`, `data_preparation_summary.json`) |
-| `02_modeling_and_evaluation.ipynb` | `# 02: Modeling and Evaluation` | `output/prepared_data/` and `dataset/absa_v3/data/` | Model selection strictly on validation `macro_f1` (TF-IDF + LR vs IndoBERT vs IndoBERTweet), calibrated `thresholds.json`, Span QA training, `sample_reviews_130` check | `models/aspect_{detection,sentiment,extraction}/indobert/`, `output/evaluation/`, `output/figures/` |
-| `03_performance_benchmarking.ipynb` | `# 03: Performance Benchmarking (Production IndoBERT & Multitask Challenger)` | Trained `models/` (`detection`, `sentiment`, `extraction`, multitask footprint reference) | Single-review and batch latency (`mean`, `p95`), throughput, RAM/VRAM profiling, optimal inference config | `output/benchmarking/` (`benchmark_results.csv`, `model_footprint.csv`, `selected_inference_config.json`) |
-| `04_end_to_end_evaluation_and_release_gate.ipynb` | `# 04: End-to-End ABSA Pipeline Evaluation & Pre-Deployment Release Gate` | Three-stage `src.absa_model.ABSAModel` and frozen test split (`792` reviews) | Cascading error measurement (`96.27%` detection recall, `91.08%` sentiment accuracy, `87.62%` end-to-end recovery, `4.15%` missed negative share) and Reliability Gate `PASSED (3/3)` | `output/absa_pipeline/` (`pipeline_results.csv`, `pipeline_reliability_gate.csv`, `management_priority_roadmap.csv`) |
-| `05_ab_testing_and_business_impact.ipynb` | `# 05: A/B Testing and Business Impact` | `output/absa_pipeline/pipeline_results.csv`, `output/benchmarking/*.csv`, paired test predictions in `output/evaluation/` | Experiment A SRM (`p = 0.6409`), complaint capture lift (`+17.80 pp`, `p = 0.00336`), guardrail (`6.76% <= 10%`), 35-cell 2-D sensitivity (`26 SHIP` / `9 ITERATE`), Experiment B paired McNemar (`KEEP_CHAMPION`), Layer 1 & 2 BA impact | `output/ab_testing/` (`ab_test_summary.json`, `ab_test_summary.csv`, `exp_a_baseline_sensitivity.csv`), `output/figures/ab_testing/` (`6` PNG charts) |
+| [01_eda_and_data_preparation.ipynb](01_eda_and_data_preparation.ipynb) | `# 01: EDA and Data Preparation` | `dataset/absa_v3/data/` and `dataset/raw/PRDECT-ID Dataset.csv` | Leakage-free `review_id` split check, aspect co-occurrence audit, span QA prep | `output/prepared_data/` |
+| [02_modeling_and_evaluation.ipynb](02_modeling_and_evaluation.ipynb) | `# 02: Modeling and Evaluation` | `output/prepared_data/` and `dataset/absa_v3/data/` | Validation `macro_f1` selection (TF-IDF + LR vs IndoBERT vs IndoBERTweet), `thresholds.json`, Span QA | `models/`, `output/evaluation/`, `output/figures/` |
+| [03_performance_benchmarking.ipynb](03_performance_benchmarking.ipynb) | `# 03: Performance Benchmarking (Production IndoBERT & Multitask Challenger)` | Trained `models/` + multitask footprint reference | Single and batch latency (`mean`, `p95`), throughput, RAM/VRAM profiling | `output/benchmarking/` |
+| [04_end_to_end_evaluation_and_release_gate.ipynb](04_end_to_end_evaluation_and_release_gate.ipynb) | `# 04: End-to-End ABSA Pipeline Evaluation & Pre-Deployment Release Gate` | Three-stage `src.absa_model.ABSAModel` and frozen test split (`792` reviews) | Cascading audit (`96.27%` detection recall, `87.62%` recovery, `4.15%` missed negative share), Gate `PASSED (3/3)` | `output/absa_pipeline/` |
+| [05_ab_testing_and_business_impact.ipynb](05_ab_testing_and_business_impact.ipynb) | `# 05: A/B Testing and Business Impact` | `output/absa_pipeline/pipeline_results.csv`, `output/benchmarking/*.csv`, paired test predictions | SRM `p = 0.6409`, `+17.80 pp` lift (`p = 0.00336`), guardrail `6.76% <= 10%`, `KEEP_CHAMPION`, Layer 1 & 2 BA impact | `output/ab_testing/`, `output/figures/ab_testing/` |
 
-![Notebook 01 EDA: Aspect-Level Sentiment Distribution](../output/figures/eda/aspect_sentiment_distribution.png)
-
-![Notebook 03 Benchmarking: Production Latency and Throughput](../output/figures/benchmarking/latency_and_throughput.png)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="../output/figures/eda/aspect_sentiment_distribution.png" alt="Notebook 01 Aspect Sentiment Distribution" width="100%" />
+      <br /><strong>Notebook 01 EDA:</strong> Clause-level sentiment balance across all five Indonesian e-commerce aspect dimensions.
+    </td>
+    <td width="50%" valign="top">
+      <img src="../output/figures/benchmarking/latency_and_throughput.png" alt="Notebook 03 Latency and Throughput" width="100%" />
+      <br /><strong>Notebook 03 Benchmarking:</strong> Single-review and batch inference latency plus throughput scaling across production stages.
+    </td>
+  </tr>
+</table>
 
 ---
 

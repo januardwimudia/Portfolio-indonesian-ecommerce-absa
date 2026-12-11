@@ -46,12 +46,12 @@ app = FastAPI(
     title="Indonesian E-Commerce ABSA API",
     version="2.0.0",
     description=(
-        "Aspect-based sentiment analysis untuk review e-commerce Indonesia: "
-        "deteksi 5 aspek multi-label + ekstraksi span bukti + sentimen "
-        "Negative/Neutral/Positive per aspek. "
-        "Upload CSV (`/absa/predict/csv`) wajib memiliki kolom `review` dan "
-        "`review_id` (alias `id_review`), tidak peka huruf besar/kecil; "
-        "pemisah `;`, `,`, tab, atau `|` dideteksi otomatis."
+        "Aspect-based sentiment analysis for Indonesian e-commerce reviews: "
+        "multi-label detection across 5 aspects, evidence span extraction, and "
+        "Negative/Neutral/Positive sentiment per aspect. "
+        "CSV uploads (`/absa/predict/csv`) require `review` and `review_id` "
+        "(alias `id_review`) columns with case-insensitive headers. "
+        "Delimiters `;`, `,`, tab, and `|` are detected automatically."
     ),
 )
 
