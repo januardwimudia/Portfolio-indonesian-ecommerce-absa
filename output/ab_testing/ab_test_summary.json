@@ -524,5 +524,52 @@
       "estimated_monthly_savings_idr": 12728027.290576907,
       "estimated_annual_savings_idr": 152736327.4869229
     }
+  ],
+  "team_routing_summary": [
+    {
+      "aspect": "Produk / Barang",
+      "owner_team": "Product QA & Sourcing",
+      "routed_negative_tickets": 108,
+      "unique_reviews": 108,
+      "share_pct": 46.2,
+      "cumulative_share_pct": 46.2,
+      "ba_priority": "P1 - Immediate Focus"
+    },
+    {
+      "aspect": "Kesesuaian Produk",
+      "owner_team": "Catalog & Merchandising",
+      "routed_negative_tickets": 42,
+      "unique_reviews": 42,
+      "share_pct": 17.9,
+      "cumulative_share_pct": 64.1,
+      "ba_priority": "P2 - Secondary Focus"
+    },
+    {
+      "aspect": "Penjual / Toko",
+      "owner_team": "Customer Service & Seller Ops",
+      "routed_negative_tickets": 33,
+      "unique_reviews": 33,
+      "share_pct": 14.1,
+      "cumulative_share_pct": 78.2,
+      "ba_priority": "P2 - Secondary Focus"
+    },
+    {
+      "aspect": "Pengiriman",
+      "owner_team": "Logistics & Fulfillment",
+      "routed_negative_tickets": 31,
+      "unique_reviews": 31,
+      "share_pct": 13.2,
+      "cumulative_share_pct": 91.4,
+      "ba_priority": "P3 - Monitor & Optimize"
+    },
+    {
+      "aspect": "Packaging",
+      "owner_team": "Warehouse & Packaging Ops",
+      "routed_negative_tickets": 20,
+      "unique_reviews": 20,
+      "share_pct": 8.5,
+      "cumulative_share_pct": 99.9,
+      "ba_priority": "P3 - Monitor & Optimize"
+    }
   ]
 }

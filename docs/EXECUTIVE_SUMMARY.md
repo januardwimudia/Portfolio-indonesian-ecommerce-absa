@@ -27,6 +27,8 @@ Evaluation combines end-to-end held-out testing (`N = 662` unique reviews, `1,10
 | 10,000 | 113.1 hours | 0.71 FTE | Rp 5,091,211 | Rp 61,094,531 |
 | 25,000 | 282.8 hours | 1.77 FTE | Rp 12,728,027 | Rp 152,736,327 |
 
+> **Two-Layer Valuation & Pareto Team Focus:** IDR figures above quantify **Layer 1** direct triage labor efficiency only (valuing **Layer 2** refund/churn prevention in IDR requires transaction data such as `average_order_value`, `refund_cost`, and `repeat_purchase_rate`). Across `234` detected negative aspect tickets on the held-out test set (`output/figures/ab_testing/exp_a_business_impact_and_routing.png`), **`Product QA & Sourcing`** (`46.2%`, `108` tickets) and **`Catalog & Merchandising`** (`17.9%`, `42` tickets) account for **`64.1%`** of total complaint load.
+
 ---
 
 ## 3. Strategic Recommendations
