@@ -18,6 +18,20 @@ SENTIMENT_ID_TO_LABEL: dict[int, str] = {
     2: "Positive",
 }
 
+# Calibrated operational baseline assumptions for Experiment A Control arm.
+# Review-level triage assigns one aggregate label per review, so mixed feedback
+# containing praise alongside a defect ("produk bagus tapi pengiriman lama")
+# hides secondary complaints (~25% capture), while pure-negative reviews reach
+# ~80% capture under normal queue load with a ~5.5% false-escalation tail.
+# compute_capture_sensitivity_table() sweeps the full 2-D grid below so the
+# SHIP vs ITERATE decision boundary stays transparent across both axes.
+CONTROL_MIXED_CAPTURE_RATE: float = 0.25
+CONTROL_PURE_NEG_CAPTURE_RATE: float = 0.80
+CONTROL_FALSE_ESCALATION_RATE: float = 0.055
+
+SENSITIVITY_MIXED_CAPTURE_GRID: tuple[float, ...] = (0.20, 0.25, 0.30, 0.35, 0.40, 0.48, 0.55)
+SENSITIVITY_PURE_NEG_CAPTURE_GRID: tuple[float, ...] = (0.70, 0.75, 0.80, 0.85, 0.88)
+
 
 def compute_two_proportion_power_sample_size(
     baseline_rate: float,
@@ -232,12 +246,17 @@ def simulate_operational_ab_experiment(
     pipeline_results_df: pd.DataFrame,
     manual_seconds_per_review: float = DEFAULT_MANUAL_SECONDS_PER_REVIEW,
     seed: int = 42,
-    control_mixed_capture_rate: float = 0.25,
-    control_pure_neg_capture_rate: float = 0.80,
+    control_mixed_capture_rate: float = CONTROL_MIXED_CAPTURE_RATE,
+    control_pure_neg_capture_rate: float = CONTROL_PURE_NEG_CAPTURE_RATE,
+    control_false_escalation_rate: float = CONTROL_FALSE_ESCALATION_RATE,
 ) -> dict[str, Any]:
     """Run calibrated 50/50 operational A/B simulation on review_id grain."""
-    if not (0.0 <= control_mixed_capture_rate <= 1.0) or not (0.0 <= control_pure_neg_capture_rate <= 1.0):
-        raise ValueError("Control capture rate assumptions must lie between 0.0 and 1.0.")
+    if (
+        not (0.0 <= control_mixed_capture_rate <= 1.0)
+        or not (0.0 <= control_pure_neg_capture_rate <= 1.0)
+        or not (0.0 <= control_false_escalation_rate <= 1.0)
+    ):
+        raise ValueError("Control capture and false-escalation rate assumptions must lie between 0.0 and 1.0.")
     required_cols = {"review_id", "aspect", "aspect_detected", "pred_sentiment", "gold_sentiment"}
     missing = required_cols - set(pipeline_results_df.columns)
     if missing:
@@ -267,7 +286,9 @@ def simulate_operational_ab_experiment(
         np.where(review_df["has_gold_negative"], float(control_pure_neg_capture_rate), 0.0),
     )
     ctrl_captured_draw = rng.random(n_reviews) < ctrl_capture_prob
-    ctrl_false_esc_draw = (~review_df["has_gold_negative"]) & (rng.random(n_reviews) < 0.055)
+    ctrl_false_esc_draw = (~review_df["has_gold_negative"]) & (
+        rng.random(n_reviews) < float(control_false_escalation_rate)
+    )
 
     # Calibrated triage seconds per review
     ctrl_noise = rng.lognormal(mean=0.0, sigma=0.16, size=n_reviews)
@@ -334,6 +355,12 @@ def simulate_operational_ab_experiment(
 
     return {
         "records_df": review_df,
+        "control_baseline": {
+            "mixed_capture_rate": float(control_mixed_capture_rate),
+            "pure_neg_capture_rate": float(control_pure_neg_capture_rate),
+            "false_escalation_rate": float(control_false_escalation_rate),
+            "manual_seconds_per_review": float(manual_seconds_per_review),
+        },
         "srm": srm_res,
         "capture_rate": capture_res,
         "triage_time": time_res,
@@ -558,39 +585,47 @@ def evaluate_experiment_decision(
 
 def compute_capture_sensitivity_table(
     pipeline_results_df: pd.DataFrame,
-    mixed_rates: tuple[float, ...] = (0.20, 0.30, 0.40, 0.50, 0.60),
-    pure_neg_rate: float = 0.80,
+    mixed_rates: tuple[float, ...] = SENSITIVITY_MIXED_CAPTURE_GRID,
+    pure_neg_rates: tuple[float, ...] = SENSITIVITY_PURE_NEG_CAPTURE_GRID,
+    pure_neg_rate: float | None = None,
     manual_seconds_per_review: float = DEFAULT_MANUAL_SECONDS_PER_REVIEW,
     seed: int = 42,
+    alpha: float = 0.05,
+    min_practical_lift: float = 0.02,
 ) -> pd.DataFrame:
-    """Evaluate how operational SHIP vs ITERATE outcome changes across baseline mixed capture assumptions."""
+    """Evaluate operational SHIP vs ITERATE decisions across a 2-D grid of Control capture baselines."""
+    pure_grid = (float(pure_neg_rate),) if pure_neg_rate is not None else tuple(float(r) for r in pure_neg_rates)
     rows: list[dict[str, Any]] = []
     for mixed_rate in mixed_rates:
-        sim = simulate_operational_ab_experiment(
-            pipeline_results_df=pipeline_results_df,
-            manual_seconds_per_review=manual_seconds_per_review,
-            seed=seed,
-            control_mixed_capture_rate=float(mixed_rate),
-            control_pure_neg_capture_rate=float(pure_neg_rate),
-        )
-        cap = sim["capture_rate"]
-        dec = evaluate_experiment_decision(
-            primary_p_value=cap["p_value"],
-            primary_lift=cap["diff_abs"],
-            srm_passed=sim["srm"]["srm_passed"],
-            guardrails_passed=sim["guardrail"]["passed"],
-        )
-        rows.append(
-            {
-                "control_mixed_capture_rate": float(mixed_rate),
-                "control_overall_capture_rate": float(cap["rate_control"]),
-                "treatment_capture_rate": float(cap["rate_treatment"]),
-                "abs_lift": float(cap["diff_abs"]),
-                "p_value": float(cap["p_value"]),
-                "guardrail_passed": bool(sim["guardrail"]["passed"]),
-                "decision": str(dec["decision"]),
-            }
-        )
+        for pure_rate in pure_grid:
+            sim = simulate_operational_ab_experiment(
+                pipeline_results_df=pipeline_results_df,
+                manual_seconds_per_review=manual_seconds_per_review,
+                seed=seed,
+                control_mixed_capture_rate=float(mixed_rate),
+                control_pure_neg_capture_rate=float(pure_rate),
+            )
+            cap = sim["capture_rate"]
+            dec = evaluate_experiment_decision(
+                primary_p_value=cap["p_value"],
+                primary_lift=cap["diff_abs"],
+                srm_passed=sim["srm"]["srm_passed"],
+                guardrails_passed=sim["guardrail"]["passed"],
+                alpha=alpha,
+                min_practical_lift=min_practical_lift,
+            )
+            rows.append(
+                {
+                    "control_mixed_capture_rate": float(mixed_rate),
+                    "control_pure_neg_capture_rate": float(pure_rate),
+                    "control_overall_capture_rate": float(cap["rate_control"]),
+                    "treatment_capture_rate": float(cap["rate_treatment"]),
+                    "abs_lift": float(cap["diff_abs"]),
+                    "p_value": float(cap["p_value"]),
+                    "guardrail_passed": bool(sim["guardrail"]["passed"]),
+                    "decision": str(dec["decision"]),
+                }
+            )
     return pd.DataFrame(rows)
 
 

@@ -7,6 +7,11 @@ import pandas as pd
 import pytest
 
 from src.ab_testing import (
+    CONTROL_FALSE_ESCALATION_RATE,
+    CONTROL_MIXED_CAPTURE_RATE,
+    CONTROL_PURE_NEG_CAPTURE_RATE,
+    SENSITIVITY_MIXED_CAPTURE_GRID,
+    SENSITIVITY_PURE_NEG_CAPTURE_GRID,
     check_srm,
     compare_continuous_metric,
     compute_capture_sensitivity_table,
@@ -175,9 +180,31 @@ def test_simulate_operational_ab_experiment_is_reproducible_with_seed() -> None:
     assert r1["capture_rate"] == r2["capture_rate"]
     assert r1["guardrail"] == r2["guardrail"]
     assert r1["records_df"].equals(r2["records_df"])
+    assert r1["control_baseline"] == {
+        "mixed_capture_rate": CONTROL_MIXED_CAPTURE_RATE,
+        "pure_neg_capture_rate": CONTROL_PURE_NEG_CAPTURE_RATE,
+        "false_escalation_rate": CONTROL_FALSE_ESCALATION_RATE,
+        "manual_seconds_per_review": 45.0,
+    }
 
 
-def test_capture_sensitivity_table_shows_ship_to_iterate_transition() -> None:
+def test_simulate_rejects_out_of_range_control_rates() -> None:
+    df = pd.DataFrame(
+        {
+            "review_id": ["R1", "R2"],
+            "aspect": ["Pengiriman", "Packaging"],
+            "aspect_detected": [1, 1],
+            "pred_sentiment": ["Negative", "Positive"],
+            "gold_sentiment": ["Negative", "Positive"],
+        }
+    )
+    with pytest.raises(ValueError, match="between 0.0 and 1.0"):
+        simulate_operational_ab_experiment(df, control_mixed_capture_rate=1.2)
+    with pytest.raises(ValueError, match="between 0.0 and 1.0"):
+        simulate_operational_ab_experiment(df, control_false_escalation_rate=-0.1)
+
+
+def test_capture_sensitivity_table_covers_2d_grid_and_ship_to_iterate_transition() -> None:
     rows = []
     for i in range(60):
         rid = f"REV-{i:03d}"
@@ -207,12 +234,14 @@ def test_capture_sensitivity_table_shows_ship_to_iterate_transition() -> None:
     sens_df = compute_capture_sensitivity_table(
         df,
         mixed_rates=(0.15, 0.50, 0.85),
-        pure_neg_rate=0.80,
+        pure_neg_rates=(0.75, 0.88),
         manual_seconds_per_review=45.0,
         seed=42,
     )
+    assert len(sens_df) == 6
     assert list(sens_df.columns) == [
         "control_mixed_capture_rate",
+        "control_pure_neg_capture_rate",
         "control_overall_capture_rate",
         "treatment_capture_rate",
         "abs_lift",
@@ -222,6 +251,7 @@ def test_capture_sensitivity_table_shows_ship_to_iterate_transition() -> None:
     ]
     assert sens_df.iloc[0]["decision"] == "SHIP"
     assert sens_df.iloc[-1]["decision"] == "ITERATE"
+    assert len(SENSITIVITY_MIXED_CAPTURE_GRID) * len(SENSITIVITY_PURE_NEG_CAPTURE_GRID) == 35
 
 
 def test_evaluate_offline_model_comparison_uses_keep_champion_not_rollback() -> None:

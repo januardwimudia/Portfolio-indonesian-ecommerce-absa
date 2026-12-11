@@ -51,7 +51,7 @@ In daily batch triage, negative aspect mentions meeting the confidence threshold
 │   ├── build_span_dataset.py    # Span QA training dataset builder from clauses
 │   ├── services/                # api_client, analytics, report_store
 │   └── ui/                      # Streamlit views and static Plotly/WordCloud components
-├── test/                        # 110 unit, mocked FastAPI contract, and AppTest UX flow tests
+├── test/                        # 111 unit, mocked FastAPI contract, and AppTest UX flow tests
 ├── Dockerfile                   # Multi-stage build (targets: api, dashboard)
 ├── .dockerignore                # Shared Docker build context exclusions
 ├── docker-compose.yml           # Orchestrated API + dashboard stack
@@ -126,7 +126,7 @@ For UI testing with canned fixture responses (`test/fixtures/absa_response.json`
 python -m pytest test/ -v
 ```
 
-All 110 tests run without loading Transformer weights (API endpoints use FastAPI `TestClient` with mocked `run_pipeline_batch`, and dashboard UX flows use Streamlit `AppTest` in fixture mode).
+All 111 tests run without loading Transformer weights (API endpoints use FastAPI `TestClient` with mocked `run_pipeline_batch`, and dashboard UX flows use Streamlit `AppTest` in fixture mode).
 
 ## Documentation Index
 

@@ -2,9 +2,10 @@
   "experiment_a": {
     "simulation_disclaimer": "Calibrated operational simulation grounded in held-out test metrics and src/business_actions.py.",
     "seed": 42,
-    "baseline_assumptions": {
-      "control_mixed_capture_rate": 0.25,
-      "control_pure_neg_capture_rate": 0.8,
+    "control_baseline": {
+      "mixed_capture_rate": 0.25,
+      "pure_neg_capture_rate": 0.8,
+      "false_escalation_rate": 0.055,
       "manual_seconds_per_review": 45.0
     },
     "srm": {
@@ -59,6 +60,27 @@
     "sensitivity_analysis": [
       {
         "control_mixed_capture_rate": 0.2,
+        "control_pure_neg_capture_rate": 0.7,
+        "control_overall_capture_rate": 0.59375,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.25091019417475724,
+        "p_value": 7.656382409360063e-05,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.2,
+        "control_pure_neg_capture_rate": 0.75,
+        "control_overall_capture_rate": 0.6145833333333334,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.23007686084142387,
+        "p_value": 0.00024356838236472278,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.2,
+        "control_pure_neg_capture_rate": 0.8,
         "control_overall_capture_rate": 0.6666666666666666,
         "treatment_capture_rate": 0.8446601941747572,
         "abs_lift": 0.1779935275080906,
@@ -67,16 +89,18 @@
         "decision": "SHIP"
       },
       {
-        "control_mixed_capture_rate": 0.3,
-        "control_overall_capture_rate": 0.6979166666666666,
+        "control_mixed_capture_rate": 0.2,
+        "control_pure_neg_capture_rate": 0.85,
+        "control_overall_capture_rate": 0.6875,
         "treatment_capture_rate": 0.8446601941747572,
-        "abs_lift": 0.1467435275080906,
-        "p_value": 0.013409307816029115,
+        "abs_lift": 0.15716019417475724,
+        "p_value": 0.008592926815547353,
         "guardrail_passed": true,
         "decision": "SHIP"
       },
       {
-        "control_mixed_capture_rate": 0.4,
+        "control_mixed_capture_rate": 0.2,
+        "control_pure_neg_capture_rate": 0.88,
         "control_overall_capture_rate": 0.7083333333333334,
         "treatment_capture_rate": 0.8446601941747572,
         "abs_lift": 0.13632686084142387,
@@ -85,7 +109,148 @@
         "decision": "SHIP"
       },
       {
-        "control_mixed_capture_rate": 0.5,
+        "control_mixed_capture_rate": 0.25,
+        "control_pure_neg_capture_rate": 0.7,
+        "control_overall_capture_rate": 0.59375,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.25091019417475724,
+        "p_value": 7.656382409360063e-05,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.25,
+        "control_pure_neg_capture_rate": 0.75,
+        "control_overall_capture_rate": 0.6145833333333334,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.23007686084142387,
+        "p_value": 0.00024356838236472278,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.25,
+        "control_pure_neg_capture_rate": 0.8,
+        "control_overall_capture_rate": 0.6666666666666666,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.1779935275080906,
+        "p_value": 0.0033596816034415777,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.25,
+        "control_pure_neg_capture_rate": 0.85,
+        "control_overall_capture_rate": 0.6875,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.15716019417475724,
+        "p_value": 0.008592926815547353,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.25,
+        "control_pure_neg_capture_rate": 0.88,
+        "control_overall_capture_rate": 0.7083333333333334,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.13632686084142387,
+        "p_value": 0.020578232656784934,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.3,
+        "control_pure_neg_capture_rate": 0.7,
+        "control_overall_capture_rate": 0.625,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.21966019417475724,
+        "p_value": 0.0004246172494175582,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.3,
+        "control_pure_neg_capture_rate": 0.75,
+        "control_overall_capture_rate": 0.6458333333333334,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.19882686084142387,
+        "p_value": 0.0012322722656710194,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.3,
+        "control_pure_neg_capture_rate": 0.8,
+        "control_overall_capture_rate": 0.6979166666666666,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.1467435275080906,
+        "p_value": 0.013409307816029115,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.3,
+        "control_pure_neg_capture_rate": 0.85,
+        "control_overall_capture_rate": 0.71875,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.12591019417475724,
+        "p_value": 0.031046320366263203,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.3,
+        "control_pure_neg_capture_rate": 0.88,
+        "control_overall_capture_rate": 0.7395833333333334,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.10507686084142387,
+        "p_value": 0.06705081487196907,
+        "guardrail_passed": true,
+        "decision": "ITERATE"
+      },
+      {
+        "control_mixed_capture_rate": 0.35,
+        "control_pure_neg_capture_rate": 0.7,
+        "control_overall_capture_rate": 0.6354166666666666,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.2092435275080906,
+        "p_value": 0.0007289701051516051,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.35,
+        "control_pure_neg_capture_rate": 0.75,
+        "control_overall_capture_rate": 0.65625,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.18841019417475724,
+        "p_value": 0.0020508178047773384,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.35,
+        "control_pure_neg_capture_rate": 0.8,
+        "control_overall_capture_rate": 0.7083333333333334,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.13632686084142387,
+        "p_value": 0.020578232656784934,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.35,
+        "control_pure_neg_capture_rate": 0.85,
+        "control_overall_capture_rate": 0.7291666666666666,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.11549352750809061,
+        "p_value": 0.04603233844551169,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.35,
+        "control_pure_neg_capture_rate": 0.88,
         "control_overall_capture_rate": 0.75,
         "treatment_capture_rate": 0.8446601941747572,
         "abs_lift": 0.09466019417475724,
@@ -94,11 +259,152 @@
         "decision": "ITERATE"
       },
       {
-        "control_mixed_capture_rate": 0.6,
-        "control_overall_capture_rate": 0.78125,
+        "control_mixed_capture_rate": 0.4,
+        "control_pure_neg_capture_rate": 0.7,
+        "control_overall_capture_rate": 0.6354166666666666,
         "treatment_capture_rate": 0.8446601941747572,
-        "abs_lift": 0.06341019417475724,
-        "p_value": 0.2505980343282044,
+        "abs_lift": 0.2092435275080906,
+        "p_value": 0.0007289701051516051,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.4,
+        "control_pure_neg_capture_rate": 0.75,
+        "control_overall_capture_rate": 0.65625,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.18841019417475724,
+        "p_value": 0.0020508178047773384,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.4,
+        "control_pure_neg_capture_rate": 0.8,
+        "control_overall_capture_rate": 0.7083333333333334,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.13632686084142387,
+        "p_value": 0.020578232656784934,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.4,
+        "control_pure_neg_capture_rate": 0.85,
+        "control_overall_capture_rate": 0.7291666666666666,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.11549352750809061,
+        "p_value": 0.04603233844551169,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.4,
+        "control_pure_neg_capture_rate": 0.88,
+        "control_overall_capture_rate": 0.75,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.09466019417475724,
+        "p_value": 0.09590865431361051,
+        "guardrail_passed": true,
+        "decision": "ITERATE"
+      },
+      {
+        "control_mixed_capture_rate": 0.48,
+        "control_pure_neg_capture_rate": 0.7,
+        "control_overall_capture_rate": 0.6770833333333334,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.16757686084142387,
+        "p_value": 0.005416704299094022,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.48,
+        "control_pure_neg_capture_rate": 0.75,
+        "control_overall_capture_rate": 0.6979166666666666,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.1467435275080906,
+        "p_value": 0.013409307816029115,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.48,
+        "control_pure_neg_capture_rate": 0.8,
+        "control_overall_capture_rate": 0.75,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.09466019417475724,
+        "p_value": 0.09590865431361051,
+        "guardrail_passed": true,
+        "decision": "ITERATE"
+      },
+      {
+        "control_mixed_capture_rate": 0.48,
+        "control_pure_neg_capture_rate": 0.85,
+        "control_overall_capture_rate": 0.7708333333333334,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.07382686084142387,
+        "p_value": 0.1855005661231952,
+        "guardrail_passed": true,
+        "decision": "ITERATE"
+      },
+      {
+        "control_mixed_capture_rate": 0.48,
+        "control_pure_neg_capture_rate": 0.88,
+        "control_overall_capture_rate": 0.7916666666666666,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.05299352750809061,
+        "p_value": 0.33183851383107377,
+        "guardrail_passed": true,
+        "decision": "ITERATE"
+      },
+      {
+        "control_mixed_capture_rate": 0.55,
+        "control_pure_neg_capture_rate": 0.7,
+        "control_overall_capture_rate": 0.6979166666666666,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.1467435275080906,
+        "p_value": 0.013409307816029115,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.55,
+        "control_pure_neg_capture_rate": 0.75,
+        "control_overall_capture_rate": 0.71875,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.12591019417475724,
+        "p_value": 0.031046320366263203,
+        "guardrail_passed": true,
+        "decision": "SHIP"
+      },
+      {
+        "control_mixed_capture_rate": 0.55,
+        "control_pure_neg_capture_rate": 0.8,
+        "control_overall_capture_rate": 0.7708333333333334,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.07382686084142387,
+        "p_value": 0.1855005661231952,
+        "guardrail_passed": true,
+        "decision": "ITERATE"
+      },
+      {
+        "control_mixed_capture_rate": 0.55,
+        "control_pure_neg_capture_rate": 0.85,
+        "control_overall_capture_rate": 0.7916666666666666,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.05299352750809061,
+        "p_value": 0.33183851383107377,
+        "guardrail_passed": true,
+        "decision": "ITERATE"
+      },
+      {
+        "control_mixed_capture_rate": 0.55,
+        "control_pure_neg_capture_rate": 0.88,
+        "control_overall_capture_rate": 0.8125,
+        "treatment_capture_rate": 0.8446601941747572,
+        "abs_lift": 0.03216019417475724,
+        "p_value": 0.5469697208159248,
         "guardrail_passed": true,
         "decision": "ITERATE"
       }

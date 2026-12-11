@@ -10,7 +10,7 @@ This system decomposes each Indonesian e-commerce review into five operational a
 
 ## 2. Target KPIs & Estimated Operational Impact
 
-Evaluation combines end-to-end held-out testing (`N = 662` unique reviews, `1,106` aspect-level rows in `output/absa_pipeline/pipeline_results.csv`) with a calibrated 50/50 operational simulation (`output/ab_testing/ab_test_summary.json`) under calibrated baseline assumptions (evaluated across 20% to 60% via sensitivity analysis: `25%` base capture on mixed complaints, `80%` capture on pure-negative reviews, `Rp 45,000/hour` CS/ops agent rate):
+Evaluation combines end-to-end held-out testing (`N = 662` unique reviews, `1,106` aspect-level rows in `output/absa_pipeline/pipeline_results.csv`) with a calibrated 50/50 operational simulation (`output/ab_testing/ab_test_summary.json`) under calibrated baseline assumptions (swept across a 35-cell 2-D grid in `output/ab_testing/exp_a_baseline_sensitivity.csv`: `25%` base capture on mixed complaints, `80%` capture on pure-negative reviews, `Rp 45,000/hour` CS/ops agent rate):
 
 | KPI / Business Metric | Baseline (Control) | ABSA Auto-Triage (Treatment) | Observed Delta / Impact |
 |---|---|---|---|
@@ -31,7 +31,7 @@ Evaluation combines end-to-end held-out testing (`N = 662` unique reviews, `1,10
 
 ## 3. Strategic Recommendations
 
-1. **Deploy ABSA Auto-Triage Workflow (`SHIP`):** Aspect-level routing captures hidden complaints from mixed reviews, maps issues directly to 5 operational owner teams (`Logistics & Fulfillment`, `Product QA & Sourcing`, `Customer Service & Seller Ops`, `Warehouse & Packaging Ops`, `Catalog & Merchandising`), and protects quality with a confidence-gated Human Review Queue. Sensitivity testing shows the decision shifts from `SHIP` to `ITERATE` only if an existing manual process already captures `>= 50%` of mixed complaints.
+1. **Deploy ABSA Auto-Triage Workflow (`SHIP`):** Aspect-level routing captures hidden complaints from mixed reviews, maps issues directly to 5 operational owner teams (`Logistics & Fulfillment`, `Product QA & Sourcing`, `Customer Service & Seller Ops`, `Warehouse & Packaging Ops`, `Catalog & Merchandising`), and protects quality with a confidence-gated Human Review Queue. Across the 35-cell 2-D sensitivity heatmap (`output/figures/ab_testing/exp_a_baseline_sensitivity.png`), `26` of `35` scenarios yield `SHIP` and `9` yield `ITERATE` (shifting once pure-negative capture reaches `88%` with mixed `>= 30%`, or mixed capture reaches `>= 48%` with pure-negative `>= 80%`).
 2. **Retain Three-Stage IndoBERT as Active Champion (`KEEP_CHAMPION`):** On aligned held-out test evaluations, the deployed three-stage IndoBERT pipeline outperforms the experimental single-encoder multitask challenger on both Aspect Detection (`86.11%` vs `80.68%` subset accuracy, McNemar `p = 0.000078`) and Aspect Sentiment (`98.52%` vs `97.27%`, McNemar `p = 0.01496`), while having cleared live span-extraction latency benchmarks.
 
 ---
@@ -41,6 +41,6 @@ Evaluation combines end-to-end held-out testing (`N = 662` unique reviews, `1,10
 | Risk | Operational Impact | Mitigation Built Into System |
 |---|---|---|
 | Weak/rule-derived training labels (silver labels) | Headline test accuracy overstates generalization to unseen free text | Documented silver-label caveat across model cards, plus empty `gold_annotation_batch.csv` prepared for manual audit |
-| Calibrated simulation vs live production traffic | Actual speedups and capture rates may differ under real queue workflows | Sensitivity analysis included across `20%` to `60%` mixed-review baseline rates, paired with live timestamp logging before full rollout |
+| Calibrated simulation vs live production traffic | Actual speedups and capture rates may differ under real queue workflows | Sensitivity grid spans `20%` to `55%` mixed capture x `70%` to `88%` pure-negative capture (`exp_a_baseline_sensitivity.csv`), paired with live timestamp logging before full rollout |
 | Low-confidence or unresolved aspect predictions | Automated misrouting wastes team bandwidth | `src/business_actions.py` isolates `sentiment_unresolved` and low-confidence predictions (`< 0.65`) into a dedicated Human Review Queue |
 | Model serving latency under CPU constraints | Slow container startup or API timeouts | Multi-stage Docker deployment with `/ready` health gate, batch inference limits, and explicit ~6 GB RAM sizing guidance |
