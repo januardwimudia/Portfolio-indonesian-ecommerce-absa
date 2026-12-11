@@ -231,7 +231,6 @@ def build_business_actions(
         if "Negative" in sents and bool(sents.intersection({"Positive", "Neutral"}))
     }
 
-    # --- Human Review Queue (unresolved + low-confidence resolved mentions) ---
     human_rows: list[dict[str, Any]] = []
     human_review_keys: set[str] = set()
 
@@ -280,7 +279,6 @@ def build_business_actions(
 
     human_review_df = pd.DataFrame(human_rows, columns=HUMAN_REVIEW_COLUMNS)
 
-    # --- Action Tickets (Negative mentions meeting confidence threshold) ---
     candidate_tickets: list[dict[str, Any]] = []
     tickets_per_review: dict[str, int] = {}
 
@@ -339,7 +337,6 @@ def build_business_actions(
 
     action_tickets_df = pd.DataFrame(candidate_tickets, columns=ACTION_TICKET_COLUMNS)
 
-    # --- Team Workload Summary ---
     if action_tickets_df.empty:
         team_workload_df = pd.DataFrame(columns=TEAM_WORKLOAD_COLUMNS)
     else:
@@ -365,7 +362,6 @@ def build_business_actions(
             .reset_index(drop=True)
         )
 
-    # --- Aspect Priority Matrix ---
     high_by_aspect: dict[str, int] = {}
     if not action_tickets_df.empty:
         high_subset = action_tickets_df[action_tickets_df["priority"] == "High"]
@@ -437,7 +433,6 @@ def build_business_actions(
 
     aspect_priority_df = pd.DataFrame(priority_rows, columns=ASPECT_PRIORITY_COLUMNS)
 
-    # --- Business Impact Summary ---
     if not reviews.empty:
         review_keys = [
             _review_key(getattr(row, "review_id", None), getattr(row, "review", ""))

@@ -67,7 +67,7 @@ Real artifacts rendered from executing Notebook `05` (`output/ab_testing/ab_test
 
 ## 3. Synchronized Notebook Lifecycle (`01` to `05`)
 
-All notebooks auto-detect local clones (`SENTIMENT_PROJECT_ROOT` override supported) as well as Google Colab Drive mounts, and hand off validated artifacts sequentially:
+All notebooks resolve repository paths relative to the project root and hand off validated artifacts sequentially:
 
 | Notebook | Exact Notebook Header | Input Contract | Exit / Gate Criteria | Main Handoff Artifacts |
 |---|---|---|---|---|

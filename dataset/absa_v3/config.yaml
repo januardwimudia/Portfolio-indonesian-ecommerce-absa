@@ -1,0 +1,50 @@
+# Dataset build configuration — ABSA clause-level (v3)
+# Target task: one product review -> (a) which of 5 aspects appear,
+# (b) sentiment of *each aspect-bearing clause* (Positive/Negative/Neutral).
+seed: 20261201
+
+input:
+  sentiment_csv: data/input/annotated/aspect_sentiment_annotated.csv
+  detection_csv: data/input/annotated/aspect_detection_annotated.csv
+  gold_csv: data/input/annotated/gold/aspect_sentiment_gold.csv
+
+aspects:
+  - Pengiriman
+  - Produk / Barang
+  - Penjual / Toko
+  - Packaging
+  - Kesesuaian Produk
+labels: [Positive, Negative, Neutral]
+
+split:
+  # by review_id, so no review crosses a boundary
+  train: 0.70
+  val: 0.15
+  test: 0.15
+  stratify_by: [aspect_set, overall_sentiment]
+
+clause_rules:
+  max_words: 45          # a clause longer than this is split at commas
+  min_words: 2
+  keep_contrast_marker: true
+
+sentiment_rules:
+  # neutral is only assigned when the clause has no polarity cue AND is a
+  # descriptive/factual statement, or when it carries an explicit mild/hedged cue
+  allow_mixed_as_neutral: false   # conflicting cues -> excluded from training
+  negator_window: 3
+  contrast_markers: [tapi, tetapi, namun, sedangkan, padahal, walaupun, meskipun, tp, sayangnya, minusnya, kekurangannya]
+
+synthesis:
+  enabled: true
+  generator: template_v1
+  target_per_cell: 600            # per aspect x sentiment for clause sentiment
+  detection_min_per_aspect: 1200  # reviews containing that aspect
+  detection_no_aspect: 900        # reviews with no aspect at all
+  detection_multiaspect_share: 0.45
+  template_holdout_share: 0.12    # template families kept out of train (challenge test)
+  noise:
+    typo_rate: 0.04
+    slang_rate: 0.10
+    caps_rate: 0.03
+  dedup: clause_exact            # no repeated synthetic clause text

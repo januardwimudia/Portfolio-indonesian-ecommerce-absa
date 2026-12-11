@@ -22,8 +22,8 @@ models/aspect_detection/tfidf_logistic_regression/
 models/aspect_sentiment/indobertweet/
 models/aspect_sentiment/tfidf_logistic_regression/
 
-# Experimental multitask training notebook (kept local, lightweight evaluation CSVs stay tracked)
-notebooks/training_1file.ipynb
+# Experimental multitask training notebook is tracked; its model weights stay ignored above.
+notebooks/*[Cc]opy*.ipynb
 
 # Local AI tooling and session logs
 .agents/
@@ -32,9 +32,6 @@ update.md
 
 # Local multiline sample (CSV samples stay tracked)
 sample review/review multiline.txt
-
-# Datasets (kept local, not published to GitHub)
-dataset/
 
 # Runtime-generated exports and report history (do not commit raw review text).
 output/reports/

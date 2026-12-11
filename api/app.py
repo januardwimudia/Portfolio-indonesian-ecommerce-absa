@@ -70,8 +70,6 @@ if _cors_raw:
 absa_model = ABSAModel(PROJECT_DIR)
 
 
-# ---- ABSA contract (3-stage: detection -> span extraction -> sentiment) ---- #
-
 class ABSAReview(BaseModel):
     review: str = Field(..., min_length=1, max_length=MAX_REVIEW_CHARS)
     review_id: str | None = None

@@ -1,0 +1,1105 @@
+{
+  "frozen_test": "aspect_sentiment_test.csv (real silver only)",
+  "n_train": 9309,
+  "n_train_real": 6072,
+  "n_test": 1280,
+  "clause_model_real_plus_synth": {
+    "n": 1280,
+    "accuracy": 0.9469,
+    "macro_f1": 0.9403,
+    "macro_f1_per_aspect_mean": 0.9408,
+    "per_label": {
+      "Positive": {
+        "precision": 0.9832,
+        "recall": 0.9475,
+        "f1": 0.965,
+        "support": 495
+      },
+      "Negative": {
+        "precision": 0.9203,
+        "recall": 0.8919,
+        "f1": 0.9059,
+        "support": 259
+      },
+      "Neutral": {
+        "precision": 0.9275,
+        "recall": 0.9734,
+        "f1": 0.9499,
+        "support": 526
+      }
+    },
+    "per_aspect": {
+      "Pengiriman": {
+        "n": 226,
+        "accuracy": 0.9292,
+        "macro_f1": 0.9202,
+        "per_label_f1": {
+          "Positive": 0.939,
+          "Negative": 0.8831,
+          "Neutral": 0.9384
+        }
+      },
+      "Produk / Barang": {
+        "n": 568,
+        "accuracy": 0.9507,
+        "macro_f1": 0.9468,
+        "per_label_f1": {
+          "Positive": 0.9751,
+          "Negative": 0.916,
+          "Neutral": 0.9492
+        }
+      },
+      "Penjual / Toko": {
+        "n": 218,
+        "accuracy": 0.9266,
+        "macro_f1": 0.9072,
+        "per_label_f1": {
+          "Positive": 0.9323,
+          "Negative": 0.8406,
+          "Neutral": 0.9487
+        }
+      },
+      "Packaging": {
+        "n": 124,
+        "accuracy": 0.9677,
+        "macro_f1": 0.9618,
+        "per_label_f1": {
+          "Positive": 0.9811,
+          "Negative": 0.9412,
+          "Neutral": 0.963
+        }
+      },
+      "Kesesuaian Produk": {
+        "n": 144,
+        "accuracy": 0.9722,
+        "macro_f1": 0.9681,
+        "per_label_f1": {
+          "Positive": 0.982,
+          "Negative": 0.9412,
+          "Neutral": 0.9811
+        }
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Positive",
+        "Negative",
+        "Neutral"
+      ],
+      "matrix": [
+        [
+          469,
+          8,
+          18
+        ],
+        [
+          6,
+          231,
+          22
+        ],
+        [
+          2,
+          12,
+          512
+        ]
+      ]
+    }
+  },
+  "clause_model_real_only": {
+    "n": 1280,
+    "accuracy": 0.9492,
+    "macro_f1": 0.944,
+    "macro_f1_per_aspect_mean": 0.9462,
+    "per_label": {
+      "Positive": {
+        "precision": 0.9872,
+        "recall": 0.9374,
+        "f1": 0.9617,
+        "support": 495
+      },
+      "Negative": {
+        "precision": 0.9219,
+        "recall": 0.9112,
+        "f1": 0.9165,
+        "support": 259
+      },
+      "Neutral": {
+        "precision": 0.9296,
+        "recall": 0.9791,
+        "f1": 0.9537,
+        "support": 526
+      }
+    },
+    "per_aspect": {
+      "Pengiriman": {
+        "n": 226,
+        "accuracy": 0.9292,
+        "macro_f1": 0.9164,
+        "per_label_f1": {
+          "Positive": 0.9325,
+          "Negative": 0.8684,
+          "Neutral": 0.9484
+        }
+      },
+      "Produk / Barang": {
+        "n": 568,
+        "accuracy": 0.9525,
+        "macro_f1": 0.9505,
+        "per_label_f1": {
+          "Positive": 0.9698,
+          "Negative": 0.9328,
+          "Neutral": 0.9489
+        }
+      },
+      "Penjual / Toko": {
+        "n": 218,
+        "accuracy": 0.9266,
+        "macro_f1": 0.9084,
+        "per_label_f1": {
+          "Positive": 0.9313,
+          "Negative": 0.8451,
+          "Neutral": 0.9487
+        }
+      },
+      "Packaging": {
+        "n": 124,
+        "accuracy": 0.9839,
+        "macro_f1": 0.9877,
+        "per_label_f1": {
+          "Positive": 0.9811,
+          "Negative": 1.0,
+          "Neutral": 0.9818
+        }
+      },
+      "Kesesuaian Produk": {
+        "n": 144,
+        "accuracy": 0.9722,
+        "macro_f1": 0.9681,
+        "per_label_f1": {
+          "Positive": 0.982,
+          "Negative": 0.9412,
+          "Neutral": 0.9811
+        }
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Positive",
+        "Negative",
+        "Neutral"
+      ],
+      "matrix": [
+        [
+          464,
+          10,
+          21
+        ],
+        [
+          5,
+          236,
+          18
+        ],
+        [
+          1,
+          10,
+          515
+        ]
+      ]
+    }
+  },
+  "review_text_model_real_plus_synth": {
+    "n": 1280,
+    "accuracy": 0.7141,
+    "macro_f1": 0.7035,
+    "macro_f1_per_aspect_mean": 0.679,
+    "per_label": {
+      "Positive": {
+        "precision": 0.7928,
+        "recall": 0.796,
+        "f1": 0.7944,
+        "support": 495
+      },
+      "Negative": {
+        "precision": 0.633,
+        "recall": 0.6525,
+        "f1": 0.6426,
+        "support": 259
+      },
+      "Neutral": {
+        "precision": 0.6802,
+        "recall": 0.6673,
+        "f1": 0.6737,
+        "support": 526
+      }
+    },
+    "per_aspect": {
+      "Pengiriman": {
+        "n": 226,
+        "accuracy": 0.7168,
+        "macro_f1": 0.694,
+        "per_label_f1": {
+          "Positive": 0.7738,
+          "Negative": 0.5854,
+          "Neutral": 0.7228
+        }
+      },
+      "Produk / Barang": {
+        "n": 568,
+        "accuracy": 0.743,
+        "macro_f1": 0.7401,
+        "per_label_f1": {
+          "Positive": 0.821,
+          "Negative": 0.709,
+          "Neutral": 0.6904
+        }
+      },
+      "Penjual / Toko": {
+        "n": 218,
+        "accuracy": 0.633,
+        "macro_f1": 0.6088,
+        "per_label_f1": {
+          "Positive": 0.7075,
+          "Negative": 0.4865,
+          "Neutral": 0.6326
+        }
+      },
+      "Packaging": {
+        "n": 124,
+        "accuracy": 0.7339,
+        "macro_f1": 0.7134,
+        "per_label_f1": {
+          "Positive": 0.7879,
+          "Negative": 0.6316,
+          "Neutral": 0.7207
+        }
+      },
+      "Kesesuaian Produk": {
+        "n": 144,
+        "accuracy": 0.7014,
+        "macro_f1": 0.6389,
+        "per_label_f1": {
+          "Positive": 0.8302,
+          "Negative": 0.625,
+          "Neutral": 0.4615
+        }
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Positive",
+        "Negative",
+        "Neutral"
+      ],
+      "matrix": [
+        [
+          394,
+          20,
+          81
+        ],
+        [
+          6,
+          169,
+          84
+        ],
+        [
+          97,
+          78,
+          351
+        ]
+      ]
+    }
+  },
+  "clause_with_aspect_tag": {
+    "n": 1280,
+    "accuracy": 0.9492,
+    "macro_f1": 0.9426,
+    "macro_f1_per_aspect_mean": 0.9434,
+    "per_label": {
+      "Positive": {
+        "precision": 0.9853,
+        "recall": 0.9475,
+        "f1": 0.966,
+        "support": 495
+      },
+      "Negative": {
+        "precision": 0.9347,
+        "recall": 0.8842,
+        "f1": 0.9087,
+        "support": 259
+      },
+      "Neutral": {
+        "precision": 0.9249,
+        "recall": 0.9829,
+        "f1": 0.953,
+        "support": 526
+      }
+    },
+    "per_aspect": {
+      "Pengiriman": {
+        "n": 226,
+        "accuracy": 0.9381,
+        "macro_f1": 0.9294,
+        "per_label_f1": {
+          "Positive": 0.9455,
+          "Negative": 0.8947,
+          "Neutral": 0.9479
+        }
+      },
+      "Produk / Barang": {
+        "n": 568,
+        "accuracy": 0.9507,
+        "macro_f1": 0.9469,
+        "per_label_f1": {
+          "Positive": 0.97,
+          "Negative": 0.9189,
+          "Neutral": 0.9518
+        }
+      },
+      "Penjual / Toko": {
+        "n": 218,
+        "accuracy": 0.9266,
+        "macro_f1": 0.904,
+        "per_label_f1": {
+          "Positive": 0.9394,
+          "Negative": 0.8235,
+          "Neutral": 0.9492
+        }
+      },
+      "Packaging": {
+        "n": 124,
+        "accuracy": 0.9677,
+        "macro_f1": 0.9618,
+        "per_label_f1": {
+          "Positive": 0.9811,
+          "Negative": 0.9412,
+          "Neutral": 0.963
+        }
+      },
+      "Kesesuaian Produk": {
+        "n": 144,
+        "accuracy": 0.9792,
+        "macro_f1": 0.9748,
+        "per_label_f1": {
+          "Positive": 0.9881,
+          "Negative": 0.9552,
+          "Neutral": 0.9811
+        }
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Positive",
+        "Negative",
+        "Neutral"
+      ],
+      "matrix": [
+        [
+          469,
+          7,
+          19
+        ],
+        [
+          7,
+          229,
+          23
+        ],
+        [
+          0,
+          9,
+          517
+        ]
+      ]
+    }
+  },
+  "baseline_majority_per_aspect": {
+    "n": 1280,
+    "accuracy": 0.4336,
+    "macro_f1": 0.3179,
+    "macro_f1_per_aspect_mean": 0.2116,
+    "per_label": {
+      "Positive": {
+        "precision": 0.4079,
+        "recall": 0.6889,
+        "f1": 0.5124,
+        "support": 495
+      },
+      "Negative": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 259
+      },
+      "Neutral": {
+        "precision": 0.482,
+        "recall": 0.4068,
+        "f1": 0.4412,
+        "support": 526
+      }
+    },
+    "per_aspect": {
+      "Pengiriman": {
+        "n": 226,
+        "accuracy": 0.4469,
+        "macro_f1": 0.2059,
+        "per_label_f1": {
+          "Positive": 0.0,
+          "Negative": 0.0,
+          "Neutral": 0.6177
+        }
+      },
+      "Produk / Barang": {
+        "n": 568,
+        "accuracy": 0.3556,
+        "macro_f1": 0.1749,
+        "per_label_f1": {
+          "Positive": 0.5247,
+          "Negative": 0.0,
+          "Neutral": 0.0
+        }
+      },
+      "Penjual / Toko": {
+        "n": 218,
+        "accuracy": 0.5183,
+        "macro_f1": 0.2276,
+        "per_label_f1": {
+          "Positive": 0.0,
+          "Negative": 0.0,
+          "Neutral": 0.6828
+        }
+      },
+      "Packaging": {
+        "n": 124,
+        "accuracy": 0.4355,
+        "macro_f1": 0.2022,
+        "per_label_f1": {
+          "Positive": 0.6067,
+          "Negative": 0.0,
+          "Neutral": 0.0
+        }
+      },
+      "Kesesuaian Produk": {
+        "n": 144,
+        "accuracy": 0.5903,
+        "macro_f1": 0.2475,
+        "per_label_f1": {
+          "Positive": 0.7424,
+          "Negative": 0.0,
+          "Neutral": 0.0
+        }
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Positive",
+        "Negative",
+        "Neutral"
+      ],
+      "matrix": [
+        [
+          341,
+          0,
+          154
+        ],
+        [
+          183,
+          0,
+          76
+        ],
+        [
+          312,
+          0,
+          214
+        ]
+      ]
+    }
+  },
+  "synthetic_layer_effect_per_aspect": {
+    "Pengiriman": {
+      "macro_f1_real_only": 0.9164,
+      "macro_f1_plus_synthetic": 0.9202,
+      "delta": 0.0038,
+      "n_test": 226
+    },
+    "Produk / Barang": {
+      "macro_f1_real_only": 0.9505,
+      "macro_f1_plus_synthetic": 0.9468,
+      "delta": -0.0037,
+      "n_test": 568
+    },
+    "Penjual / Toko": {
+      "macro_f1_real_only": 0.9084,
+      "macro_f1_plus_synthetic": 0.9072,
+      "delta": -0.0012,
+      "n_test": 218
+    },
+    "Packaging": {
+      "macro_f1_real_only": 0.9877,
+      "macro_f1_plus_synthetic": 0.9618,
+      "delta": -0.0259,
+      "n_test": 124
+    },
+    "Kesesuaian Produk": {
+      "macro_f1_real_only": 0.9681,
+      "macro_f1_plus_synthetic": 0.9681,
+      "delta": 0.0,
+      "n_test": 144
+    }
+  },
+  "frozen_test_excluding_train_clause_overlap": {
+    "n_excluded": 268,
+    "n": 1012,
+    "accuracy": 0.9328,
+    "macro_f1": 0.9273,
+    "macro_f1_per_aspect_mean": 0.9284,
+    "per_label": {
+      "Positive": {
+        "precision": 0.9732,
+        "recall": 0.918,
+        "f1": 0.9448,
+        "support": 317
+      },
+      "Negative": {
+        "precision": 0.9095,
+        "recall": 0.8777,
+        "f1": 0.8933,
+        "support": 229
+      },
+      "Neutral": {
+        "precision": 0.9187,
+        "recall": 0.97,
+        "f1": 0.9436,
+        "support": 466
+      }
+    },
+    "per_aspect": {
+      "Pengiriman": {
+        "n": 188,
+        "accuracy": 0.9149,
+        "macro_f1": 0.8956,
+        "per_label_f1": {
+          "Positive": 0.9138,
+          "Negative": 0.8364,
+          "Neutral": 0.9366
+        }
+      },
+      "Produk / Barang": {
+        "n": 422,
+        "accuracy": 0.9336,
+        "macro_f1": 0.9331,
+        "per_label_f1": {
+          "Positive": 0.9554,
+          "Negative": 0.906,
+          "Neutral": 0.9378
+        }
+      },
+      "Penjual / Toko": {
+        "n": 194,
+        "accuracy": 0.9175,
+        "macro_f1": 0.8937,
+        "per_label_f1": {
+          "Positive": 0.9159,
+          "Negative": 0.8197,
+          "Neutral": 0.9455
+        }
+      },
+      "Packaging": {
+        "n": 101,
+        "accuracy": 0.9604,
+        "macro_f1": 0.9571,
+        "per_label_f1": {
+          "Positive": 0.9677,
+          "Negative": 0.9412,
+          "Neutral": 0.9623
+        }
+      },
+      "Kesesuaian Produk": {
+        "n": 107,
+        "accuracy": 0.9626,
+        "macro_f1": 0.9623,
+        "per_label_f1": {
+          "Positive": 0.972,
+          "Negative": 0.9394,
+          "Neutral": 0.9756
+        }
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Positive",
+        "Negative",
+        "Neutral"
+      ],
+      "matrix": [
+        [
+          291,
+          8,
+          18
+        ],
+        [
+          6,
+          201,
+          22
+        ],
+        [
+          2,
+          12,
+          452
+        ]
+      ]
+    }
+  },
+  "baseline_rule_labeler_v3": {
+    "n": 1280,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "macro_f1_per_aspect_mean": 1.0,
+    "per_label": {
+      "Positive": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 495
+      },
+      "Negative": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 259
+      },
+      "Neutral": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 526
+      }
+    },
+    "per_aspect": {
+      "Pengiriman": {
+        "n": 226,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "per_label_f1": {
+          "Positive": 1.0,
+          "Negative": 1.0,
+          "Neutral": 1.0
+        }
+      },
+      "Produk / Barang": {
+        "n": 568,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "per_label_f1": {
+          "Positive": 1.0,
+          "Negative": 1.0,
+          "Neutral": 1.0
+        }
+      },
+      "Penjual / Toko": {
+        "n": 218,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "per_label_f1": {
+          "Positive": 1.0,
+          "Negative": 1.0,
+          "Neutral": 1.0
+        }
+      },
+      "Packaging": {
+        "n": 124,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "per_label_f1": {
+          "Positive": 1.0,
+          "Negative": 1.0,
+          "Neutral": 1.0
+        }
+      },
+      "Kesesuaian Produk": {
+        "n": 144,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "per_label_f1": {
+          "Positive": 1.0,
+          "Negative": 1.0,
+          "Neutral": 1.0
+        }
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Positive",
+        "Negative",
+        "Neutral"
+      ],
+      "matrix": [
+        [
+          495,
+          0,
+          0
+        ],
+        [
+          0,
+          259,
+          0
+        ],
+        [
+          0,
+          0,
+          526
+        ]
+      ]
+    }
+  },
+  "challenge_holdout_templates": {
+    "n": 975,
+    "model_trained_on_real_plus_synth": {
+      "n": 975,
+      "accuracy": 0.9979,
+      "macro_f1": 0.9978,
+      "macro_f1_per_aspect_mean": 0.9981,
+      "per_label": {
+        "Positive": {
+          "precision": 1.0,
+          "recall": 0.9908,
+          "f1": 0.9954,
+          "support": 218
+        },
+        "Negative": {
+          "precision": 0.9958,
+          "recall": 1.0,
+          "f1": 0.9979,
+          "support": 476
+        },
+        "Neutral": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 281
+        }
+      },
+      "per_aspect": {
+        "Pengiriman": {
+          "n": 221,
+          "accuracy": 0.991,
+          "macro_f1": 0.9926,
+          "per_label_f1": {
+            "Positive": 0.9848,
+            "Negative": 0.9928,
+            "Neutral": 1.0
+          }
+        },
+        "Penjual / Toko": {
+          "n": 198,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "per_label_f1": {
+            "Positive": 1.0,
+            "Negative": 1.0,
+            "Neutral": 1.0
+          }
+        },
+        "Packaging": {
+          "n": 252,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "per_label_f1": {
+            "Positive": 1.0,
+            "Negative": 1.0,
+            "Neutral": 1.0
+          }
+        },
+        "Kesesuaian Produk": {
+          "n": 304,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "per_label_f1": {
+            "Positive": 1.0,
+            "Negative": 1.0,
+            "Neutral": 1.0
+          }
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Positive",
+          "Negative",
+          "Neutral"
+        ],
+        "matrix": [
+          [
+            216,
+            2,
+            0
+          ],
+          [
+            0,
+            476,
+            0
+          ],
+          [
+            0,
+            0,
+            281
+          ]
+        ]
+      }
+    },
+    "rule_labeler": {
+      "n": 975,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "macro_f1_per_aspect_mean": 1.0,
+      "per_label": {
+        "Positive": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 218
+        },
+        "Negative": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 476
+        },
+        "Neutral": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 281
+        }
+      },
+      "per_aspect": {
+        "Pengiriman": {
+          "n": 221,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "per_label_f1": {
+            "Positive": 1.0,
+            "Negative": 1.0,
+            "Neutral": 1.0
+          }
+        },
+        "Penjual / Toko": {
+          "n": 198,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "per_label_f1": {
+            "Positive": 1.0,
+            "Negative": 1.0,
+            "Neutral": 1.0
+          }
+        },
+        "Packaging": {
+          "n": 252,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "per_label_f1": {
+            "Positive": 1.0,
+            "Negative": 1.0,
+            "Neutral": 1.0
+          }
+        },
+        "Kesesuaian Produk": {
+          "n": 304,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "per_label_f1": {
+            "Positive": 1.0,
+            "Negative": 1.0,
+            "Neutral": 1.0
+          }
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Positive",
+          "Negative",
+          "Neutral"
+        ],
+        "matrix": [
+          [
+            218,
+            0,
+            0
+          ],
+          [
+            0,
+            476,
+            0
+          ],
+          [
+            0,
+            0,
+            281
+          ]
+        ]
+      }
+    }
+  },
+  "detection_model": {
+    "micro_f1": 0.8787,
+    "macro_f1": 0.8699,
+    "subset_accuracy": 0.7197,
+    "per_aspect": {
+      "Pengiriman": {
+        "support": 188,
+        "f1": 0.9494,
+        "precision": 0.9674,
+        "recall": 0.9321
+      },
+      "Produk / Barang": {
+        "support": 421,
+        "f1": 0.8752,
+        "precision": 0.9123,
+        "recall": 0.841
+      },
+      "Penjual / Toko": {
+        "support": 180,
+        "f1": 0.9721,
+        "precision": 0.9769,
+        "recall": 0.9673
+      },
+      "Packaging": {
+        "support": 101,
+        "f1": 0.9789,
+        "precision": 0.9853,
+        "recall": 0.9725
+      },
+      "Kesesuaian Produk": {
+        "support": 130,
+        "f1": 0.9676,
+        "precision": 0.9654,
+        "recall": 0.9698
+      }
+    }
+  },
+  "detection_baseline_rule_anchors": {
+    "micro_f1": 1.0,
+    "macro_f1": 1.0,
+    "subset_accuracy": 1.0,
+    "per_aspect": {
+      "Pengiriman": {
+        "support": 188,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "Produk / Barang": {
+        "support": 421,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "Penjual / Toko": {
+        "support": 180,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "Packaging": {
+        "support": 101,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "Kesesuaian Produk": {
+        "support": 130,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    }
+  },
+  "detection_always_all_positive": {
+    "micro_f1": 0.4096,
+    "macro_f1": 0.3913,
+    "subset_accuracy": 0.0013,
+    "per_aspect": {
+      "Pengiriman": {
+        "support": 188,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "Produk / Barang": {
+        "support": 421,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "Penjual / Toko": {
+        "support": 180,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "Packaging": {
+        "support": 101,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "Kesesuaian Produk": {
+        "support": 130,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "detection_challenge_holdout": {
+    "micro_f1": 0.9842,
+    "macro_f1": 0.7896,
+    "subset_accuracy": 0.9298,
+    "per_aspect": {
+      "Pengiriman": {
+        "support": 222,
+        "f1": 0.9791,
+        "precision": 0.9791,
+        "recall": 0.9791
+      },
+      "Produk / Barang": {
+        "support": 0,
+        "f1": 0.9939,
+        "precision": 1.0,
+        "recall": 0.9879
+      },
+      "Penjual / Toko": {
+        "support": 198,
+        "f1": 0.9954,
+        "precision": 0.9908,
+        "recall": 1.0
+      },
+      "Packaging": {
+        "support": 253,
+        "f1": 0.9753,
+        "precision": 0.9634,
+        "recall": 0.9875
+      },
+      "Kesesuaian Produk": {
+        "support": 305,
+        "f1": 0.9619,
+        "precision": 0.9902,
+        "recall": 0.9352
+      }
+    }
+  },
+  "frozen_test_cells": {
+    "Produk / Barang|Positive": 202,
+    "Packaging|Positive": 54,
+    "Penjual / Toko|Positive": 67,
+    "Penjual / Toko|Neutral": 113,
+    "Pengiriman|Positive": 87,
+    "Produk / Barang|Neutral": 231,
+    "Kesesuaian Produk|Positive": 85,
+    "Pengiriman|Neutral": 101,
+    "Penjual / Toko|Negative": 38,
+    "Produk / Barang|Negative": 135,
+    "Pengiriman|Negative": 38,
+    "Packaging|Neutral": 54,
+    "Kesesuaian Produk|Neutral": 27,
+    "Kesesuaian Produk|Negative": 32,
+    "Packaging|Negative": 16
+  }
+}

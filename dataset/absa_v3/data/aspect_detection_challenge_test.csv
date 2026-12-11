@@ -1,0 +1,414 @@
+review_id,review,split,source,generator,n_aspects,aspect_list,Pengiriman,Produk / Barang,Penjual / Toko,Packaging,Kesesuaian Produk
+SYN-00001,"Alhamdulillah varian beda banget, tapi packaging sangat aman sekali, pengantaran sesuai jadwal sekali. Recommended!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-00003,"Tipe hampir sama. Tapi box tebal banget, tapi paket telat, kapok. Puas!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-00006,"UKURAN MELESET DAN BEDA, tapi kemasan rapi banget dan kuat, tapi admin lambat sekali. Tapi jujur resi cepat banget",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00007,"Sayangnya penjual jutek. Tapi pengantaran tidak telat sekali. Sayangnya motif meleset, kapok. Terima kasih.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-00014,"Model tidak terlalu mirip. Sayangnya dus tipis, kapok. menurut aku proses kirim lambat banget. Sukses terus.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-00019,"Kalau soal plastik, standar lah, tapi ekspedisi telat, kapok. Tapi toko sangat membantu dan cepat. Next order lagi.",challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-00022,Sayangnya resi sangat lambat. Sayangnya cs memang sangat ramah,challenge,synthetic,template_v1,2,Pengiriman|Penjual / Toko,1,0,1,0,0
+SYN-00025,Makasih kak ukuran cukup sesuai. Sayangnya menurut saya proses kirim sangat lelet. tidak mau mengganti barang rusak banget,challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-00028,"Alhamdulillah menurut saya box kotor, tapi toko bener membantu dan sangat ramah. Next order lagi.",challenge,synthetic,template_v1,2,Packaging|Penjual / Toko,0,0,1,1,0
+SYN-00038,Bungkus lumayan sih,challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-00045,"Makasih kak pengantaran tidak jelas, tapi barang tidak terlalu mirip",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-00048,Jujur plastik tipis. Tapi motif lumayan sesuai,challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-00049,"Membalas dalam 1 hari, tidak lebih. Terima kasih.",challenge,synthetic,template_v1,1,Penjual / Toko,0,0,1,0,0
+SYN-00055,"Admin jutek, kapok, tapi dikemas dalam plastik bening, tapi kurir cepat sekali sekali. Sayangnya menurut saya bahan hampir sama. Puas!",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00056,"Makasih kak memakai templte balasan, tidak lebih, tapi packaging kokoh, mantap, tapi barang gak sesuai dan meleset. pengantaran sangat lelet sekali",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00058,"Terima kasih kak, telat 3 hari banget. Sayangnya dimensi cukup sesuai ya kak. Sayangnya kardus kuat. Next order lagi.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-00071,"Oke banget, bahan beda dan tidak sesuai. Next order lagi.",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00077,Varian lumayan sesuai sih. Tapi penjual kasar banget. Tapi pengantaran rapi. Tapi dikemas daam dus,challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00079,"Penjual responsif dan profesional, tapi dus lumayan sih, menurut saya ukuran mirip foto",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-00085,"Mantap, bahan mirip foto. Tapi jujur cs teliti. menurut saya bubble wrap tebal dan rapat. Tapi menurut saya ekspedisi macet di gudang. Recommended!",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00087,Produk meleset dan meleset. Sukses terus.,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00098,"Tipe mirip gambar, tapi ekspedisi macet di gudang, kapok",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-00100,"Dikirim dalam box, tidak lebih, tapi menurt saya spesifikasi meleset. sayangnya telat seminggu",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-00107,"Oke banget, bungkus tipis, kapok, spesifikasi jauh beda dan jauh beda. Recommended!",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-00115,"Proses kirim lancar, mantap. Tapi isi paket standar sih, tapi gak mau mengganti barang rusak banget dan packing kurang rapi. Terima kasih.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00125,Motif tidak terlalu mirip. Sukses terus.,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00132,"Makasih kak box basah dan tipis. jujur pengantaran sangat lama. Tapi penjual sabar, mantap. Recommended!",challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-00138,"Oke banget, barang lumayan sesuai, tapi menuut saya penjual kasar",challenge,synthetic,template_v1,2,Kesesuaian Produk|Penjual / Toko,0,0,1,0,1
+SYN-00146,"Alhamdulillah cs sigap, mantap, tapi pengiriman sangat lama, kapok. Tapi packing cukup. Terima kasih.",challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-00153,"Oke banget, pelayanan kasar, plastik penuh penyok, kapok. Tapi ekspedisi cepat sekali sekali. Sukses terus.",challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-00156,"Alhamdulillah proses kirim sangat lambat bgt, tapi kalau soal penjual, lumayan. Sayangnya barang cocok dan sesuai. jujur bubble wrap tebal dan rapat. Next order lagi.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00157,"Terima kasih kak, sesuai harapan, menurut saya plastik aman, admin amanah, mantap. Puas!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-00166,"Terima kasih kak, menurut saya sesuai foto. Tapi proses kirim lambat banget bgt",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-00167,"Mantap, jujur model hamir sama dan packaging standar packing online shop sih. Sukses terus.",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-00170,"EKSPEDISI MACET DI GUDANG BANGET, tapi membalas chat di jam kerja, tidak lebih. Tapi bungkus rapi bgt mantap. Sukses terus.",challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-00171,"Alhamdulillah komunikasi responsif dan ramah banget. Tapi menurut saya kardus tipis. pengantaran telat, kapok",challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-00173,"Bahan berbeda dan tidak ccok, toko cuek banget. Sayangnya ekspedisi tidak telat dan sangat cepat. Terima kasih.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-00174,"Terima kasih kak, kemasan memang rapi banget. kurir aman sekali. Sayangnya pelayanan jutek, kapok. Puas!",challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-00175,Box memang rapi. paket sesuai jadwal sekali. Sukses terus.,challenge,synthetic,template_v1,2,Packaging|Pengiriman,1,0,0,1,0
+SYN-00182,Motif lumayan mirip. Puas!,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00187,"Makasih kak cs memang amanah, tapi jujur tipe jauh beda",challenge,synthetic,template_v1,2,Kesesuaian Produk|Penjual / Toko,0,0,1,0,1
+SYN-00188,"Oke banget, kardus kotor bgt. kurir lambat banget. penjual tidak profesional dan tidak informatif, menurut saya motif beda",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00189,"Terima kasih kak, dimensi lumayan sesuai. Sukses terus.",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00193,"Menurut saya penjual kasar. Tapi packing bersih dan rapi. Sayangnya spesifikasi cukup sesuai, tapi jujur paket telat. Recommended!",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00194,"Oke banget, ukuran tidak pas dan jauh beda",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00201,Plastik standar lah sih. Tapi jujur pelayanan sabar,challenge,synthetic,template_v1,2,Packaging|Penjual / Toko,0,0,1,1,0
+SYN-00202,Warna meleset dan tidak sesuai. Sayangnya proses kirim tepat waktu. Tapi menurut saya komunikasi sangat lambat,challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-00206,"Mantap, pelayanan memang responsif. Tapi plastik oke lah. Sayangnya pengantaran sangat lambat dan macet di gudang. Terima kasih.",challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-00211,Alhamdulillah ada stiker fragle. Sukses terus.,challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-00216,Makasih kak soal komunikasi standar lah. Tapi produk beda dan meleset dan resi telat dan macet di gudang,challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-00218,"Makasih kak komunikasi cepat dan teliti. Tapi sayangnya resi sangat lelet. motifnya beda dengan gambar banget, kardus kurang rapi sekali. Next order lagi.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00228,Barang beda dan jauh beda. Tapi packaging rapi banget dan kuat. Sayangnya pengiriman kurang mulus,challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-00230,"Jujur kemasan penuh penyok, tapi respon profesional dan responsif. Terima kasih.",challenge,synthetic,template_v1,2,Packaging|Penjual / Toko,0,0,1,1,0
+SYN-00231,"Mantap, dimensi tidak cocok dan beda, dus kotor dan kotor. Sukses terus.",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-00232,Pengantaran sangat lama banget,challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-00235,"KARDUS SANGAT RAPI, MANTAP, pelayanan sabar dan teliti",challenge,synthetic,template_v1,2,Packaging|Penjual / Toko,0,0,1,1,0
+SYN-00237,"Oke banget, warna berbeda dan meleset, tapi bungkus tebal dan aman",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-00240,"Plastik sangat aman sekali. Tapi MEMBALAS VIA CHAT, TIDAK LEBIH. barang sama aja ya kak",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-00251,"Alhamdulillah pelayanan informatif, tapi menurut saya kurir sangat lelet. Sayangnya packaging oke lah sih. Next order lagi.",challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-00255,Makasih kak plastik kurang aman. proses kirim telat banget. Sukses terus.,challenge,synthetic,template_v1,2,Packaging|Pengiriman,1,0,0,1,0
+SYN-00262,Makasih kak sayngnya barang meleset. ekspedisi telat bgt. Puas!,challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-00263,"Terima kasih kak, isi paket tidak sesuai dan tidak sesuai, menurut saya bungkus robek. Next order lagi.",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-00267,"Terima kasih kak, seller sangat lambat, kapok, model beda, kapok. Tapi packaging standar lah sih. Recommended!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-00268,"Alhamdulillah sayangnya plastik rusak. sayangnya pengantaran lama sekali. Tapi respon sangat membantu, mantap. Tapi bahan lumayan mirip. Terima kasih.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00272,PAKI KARDUS. Tapi seller tidak informatif banget. Tapi menurut saya dikirim dengan COD. Next order lagi.,challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-00274,"Komunikasi sangat lambat, pengiriman telat banget, tapi jujur plastik sama seperti toko lain. Next order lagi.",challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-00280,"BUBBLE WRAP STANDAR PACKING ONLINE SHOP SIH. Sayangnya menurut saya toko cuek, tapi ekspedisi aman dan profesional. Terima kasih.",challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-00283,"Seller responsif, mantap. Recommended!",challenge,synthetic,template_v1,1,Penjual / Toko,0,0,1,0,0
+SYN-00286,"Terima kasih kak, menurut saya komunikasi ketus. Sayangnya bubble wrap oke lah sih. Recommended!",challenge,synthetic,template_v1,2,Packaging|Penjual / Toko,0,0,1,1,0
+SYN-00307,Komunikasi informatif dan ramah banget. Sayangnya menurut saya paket lama sekali. Recommended!,challenge,synthetic,template_v1,2,Pengiriman|Penjual / Toko,1,0,1,0,0
+SYN-00312,"Oke banget, box bocor sekali, tipe meleset dan meleset. Recommended!",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-00314,Motif hampir sama. Puas!,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00321,"Makasih kak box kurang rapi dan penuh penyok. varian berbeda dan jauh beda dan penjual tidak informatif dan kasar, tapi resi cepat update. Terima kasih.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00322,Menuut saya motif berbeda. jujur resi lama sekali. Puas!,challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-00350,"Terima kasih kak, jujur packing sangat tipis. pengantaran lama sekali bgt. Tapi spesifikasi sama dengan yang tercantum. Next order lagi.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-00357,"Dus biasa aja sih, tapi respon tidak informatif bgt",challenge,synthetic,template_v1,2,Packaging|Penjual / Toko,0,0,1,1,0
+SYN-00361,Resi lama sekali banget. Sayangnya plastik memang wangi. Next order lagi.,challenge,synthetic,template_v1,2,Packaging|Pengiriman,1,0,0,1,0
+SYN-00363,"Menggunakan bahasa formal, tidak lebih. Next order lagi.",challenge,synthetic,template_v1,1,Penjual / Toko,0,0,1,0,0
+SYN-00364,"Varian meleset dan meleset, sayangnya respon tidak informatif. kurir sangat lelet banget",challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-00368,"Oke banget, saangnya produk jauh beda. Sayangnya kardus standar packing online shop sih",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-00369,"Oke banget, jujur box aman. Sayangnya admin berbelit, kapok dan barang tidak pas dan berbeda. Puas!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-00374,Alhamdulillah resi sangat lama. model jauh beda dan berbeda,challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-00384,"Mantap, warna mirip sama foto. Terima kasih.",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00388,Bahan tidak sesuai dan beda. Tapi jujur membalas chat dengan cepat. Sayangnya menurut saya box biasa aja. Terima kasih.,challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-00395,"Oke banget, kurir lama sekali banget",challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-00405,"Cs responsif, mantap. Tapi bungkus penyok dan rusak, tapi varian mirip foto sih, tapi pengantaran kurang cepat. Next order lagi.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00417,Menurut saya isi paket meleset. Terima kasih.,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00419,"EKSPEDISI CEPAT BANGET BANGET, tapi menurut saya barang beda dan dus kurang rapi dan kurang rapi. cs kasar, kapok",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00420,"Terima kasih kak, menurut saya proses kirim lumayan. Sukses terus.",challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-00422,Makasih kak menurut saya varian jauh beda. Recommended!,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00425,Packaging cukup sih,challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-00429,"Menurut saya sampai lebih cepat dari estimasi. Sayangnya jujur barang mirip foto, pakai kardus bekas. Terima kasih.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-00433,"Terima kasih kak, varian tidak cocok dan meleset. Next order lagi.",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00440,"Terima kasih kak, pakai kardus dan menurut saya motif mirip gambar",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-00448,Makasih kak belum sampai sampai sekarang banget. Terima kasih.,challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-00453,Respon emang sopan. Recommended!,challenge,synthetic,template_v1,1,Penjual / Toko,0,0,1,0,0
+SYN-00465,"Mantap, paket berantakan, kapok. Tapi produk tidak terlalu mirip",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-00467,Spesifikasi mirip gambar. Sayangnya kardus hancur dan robek. admin cuek sekali,challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-00475,Makasih kak soal warna mirip foto dan kardus cukup sih. Sayangnya admin cepat bgt. Next order lagi.,challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-00478,"Terima kasih kak, menurut saya isi paket berbeda, tapi packaging rapi sekali. Terima kasih.",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-00496,Menurut saya model jauh beda. Sayangnya jujur ekspedisi aman. Next order lagi.,challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-00497,"Mantap, kurirnya kasar. spesifikasi berbeda dan beda. bungkus kurang tebal. Recommended!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-00504,Pengiriman mulus sekali. Tapi ukuran biasa aja,challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-00516,"Alhamdulillah menurut saya kurir macet di gudang, tapi barang lumayan mirip. Sayangnya seller sangat lambat",challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-00526,"Mantap, ada bubble wrap satu lapis. Tapi pengantaran sangat lama bgt. ISI PAKET TIDAK PAS, KAPOK, tapi mnurut saya komunikasi oke lah. Next order lagi.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00538,Alhamdulillah ekspedisi rapi sekali,challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-00544,Alhamdulillah belum sampai sampai sekarang bgt. Next order lagi.,challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-00549,Toko sigap sekali. Tapi isi paket mirip foto. Sayangnya resi tidak telat banget,challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-00555,"Tipe tidak terlalu mirip sih. jujur cs cukup, plastik lumayan sih. Terima kasih.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-00558,Makasih kak box cukup sih. menurut saya ukuran lumayan sesuai,challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-00564,"Alhamdulillah jujur plastik standar. jujur spesifikasi cukup sesuai. Sayangnya admin sangat ramah, mantap",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-00565,"Pengiriman cepat sekali sekali, tapi kemasan rusak banget. Next order lagi.",challenge,synthetic,template_v1,2,Packaging|Pengiriman,1,0,0,1,0
+SYN-00566,"Juur model sesuai banget. Tapi proses kirim sangat lelet banget, seller tidak informatif, kapok. Puas!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-00568,"Terima kasih kak, respon memang responsif, tapi paket sangat lelet dan lambat banget. Terima kasih.",challenge,synthetic,template_v1,2,Pengiriman|Penjual / Toko,1,0,1,0,0
+SYN-00581,"Admin ketus sekali dan kurirnya tidak ramah, tapi kardus memang kuat. Sayangnya menurut saya isi paket beda. Terima kasih.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00582,"Makasih kak pengantaran lambat banget, kapok. Tapi plastik memang kedap air. Tapi produk biasa aja. Sukses terus.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-00584,Plastik kokoh sekali. Sayangnya dimensi meleset dan tidak pas. Puas!,challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-00590,"Alhamdulillah pengiriman lama sekali banget. sayangnya komunikasi slow respon dan PLASTIK RUSAK, KAPOK. Sukses terus.",challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-00592,"Oke banget, dus standar packing online shop sih. Terima kasih.",challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-00598,"Mantap, bubble wrap sangat aman, mantap. Tapi penjual jutek bgt. Tapi pengantaran rapi sekali. Tapi motif berbeda, kapok",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00601,Admin memang amanah. Sayangnya model tidak sesuai banget,challenge,synthetic,template_v1,2,Kesesuaian Produk|Penjual / Toko,0,0,1,0,1
+SYN-00602,"Jujur kardus standar lah, tapi pengiriman mulus. menurut saya ukuran sesuai banget dan TOKO SANGAT RAMAH DAN SANGAT RAMAH",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00604,"Terima kasih kak, model berbeda dan tidak cocok. Sukses terus.",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00612,Tipe meleset dan tidak pas,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00616,"Oke banget, menurut saya warna berbeda. Tapi menurut saya box cukup. Sayangnya komunikasi tidak informatif",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-00628,"Cs sangat membantu, mantap",challenge,synthetic,template_v1,1,Penjual / Toko,0,0,1,0,0
+SYN-00634,"Oke banget, penjual tidak informatif dan tidak informatif. pengiriman macet di gudang bgt. Terima kasih.",challenge,synthetic,template_v1,2,Pengiriman|Penjual / Toko,1,0,1,0,0
+SYN-00637,"Oke banget, paket sangat lama, kapok, barang jauh beda dan tidak sesuai. Puas!",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-00641,"Terima kasih kak, sayangnya respon sangat lambat. Tapi varian standar",challenge,synthetic,template_v1,2,Kesesuaian Produk|Penjual / Toko,0,0,1,0,1
+SYN-00644,"Mantap, telat 3 hari bgt. Tapi jujur bubble wrap kuat. Sayangnya kalau soal barang, hampir sama. Next order lagi.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-00650,"Kalau soal bungkus, lumayan. warna lumayan mirip, tapi kurir meang aman. Sukses terus.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-00651,Makasih kak dus sama seperti toko lain sih. Terima kasih.,challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-00654,"Oke banget, tipe sama aja",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00660,"Alhamdulillah pelayanan amanah. Tapi dimensi berbeda dan berbeda dan bungkus kotor, kapok. Recommended!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-00665,"Kardus standar sih, tapi jujur kurirnya sopan, tapi seller cukup ya kak",challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-00666,"Terima kasih kak, proses kirim macet di gudang banget. Sayangnya model sama dengan yg di gambar, tidak lebih",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-00668,"Beratnya 500 gram, gak lebih. Sayangnya admin informatif dan teliti. Next order lagi.",challenge,synthetic,template_v1,2,Kesesuaian Produk|Penjual / Toko,0,0,1,0,1
+SYN-00670,"Terima kasih kak, tipe tidak sesuai dan jauh beda, tapi jujur bungkus standar. soal seller lumayan, tapi sayangnya proses kirim telat",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00671,Alhamdulillah jujur komunikasi oke lah. Tapi pengantaran aman sekali. Puas!,challenge,synthetic,template_v1,2,Pengiriman|Penjual / Toko,1,0,1,0,0
+SYN-00679,"Jujur sesuai ekspektasi, resi cepat sekali sekali. Sukses terus.",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-00685,"Terima kasih kak, packing lumayan sih. Recommended!",challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-00687,"Seller standar lah sih dan soal dimensi standar. Sayangnya kurir lambat banget banget, box penuh penyok dan penyok. Next order lagi.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00710,"Terima kasih kak, tipe beda, tapi menurut saya pengiriman standar dan packing standar packing online shop. Sayangnya penjual slow respon bgt. Puas!",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00722,"Oke banget, aman sampai tujuan banget. Sayangnya warna jauh beda dan berbeda. Recommended!",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-00723,"Cs tidak informatif dan tidak informatif, salah alamat bgt",challenge,synthetic,template_v1,2,Pengiriman|Penjual / Toko,1,0,1,0,0
+SYN-00725,"Varian biasa aja. Tapi jujur pelayanan ketus, box penuh penyok banget dan pengiriman lama sekali",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00748,"Mantap, komunikasi sangat ramah dan informatif, tapi menurut saya kurir sangat lama. Tapi menurut saya ukuran sama dgn yang di deskripsi",challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-00753,"Alhamdulillah isi paket meleset dan meleset, tapi jujur packaging sama seperti toko lain. Sayangnya paket sangat cepat, mantap dan pelayanan sigap banget. Sukses terus.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00779,Makasih kak toko sangat lambat sekali dan dus tipis. menurut saya spesifikasi jauh beda. Puas!,challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-00783,Alhamdulillah cs kasar bgt. Tapi soal varian lumayan sesuai. Sayangnya salah alamat banget,challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-00789,"Menurut saya paket tidak terlalu cepat tidak terlalu lambat. menurut aku isinya 2 pcs. Tapi pelayanan informatif, mantap. Sukses terus.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-00794,Menurut saya dimensi meleset. Tapi kemasan lumayan sih,challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-00797,"Terima kasih kak, isi paket tidak terlalu mirip. Tapi dus tipis banget. penjual sangat lambat, kapok. Terima kasih.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-00803,"Oke banget, menurut saya tipe jauh beda. Sukses terus.",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00804,"Terima kasih kak, menurut saya kurir biasa aja. Next order lagi.",challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-00830,"Oke banget, pelayanan sopan dan komunikatif. Puas!",challenge,synthetic,template_v1,1,Penjual / Toko,0,0,1,0,0
+SYN-00831,"Mantap, penjual standar sih. warna tidak terlalu mirip. Recommended!",challenge,synthetic,template_v1,2,Kesesuaian Produk|Penjual / Toko,0,0,1,0,1
+SYN-00834,"Tipe sama aja ya kak, tapi pelayanan sangat membantu, mantap dan kurir sesuai jadwal bgt. Sayangnya jujur segel rusak. Next order lagi.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00842,Paketnya hilang. sayangnya pelayanan sangat lambat. menurut saya varian berbeda. Terima kasih.,challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-00853,"Proses kirim sangat lama banget, tapi soal packaging lumayan. Tapi model meleset sekali",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-00854,"Mantap, menurut saya varian tidak sesuai. Next order lagi.",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00870,"Mantap, warna sesuai banget sekali. Sayangnya menurut saya bungkus standar. Sayangnya PENGANTARAN TIDAK JELAS BANGET",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-00880,"Packaging standar, barang hampir sama",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-00886,"Kurir cepat banget sekali, tapi isi paket sama aja ya kak",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-00888,"Makasih kak produk lumayan sesuai, tapi jujur dus tipis. resi sangat lelet. respon ketus dan tidak informatif. Sukses terus.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00893,Alhamdulillah bahan mirip sama foto,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00904,"Terima kasih kak, bungkus robek sekali. Tapi penjual amanah dan sangat membantu. Sayangnya barang tidak pas dan jauh beda. jujur ekspedisi lambat bgt. Puas!",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00905,"Jujur paket sangat lama, kardus kotor sekali. Sayangnya ada auto reply, tidak lebih, tapi spesifikasi tidak sesuai banget. Puas!",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-00914,Dikirim dengan COD. Sayangnya MENURUT SAYA WARNA JAUH BEDA,challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-00923,"Terima kasih kak, sayangnya bubble wrap cuma satu lapis tipis dan kurir tidak jelas banget",challenge,synthetic,template_v1,2,Packaging|Pengiriman,1,0,0,1,0
+SYN-00928,"Spesifikasi tidak terlalu mirip, tapi sayangna prses kirim lama sekali",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-00930,"Oke banget, isi paket standar. Puas!",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00932,Alhamdulillah bahan hampir sama. Terima kasih.,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-00938,Motif beda dan berbeda. Tapi soal resi standar lah. Tapi packaging kotor dan penuh penyok. Recommended!,challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-00944,"Makasih kak proses kirim tidak telat sekali, tapi sayangnya admin kasar, jujur bungkus bocor. Recommended!",challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-00948,"Terima kasih kak, pelayanan profesional dan cepat. Sayangnya kurir macet di gudang dan sangat lama. Tapi kardus oke lah. Next order lagi.",challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-00965,"Soal spesifikasi mirip foto, tapi admin sigap, mantap. dus kokoh dan aman. Terima kasih.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-00966,Ada stker fragile. Sayangnya cs cuek banget. Next order lagi.,challenge,synthetic,template_v1,2,Packaging|Penjual / Toko,0,0,1,1,0
+SYN-00967,"Alhamdulillah sayangnya pelayanan kasar. Sayangnya tipe tidak terlalu mirip, tapi sangat rapi dan aman",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-00968,"Alhamdulillah packaging sangat rapi. paket cepat banget sekali, respon sangat ramah, mantap. Sukses terus.",challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-00970,Alhamdulillah soal ekspedisi tidak terlalu cepat gak terlalu lambat. Tapi menurut saya spesifikasi beda,challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-00973,Tidak mau mengganti barang rusak bgt. bungkus robek banget. Recommended!,challenge,synthetic,template_v1,2,Packaging|Penjual / Toko,0,0,1,1,0
+SYN-00976,"Terima kasih kak, warna lumayan sesuai. Tapi kurir macet di gudang, kapok. Next order lagi.",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-00980,"Mantap, ekspedisi sangat lelet banget. mnurut aku box robek. Puas!",challenge,synthetic,template_v1,2,Packaging|Pengiriman,1,0,0,1,0
+SYN-01000,"Makasih kak proses kirim lambat bgt bgt, menurut saya bahan beda. Recommended!",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-01002,"Sayangnya kardus rusak, menurut saya spesifikasi tidak sesuai",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01012,BUNGKUS OKE LAH SIH. Sayangnya sayangnya admin cuek. Next order lagi.,challenge,synthetic,template_v1,2,Packaging|Penjual / Toko,0,0,1,1,0
+SYN-01014,Bahan jauh beda dan meleset. Sukses terus.,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01017,"Mantap, kemasan oke lah sih. Sukses terus.",challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-01028,"Komunikasi responsif, mantap",challenge,synthetic,template_v1,1,Penjual / Toko,0,0,1,0,0
+SYN-01035,Produk meleset dan tidak cocok,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01044,Motif cukup sesuai. Sayangnya pengiriman lancar dan tepat waktu. Sayangnya respon tidak informatif sekali. Tapi box standar lah sih. Next order lagi.,challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01048,Makasih kak admin sopan dan solutif. Terima kasih.,challenge,synthetic,template_v1,1,Penjual / Toko,0,0,1,0,0
+SYN-01054,"Oke banget, pengantaran cepat banget sekali. Puas!",challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-01057,"Oke banget, ukuran sama dengan yang di deskripsi. Tapi pengiriman sangat lelet banget. Puas!",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-01060,"Komunikasi komunikatif, mantap",challenge,synthetic,template_v1,1,Penjual / Toko,0,0,1,0,0
+SYN-01062,"Terima kasih kak, admin oke lah ya kak. menurut aku bahan miip sama foto, tapi paket sangat lambat banget",challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-01066,Packing kurang rapi sekali dan pengiriman sangat lama banget. Recommended!,challenge,synthetic,template_v1,2,Packaging|Pengiriman,1,0,0,1,0
+SYN-01083,"MEMBALAS VIA CHAT, TIDAK LBIH",challenge,synthetic,template_v1,1,Penjual / Toko,0,0,1,0,0
+SYN-01095,Penjual memang responsif. kurirnya ramah. Recommended!,challenge,synthetic,template_v1,2,Pengiriman|Penjual / Toko,1,0,1,0,0
+SYN-01099,"Terima kasih kak, menurut saya ukuran beda. Sayangnya bubble wrap standar lah, tapi JUJUR RESI CEPAT UPDATE",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-01107,"Packing rapi banget banget, tapi produk jauh beda dan jauh beda. Sayangnya jujur respon teliti. Recommended!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01115,"Mantap, dimensi tidak sesuai dan tidak cocok. kardus sangat tipis dan sangat tipis. Tapi admin sigap",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01118,"Oke banget, menurut saya resi sudah terupdate. Sayangnya varian berbeda dan gak sesuai",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-01119,Ekspedisi cepat banget sekali. Puas!,challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-01124,"Oke banget, sayangnya packaging robek, toko cuek sekali, motif jauh beda dan meleset. Next order lagi.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01128,"Oke banget, box standar packing online shop ya kak, tapi cs profesional, mantap, tapi soal model sama aja. Recommended!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01130,Jujur motif tidak sesuai. Sayangnya box oke lah sih. Recommended!,challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01132,Makasih kak seller kasar dan kasar. barang jauh beda dan beda,challenge,synthetic,template_v1,2,Kesesuaian Produk|Penjual / Toko,0,0,1,0,1
+SYN-01134,Packaging sama seperti toko lain sih. Next order lagi.,challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-01138,Pengiriman telat sekali dan warna meleset sekali. Sayangnya pakai kertas,challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-01144,"Terima kasih kak, spesifikasi sama aja. Recommended!",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01148,"Oke banget, produk tidak ccok dan meleset. Next order lagi.",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01149,Makasih kak menurut saya motif lumayan mirip. Tapi box kotor dan berbau. paket sangat lama banget. menurut saya komunikasi tidak informatif. Sukses terus.,challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01153,Kurirnya kasar banget. Next order lagi.,challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-01172,Dus rapat sekali. Sayangnya resi lambat banget banget. Puas!,challenge,synthetic,template_v1,2,Packaging|Pengiriman,1,0,0,1,0
+SYN-01175,Alhamdulillah menurut saya tipe tidak sesuai,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01176,"Mantap, bubble wrap cukup sih, tapi jujur ukuran meleset. Recommended!",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01177,"Mantap, resi telat banget dan bungkus penuh penyok dan hancur, tapi jujur ukuran tidak terlalu mirip. Recommended!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-01183,"Terima kasih kak, menurut saya pengiriman sangat lama. Tapi pakai kardus, tidak lebih, tapi pelayanan amanah, mantap",challenge,synthetic,template_v1,3,Packaging|Pengiriman|Penjual / Toko,1,0,1,1,0
+SYN-01184,Pengantaran sangat lambat banget. Terima kasih.,challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-01186,Alhamdulillah menurut saya motif tidak terlalu mirip. Tapi kurir sangat lama dan jujur komunikasi lambat. Tapi bubble wrap standar packing online shop sih,challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01201,"Oke banget, menurut saya model meleset, ekspedisi lambat banget dan telat. box kurang tebal, jujur pelayanan cuek. Next order lagi.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01206,"Plastik biasa aja, tapi bahan jauh beda dan beda, tapi membalas dalam 1 hari, gak lebih, tapi resi tidak jelas dan berantakan",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01211,"Terima kasih kak, menurut saya dimensi jauh beda. Puas!",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01214,Menurut saya kurir standar lah. Terima kasih.,challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-01216,"Komunikasi solutif dan solutif, tapi kalau soal bahan, mirp sama foto, tapi jujur salah alamat",challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-01217,"Oke banget, warna hampir sama. Sayangnya kurir cepat banget",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-01218,"Oke banget, admin solutif dan sigap. Sayangnya KALAU SOAL MODEL, SAMA AJA, packaging sama seperti toko lain ya kak. Sukses terus.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01235,"Oke banget, packaging bersih dan sangat rapi dan toko informatif dan informatif",challenge,synthetic,template_v1,2,Packaging|Penjual / Toko,0,0,1,1,0
+SYN-01252,"Oke banget, komunikasi informatif dan informatif, tapi juur barang jauh beda, tapi ada stiker fragile. Puas!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01258,Komunikasi ramah banget dan profesional. Sukses terus.,challenge,synthetic,template_v1,1,Penjual / Toko,0,0,1,0,0
+SYN-01270,Alhamdulillah warna cukup sesuai. Sayangnya jujur kurirnya tidak ramah. Sukses terus.,challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-01271,Dikirim paki dus kecil. Tapi menurut aku pengiriman sigap. Recommended!,challenge,synthetic,template_v1,2,Packaging|Pengiriman,1,0,0,1,0
+SYN-01283,Seller sangat ramah dan komunikatif. Next order lagi.,challenge,synthetic,template_v1,1,Penjual / Toko,0,0,1,0,0
+SYN-01299,Isi paket lumayan mirip. Terima kasih.,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01306,Motif meleset dan tidak sesuai,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01307,Alhamdulillah tipe berbeda dan jauh beda. Puas!,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01309,"Aktif jam 9 sampai 5, tidak lebih, tapi PAKET CEPAT SEKALI BANGET. Sukses terus.",challenge,synthetic,template_v1,2,Pengiriman|Penjual / Toko,1,0,1,0,0
+SYN-01312,"Alhamdulillah respon tidak informatif banget. kardus bocor. Sayangnya spesifikasi cukup sesuai sih, tapi pengantaran macet di gudang banget",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01320,Makasih kak kurir macet di gudang banget. Recommended!,challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-01321,Alhamdulillah penjual jutek dan berbelit. Tapi varian tidak terlalu mirip,challenge,synthetic,template_v1,2,Kesesuaian Produk|Penjual / Toko,0,0,1,0,1
+SYN-01327,"Makasih kak jujur plastik rapi, tapi pelayanan jutek dan ketus. Tapi motif lumayan sesuai ya kak, tapi kurir sangat lambat banget",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01332,Makasih kak produk lumayan mirip. Recommended!,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01333,"Makasih kak dus protektif, mantap, seller amanah, mantap. Sayangnya dimensi meleset, kapok. Terima kasih.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01336,"Mantap, sayangnya pengantaran sangat lelet dan menurut saya warna tidak sesuai dan menurut saya toko jutek. packing bocor sekali. Puas!",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01338,Alhamdulillah komunikasi tidak profesional dan lambat dan kurir sangat lelet dan telat. menurut saya bahan jauh beda,challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-01343,"Mantap, model sesuai, mantap dan respon memang cepat. pengiriman memang aman. Sayangnya jujur kardus penuh penyok. Next order lagi.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01348,"Tipe standar, tapi menurut saya box penuh penyok",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01350,"Oke banget, warna mirip gambar ya kak. Tapi pengiriman tepat waktu sekali, admin sabar sekali. Puas!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-01351,"Warna memang sesuai sekali, tapi paketnya hilang banget",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-01356,"Oke banget, packing hancur, kapok. Tapi produk sesuai banget. seller ramah banget dan solutif. Next order lagi.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01369,"Terima kasih kak, plastik standar ya kak. Sayangnya jujur sesuai ukuran. komunikasi profesional, mantap",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01370,ADA BUBBLE WRAP SATU LAPIS. Recommended!,challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-01371,Alhamdulillah motif beda dan beda,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01375,Alhamdulillah varian lumayan sesuai. Recommended!,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01376,"Alhamdulillah ukuran meleset dan meleset. bubble wrap kotor banget. respon berbelit, kapok. Sukses terus.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01385,Barang mirip sama foto. Sukses terus.,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01386,"Alhamdulillah bungkus kotor dan basah, tapi varian cukup sesuai, tapi resi lama sekali sekali. Sayangnya respon biasa aja sih",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01388,Admin tidak profesional dan slow respon. Sayangnya bubble wrap standar lah sih. Sayangnya motif beda dan tidak cocok,challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01390,"Kurir sangat lambat sekali, tapi dibungkus dua laps. Puas!",challenge,synthetic,template_v1,2,Packaging|Pengiriman,1,0,0,1,0
+SYN-01393,"Terima kasih kak, bahan jauh beda dan berbeda. Recommended!",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01396,"Mantap, dus robek, tapi komunikasi solutif sekali. Tapi dimensi hampir sama. Tapi kurir macet di gudang. Sukses terus.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01397,"Menurut saya produk beda. Tapi jujur pengantaran mulus. bubble wrap rapat, mantap. Sayangnya toko lambat dan tidak profesional. Sukses terus.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01400,"Pakai plastik, cs cukup sih. Recommended!",challenge,synthetic,template_v1,2,Packaging|Penjual / Toko,0,0,1,1,0
+SYN-01407,"Penjual sopan, mantap. Sayangnya isi paket jauh beda sekali. pengantaran telat banget. Puas!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-01409,"Terima kasih kak, model tidak sesuai dan tidak sesuai. Sukses terus.",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01410,"Makasih kak membalas via chat, tidak lebih. Tapi pengiriman lama sekali dan macet di gudang. packaging robek, kapok, tapi soal barang mirip gambar. Next order lagi.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01411,"Oke banget, jujur bubble wrap cuma satu lapis tipis. Sayangnya model mirip gambar, tapi jujur kurir sesuai jadwal. Next order lagi.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-01436,Menurut saya isi paket jauh beda. Tapi paket mulus dan cepat. Recommended!,challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-01440,Menurut saya varian beda. packaging rusak dan kotor,challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01441,Jujur kardus bocor. ekspedisi sangat lama banget. Tapi warna identik dan sesuai sekali. Next order lagi.,challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-01442,"Alhamdulillah model berbeda dan tidak sesuai, dus basah dan sangat tipis. Terima kasih.",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01444,Jujur plastik kotor dan spesifikasi tidak cocok dan tidak sesuai. Recommended!,challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01461,"Mantap, dikemas dalam dus. Recommended!",challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-01465,"Jujur isi paket cukup sesuai. kalu soal kardus, standar. Sayangnya respon memang sangat ramah",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01466,Barang mirip foto ya kak. Tapi seller memang sangat ramah. Tapi menurut saya packing standar packing online shop,challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01469,Seller amanah dan ramah banget,challenge,synthetic,template_v1,1,Penjual / Toko,0,0,1,0,0
+SYN-01472,"Menurut saya seller lambat. Sayangnya box kedap air, mantap. Sayangnya jujur barang cukup sesuai. Sayangnya ekspedisi mulus sekali. Next order lagi.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01476,Pengiriman macet di gudang banget. Sukses terus.,challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-01480,Kemasan biasa aja sih. Sukses terus.,challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-01483,"Alhamdulillah spesifikasi lumayan mirip. kalau soal bungkus, standar. Terima kasih.",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01485,"Packing standar lah sih, tapi proses kirim berantakan dan sangat lelet, tapi tipe identik, mantap",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-01492,MENURUT SAYA UKURAN SAMA SEPERTI YANG DI GAMBAR. dibungkus dua lapis. Sukses terus.,challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01493,"Ukuran tidak cocok dan meleset. kurir sangat lambat, kapok. admin kurang ramah. Sukses terus.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-01501,Makasih kak telat seminggu banget. jujur beda dengan foto. Sukses terus.,challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-01503,"Terima kasih kak, dimensi sesuai sekali sekali, tapi ekspedisi telat banget. Tapi box tebal, mantap, tapi jujur penjual oke lah",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01504,Resi sangat lambat banget. Puas!,challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-01506,Makasih kak isi paket jauh beda dan tidak sesuai,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01514,"Terima kasih kak, packing penyok, menurut saya resi telat, tapi kalau soal barang, mirip sama foto. Sayangnya respon sabar, mantap. Terima kasih.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01518,Dikirim dalam box. Sayangnya respon lambat. Recommended!,challenge,synthetic,template_v1,2,Packaging|Penjual / Toko,0,0,1,1,0
+SYN-01537,"Mantap, ekspedisi sangat cepat banget, tapi menurut saya warna jauh beda. Tapi menurut saya kemasan cukup. Next order lagi.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-01540,"Alhamdulillah box robek sekali, motif tidak sesuai dan tidak pas. ekspedisi kurang mulus. Recommended!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-01545,"Motif berbeda dan berbeda dan seller kasar, kapok",challenge,synthetic,template_v1,2,Kesesuaian Produk|Penjual / Toko,0,0,1,0,1
+SYN-01550,Paket lama sekali. dus kotor dan tipis. motif jauh beda. Sayangnya cs memang solutif,challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01551,"Terima kasih kak, warna sama dengan yg di foto, tidak lebih. dikirim pakai dus kecil",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01561,Makasih kak soal box cukup. Sayangnya kurir tepat waktu sekali. Tapi warna jauh beda dan meleset,challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-01563,Alhamdulillah packaging lumayan sih,challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-01569,"Terima kasih kak, bahan tidak cocok dan beda, tapi pengantaran emang sangat cepat",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-01570,"Mantap, dimensi jauh beda dan jauh beda. Tapi jujur bungkus tebal",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01581,Kurir cepat sekali. Next order lagi.,challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-01587,"Terima kasih kak, bungkus oke lah sih. Recommended!",challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-01598,Respon cepat dan amanah,challenge,synthetic,template_v1,1,Penjual / Toko,0,0,1,0,0
+SYN-01600,Kemasan sama seperti toko lain sih. Recommended!,challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-01606,Makasih kak menurut saya bahan meleset. Tapi soal plastik oke lah. Puas!,challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01618,"Terima kasih kak, pengantaran lama sekali banget. Next order lagi.",challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-01621,"Terima kasih kak, pengantaran tepat waktu sekali. Sayangnya bungkus bocor banget",challenge,synthetic,template_v1,2,Packaging|Pengiriman,1,0,0,1,0
+SYN-01624,"DIBUNGKUS DUA LAPIS, tapi spesifikasi sesuai banget banget",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01625,"Paket telat bgt. kemasan penuh penyok, kapok. Sayangnya jujur warna mirip sama foto. Recommended!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-01632,"Terima kasih kak, bahan tidak sesuai dan tidak sesuai. Sukses terus.",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01635,"Terima kasih kak, kurir telat banget. Sayangnya warna sama dengan yang di foto. pelayanan biasa aja sih. jujur bungkus lumayan. Next order lagi.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01656,"Oke banget, respon sangat lambat. varian jauh beda dan jauh beda",challenge,synthetic,template_v1,2,Kesesuaian Produk|Penjual / Toko,0,0,1,0,1
+SYN-01662,"Mantap, menurut saya produk tidak sesuai. plastik penuh penyok banget. pengiriman tidak jelas banget. Recommended!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-01665,"Pengantaran cepat sekali banget. Tapi motif standar. dilapisi kertas koran, tidak lebih. Tapi penjual kasar dan ketus",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01697,Jujur ekspedisi telat. barang tidak sesuai banget. Tapi penjual responsif dan cepat,challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-01701,Ukuran tidak cocok dan tidak sesuai,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01709,"Oke banget, gak mau mengganti barang rusak. Tapi warna pas, mantap, tapi box sama seperti toko lain sih",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01716,"Kalau soal tipe, hampir sama, tapi packaging kurang rapi, tapi pengantaran tepat waktu bgt. Puas!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-01721,"Alhamdulillah menurut saya spesifikasi meleset, tapi pengiriman lumayan. Recommended!",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-01727,"Terima kasih kak, jujur toko lambat. Tapi menurut saya pengantaran standar lah",challenge,synthetic,template_v1,2,Pengiriman|Penjual / Toko,1,0,1,0,0
+SYN-01731,"Menurut saya pengantaran lambat banget. jujur kemasan udah penyok saat diterima, model tidak pas dan meleset, jujur komunikasi slow respon",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01733,Alhamdulillah ukuran meleset dan tidak sesuai. Terima kasih.,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01734,Alhamdulillah kardus lumayan sih,challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-01736,"Oke banget, dikemas dalm dus",challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-01742,"Oke banget, menurut saya barang tidak sesuai, tapi ekspedisi tepat waktu, mantap dan bungkus aman dan sangat rapi. Tapi jujur komunikasi cukup. Recommended!",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01744,"Oke banget, plastik tipis bgt. Tapi dimensi standar. Tapi resi sangat lelet, kapok. Sayangnya pelayanan komunikatif, mantap. Terima kasih.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01748,"Makasih kak menurut saya pakai bubble wrap, model biasa aja, tapi menurut saya pelayanan tidak informatif. Puas!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01749,Makasih kak paket tepat waktu sekali. kardus memang sangat aman. Terima kasih.,challenge,synthetic,template_v1,2,Packaging|Pengiriman,1,0,0,1,0
+SYN-01751,Dus standar packing online shop ya kak. Tapi cs sangat membantu dan informatif,challenge,synthetic,template_v1,2,Packaging|Penjual / Toko,0,0,1,1,0
+SYN-01752,Makasih kak barang cukup sesuai. Tapi jujur cs informatif,challenge,synthetic,template_v1,2,Kesesuaian Produk|Penjual / Toko,0,0,1,0,1
+SYN-01755,"Oke banget, motif tidak sesuai dan jauh beda. Terima kasih.",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01760,"Proses kirim lambat banget banget. Tapi kalau soal produk, sama aja. Tapi sayangnya packing kotor. Sayangnya admin sopan dan cepat. Puas!",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01765,"Kemasan kedap air, penjual amanah dan responsif, tapi spesifikasi standar. Tapi proses kirim memang cepat. Terima kasih.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01772,"Oke banget, isi paket beda dan tidak sesuai. Next order lagi.",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01777,Packing bocor dan sangat tipis. Sayangnya produk hmpir sama. Sayangnya penjual tidak informatif dan kurir macet di gudang sekali. Sukses terus.,challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01778,"Terima kasih kak, kurir sangat lelet dan sangat lelet. cs cuek, kapok dan menurut saya model berbeda. BOX KOTOR, KAPOK. Puas!",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01779,Ukuran beda dan berbeda. Tapi kemasan rapi banget. Next order lagi.,challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01780,"Alhamdulillah spesifikasi sama persis, mantap. Sayangnya bungkus biasa aja sih. Tapi kurir sangat lelet sekali. toko tidak informatif dan cuek",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01787,Alhamdulillah pengantaran sangat lambat dan spesifikasi beda dan tidak cocok. Sayangnya menurut saya kemasan tebal,challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-01802,Proses kirim tidak jelas banget. Puas!,challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-01808,"Oke banget, tipe tidak pas dan beda. dus rusak, kapok. Recommended!",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01813,"Alhamdulillah cs gak profesional, kapok, jujur model tidak sesuai. kurirnya gak ramah bgt",challenge,synthetic,template_v1,3,Kesesuaian Produk|Pengiriman|Penjual / Toko,1,0,1,0,1
+SYN-01818,Model meleset dan meleset. admin kasar banget. bungkus robek dan kotor,challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01820,Makasih kak spesifikasi beda dan jauh beda. Sayangnya menurut saya kemasan lumayan. Recommended!,challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01823,"Alhamdulillah toko lumayan ya kak, menurut saya prses kirim cukup. Next order lagi.",challenge,synthetic,template_v1,2,Pengiriman|Penjual / Toko,1,0,1,0,0
+SYN-01824,"Oke banget, pengiriman sangat cepat sekali. Sayangnya tipe jauh beda, kapok dan sayangnya bungkus penyok. Sayangnya respon profesional, mantap. Puas!",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01831,"Sayangna kardus rusak. motif tidak pas, kapok. jujur pelayanan slow respon. pengiriman sangat lambat banget. Recommended!",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01835,"Oke banget, jujur varian cukup sesuai. Sayangnya ekspedisi lama sekali banget. respon cuek banget. bungkus bocor dan hancur. Puas!",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01839,"Oke banget, menurut saya warna meleset. jujur admin cuek",challenge,synthetic,template_v1,2,Kesesuaian Produk|Penjual / Toko,0,0,1,0,1
+SYN-01843,"Terima kasih kak, warna meleset dan jauh beda. Recommended!",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01845,"Terima kasih kak, menurut saya paket bener cepat, tapi kardus oke lah sih. Terima kasih.",challenge,synthetic,template_v1,2,Packaging|Pengiriman,1,0,0,1,0
+SYN-01847,"Mantap, packaging standar sih. Puas!",challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-01852,VARIAN MIRIP GAMBAR dan ada stier fragile. Sukses terus.,challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01855,Bahan tidak terlalu mirip. Recommended!,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01861,"Produk standar ya kak, tapi paket mulus sekali, tapi soal plastik sama seperti toko lain. Sukses terus.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-01867,Pengiriman lambat banget banget. menurut saya ukuran tidak sesuai. Recommended!,challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-01872,Kemasan robek dan sangat tipis dan resi sangat lama banget. jujur respon sangat lambat. Sayangnya jujur warna biasa aja. Puas!,challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01873,"Makasih kak box penyok dan kurang rapi dan motif beda, kapok. Sayangnya toko sigap dan amanah. Sukses terus.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01878,Spesifikasi hampir sama ya kak. Tapi pengiriman cepat banget sekali. Puas!,challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-01887,Tipe tidak cocok dan jauh beda. bubble wrap penuh penyok dan kurang rapi. Puas!,challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01893,"Packing standar packing online shop sih, tapi bahan sesuai banget banget. Recommended!",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01898,Packing oke lah. Tapi sayangnya seller ketus. resi tidak jelas dan lama sekali. Sayangnya bahan mirip gambar. Terima kasih.,challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01914,Alhamdulillah ukuran lumayan sesuai. Sayangnya menurut saya dus kokoh. Tapi dikirim lewat SiCepat,challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-01920,Soal model mirip sama foto dan menurut saya pengantaran oke lah. Recommended!,challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-01925,"Terima kasih kak, packaging sangat tipis, kapok, menurut saya bahan tidak sesuai. Recommended!",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01934,"Sayangnya cs lambat. Sayangnya packaging sangat rapi, mantap. Sayangnya pengantaran lambat banget banget. Sayangnya dimensi memang sesuai banget. Puas!",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01939,Produk tidak sesuai dan tidak cocok. Sukses terus.,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01941,Box rusak. varian meleset dan tidak pas. toko ketus dan cuek dan paket macet di gudang banget. Recommended!,challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01947,"Menurut saya respon sangat lambat dan packing kurang rapi, kapok dan spesifikasi berbeda dan jauh beda. Next order lagi.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01950,"Mantap, jujur penjual sigap dan menurut saya barang sesuai banget, packing aman dan kurir tepat waktu bgt. Next order lagi.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01952,"Terima kasih kak, produk hampir sama. Sayangnya menurut saya pelayanan amanah. Sayangnya sayangnya kurir sangat lelet. bubble wrap rusak, kapok",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01958,"Mantap, resi macet di gudang banget dan jujur produk tidak sesuai. Recommended!",challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-01961,Alhamdulillah varian sesuai sekali dan tepat. Tapi menurut saya packaging penuh penyok. seller jutek sekali. pengantaran tidak jelas banget. Next order lagi.,challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01963,"Oke banget, dimensi mirip sama foto, tapi packing kotor, toko sangat lambat dan tidak informatif. Sayangnya paket cepat sekali. Next order lagi.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01965,"Oke banget, box standar sih. Tapi komunikasi kasar banget. Sayangnya motif sama aja. Recommended!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-01968,"Terima kasih kak, soal kemasan standar lah, tapi menurut saya tipe meleset. Sukses terus.",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01977,"Terima kasih kak, tipe jauh beda dan berbeda",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-01982,"Terima kasih kak, menurut saya packaging rapi banget. Sayangnya dimensi beda dan tidak pas. Recommended!",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-01983,Soal isi paket standar. pakai bubble wrap. Tapi sayangnya pelayanan tidak informatif dan sayangnya proses kirim lama sekali,challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-01991,"Oke banget, bungkus standar packing online shop sih",challenge,synthetic,template_v1,1,Packaging,0,0,0,1,0
+SYN-01993,"Jujur resi mulus, isi paket sesuai banget. Tapi dilapisi kertas koran. Recommended!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-01996,"Oke banget, model mirip sama foto",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-02001,"Makasih kak jujur model beda. Sayangnya plastik oke lah ya kak, tapi resi tidak jelas banget. Terima kasih.",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-02006,"Dus standar sih, tapi warna sesuai. Puas!",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-02008,"Ukuran tidak terlalu mirip. kalau soal packing, standar packing online shop, tapi ekspedisi lama sekali dan macet di gudang",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-02012,Motif tidak cocok dan tidak sesuai. ekspedisi kurang aman. Next order lagi.,challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-02014,"Kemasan cukup sih, tapi kurirnya sopan banget. Terima kasih.",challenge,synthetic,template_v1,2,Packaging|Pengiriman,1,0,0,1,0
+SYN-02017,Meurut saya barang meleset. packaging rusak dan tipis. Terima kasih.,challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-02018,Alhamdulillah kurirnya tidak ramah banget. Puas!,challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-02024,"Ukuran sama aja, pengantaran tidak terlalu cepat tidak terlalu lambat. Tapi plastik rusak dan tipis. Puas!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-02031,"Terima kasih kak, spesifikasi tidak pas dan tidak sesuai",challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-02033,Paket telat banget. Recommended!,challenge,synthetic,template_v1,1,Pengiriman,1,0,0,0,0
+SYN-02043,"Terima kasih kak, motif beda dan tidak pas dan BUBBLE WRAP TIPIS, KAPOK. paket lama sekali banget. Recommended!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-02045,"Mantap, jujur kemasan kuat dan cs sangat ramah dan komunikatif",challenge,synthetic,template_v1,2,Packaging|Penjual / Toko,0,0,1,1,0
+SYN-02064,"Terima kasih kak, barang jauh beda dan berbeda. Tapi menurut saya kemasan standar lah. Tapi jujur kurir aman",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-02070,Alhamdulillah kemasan kotor bgt. Sayangnya tipe lumayan mirip,challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-02073,"Menurut saya dimensi tidak sesuai, menurut saya kemasan penyok. menurut aku proses kirim macet di gudang. cs cuek sekali. Puas!",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-02086,"Makasih kak pakai kantong plastik. Tapi barang tidak sesuai, kapok dan proses kirim lama sekali dan lama sekali",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Pengiriman,1,0,0,1,1
+SYN-02087,"Barang mirip foto. kalau soal kardus, standar lah. Sukses terus.",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-02088,"Alhamdulillah varian mirip gambar, tapi sayangnya box robek, penjual kurang sopan. Tapi proses kirim cepat sekali. Recommended!",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-02091,Makasih kak spesifikasi lumayan sesuai. Sayangnya tracking jelas. Sukses terus.,challenge,synthetic,template_v1,2,Kesesuaian Produk|Pengiriman,1,0,0,0,1
+SYN-02093,"Alhamdulillah soal isi paket mirip foto, tapi menurut saya kemasan rapi, ekspedisi memang tidak telat. Tapi menggunakan bahasa formal, gak lebih. Next order lagi.",challenge,synthetic,template_v1,4,Kesesuaian Produk|Packaging|Pengiriman|Penjual / Toko,1,0,1,1,1
+SYN-02101,Produk tidak pas dan jauh beda dan kemasan bocor sekali. Sayangnya menurut saya respon cepat,challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-02104,"Alhamdulillah ada segel, tapi varian jauh beda sekali",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-02109,"Dimensi meleset dan meleset, tapi komunikasi sigap, mantap, tapi jujur packing cukup. Puas!",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-02110,Box biasa aja. Tapi ukuran meleset dan jauh beda. penjual slow respon dan sangat lambat. Next order lagi.,challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-02113,"BUNGKUS PENYOK SEKALI. Sayangnya varian mirip sama foto. Sayangnya admin tidak profesional, kapok",challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-02117,Alhamdulillah cs ramah banget dan ramah banget. warna sesuai sekali dan sesuai sekali. Tapi bubble wrap kurang aman. Terima kasih.,challenge,synthetic,template_v1,3,Kesesuaian Produk|Packaging|Penjual / Toko,0,0,1,1,1
+SYN-02124,MOTIF STANDAR,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-02139,"Motif berbeda dan beda, tapi soal kardus sama seperti toko lain. Sukses terus.",challenge,synthetic,template_v1,2,Kesesuaian Produk|Packaging,0,0,0,1,1
+SYN-02161,Alhamdulillah model standar. Puas!,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-02168,Menurut saya motif tidak sesuai,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1
+SYN-02176,Barang mirip gambar,challenge,synthetic,template_v1,1,Kesesuaian Produk,0,0,0,0,1

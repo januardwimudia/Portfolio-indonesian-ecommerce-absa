@@ -1,0 +1,249 @@
+{
+  "checks": {
+    "schema": {
+      "problems": {},
+      "pass": true
+    },
+    "clause_is_verbatim_span": {
+      "train": {
+        "rows": 9309,
+        "not_substring": 0,
+        "share_ok": 1.0
+      },
+      "val": {
+        "rows": 1305,
+        "not_substring": 0,
+        "share_ok": 1.0
+      },
+      "test": {
+        "rows": 1280,
+        "not_substring": 0,
+        "share_ok": 1.0
+      },
+      "challenge": {
+        "rows": 975,
+        "not_substring": 0,
+        "share_ok": 1.0
+      }
+    },
+    "review_id_overlap": {
+      "overlaps": {},
+      "pass": true
+    },
+    "identical_review_text_across_splits": {
+      "counts": {},
+      "pass": true
+    },
+    "clause_text_train_vs_test": {
+      "shared_clauses": 129,
+      "examples": [
+        "bahan berkualitas",
+        "bahan menyerap keringat",
+        "bahan tipis",
+        "bahannya adem",
+        "bahannya bagus"
+      ],
+      "share_of_test": 0.1136
+    },
+    "clause_text_train_vs_challenge": {
+      "shared_clauses": 15
+    },
+    "duplicate_rows": {
+      "counts": {
+        "train": 0,
+        "val": 0,
+        "test": 0,
+        "challenge": 0
+      },
+      "pass": true
+    },
+    "test_is_real_only": {
+      "pass": true,
+      "sources": {
+        "real_silver_v2": 1280
+      }
+    },
+    "all_cells_in_train": {
+      "missing": [],
+      "pass": true
+    }
+  },
+  "tables": {
+    "sentiment_train": {
+      "rows": 9309,
+      "reviews": 4772,
+      "sources": {
+        "real_silver_v2": 6072,
+        "synthetic": 3237
+      },
+      "labels": {
+        "Positive": 3341,
+        "Neutral": 3150,
+        "Negative": 2818
+      },
+      "per_cell": {
+        "Produk / Barang|Positive": 1044,
+        "Penjual / Toko|Positive": 538,
+        "Pengiriman|Positive": 565,
+        "Kesesuaian Produk|Positive": 604,
+        "Packaging|Neutral": 536,
+        "Penjual / Toko|Neutral": 589,
+        "Packaging|Positive": 590,
+        "Produk / Barang|Neutral": 884,
+        "Pengiriman|Neutral": 596,
+        "Produk / Barang|Negative": 655,
+        "Pengiriman|Negative": 521,
+        "Penjual / Toko|Negative": 568,
+        "Kesesuaian Produk|Negative": 502,
+        "Packaging|Negative": 572,
+        "Kesesuaian Produk|Neutral": 545
+      }
+    },
+    "sentiment_val": {
+      "rows": 1305,
+      "reviews": 643,
+      "sources": {
+        "real_silver_v2": 1305
+      },
+      "labels": {
+        "Positive": 536,
+        "Neutral": 498,
+        "Negative": 271
+      },
+      "per_cell": {
+        "Produk / Barang|Positive": 216,
+        "Penjual / Toko|Positive": 86,
+        "Produk / Barang|Neutral": 222,
+        "Penjual / Toko|Neutral": 104,
+        "Kesesuaian Produk|Positive": 82,
+        "Produk / Barang|Negative": 133,
+        "Kesesuaian Produk|Negative": 34,
+        "Pengiriman|Neutral": 113,
+        "Packaging|Negative": 28,
+        "Pengiriman|Positive": 83,
+        "Packaging|Positive": 69,
+        "Packaging|Neutral": 42,
+        "Penjual / Toko|Negative": 34,
+        "Pengiriman|Negative": 42,
+        "Kesesuaian Produk|Neutral": 17
+      }
+    },
+    "sentiment_test": {
+      "rows": 1280,
+      "reviews": 645,
+      "sources": {
+        "real_silver_v2": 1280
+      },
+      "labels": {
+        "Neutral": 526,
+        "Positive": 495,
+        "Negative": 259
+      },
+      "per_cell": {
+        "Produk / Barang|Positive": 202,
+        "Packaging|Positive": 54,
+        "Penjual / Toko|Positive": 67,
+        "Penjual / Toko|Neutral": 113,
+        "Pengiriman|Positive": 87,
+        "Produk / Barang|Neutral": 231,
+        "Kesesuaian Produk|Positive": 85,
+        "Pengiriman|Neutral": 101,
+        "Penjual / Toko|Negative": 38,
+        "Produk / Barang|Negative": 135,
+        "Pengiriman|Negative": 38,
+        "Packaging|Neutral": 54,
+        "Kesesuaian Produk|Neutral": 27,
+        "Kesesuaian Produk|Negative": 32,
+        "Packaging|Negative": 16
+      }
+    },
+    "sentiment_challenge": {
+      "rows": 975,
+      "reviews": 413,
+      "sources": {
+        "synthetic": 975
+      },
+      "labels": {
+        "Negative": 476,
+        "Neutral": 281,
+        "Positive": 218
+      },
+      "per_cell": {
+        "Kesesuaian Produk|Negative": 154,
+        "Packaging|Positive": 47,
+        "Pengiriman|Positive": 67,
+        "Kesesuaian Produk|Neutral": 127,
+        "Pengiriman|Negative": 138,
+        "Penjual / Toko|Negative": 90,
+        "Packaging|Negative": 94,
+        "Packaging|Neutral": 111,
+        "Penjual / Toko|Positive": 81,
+        "Penjual / Toko|Neutral": 27,
+        "Kesesuaian Produk|Positive": 23,
+        "Pengiriman|Neutral": 16
+      }
+    },
+    "detection_train": {
+      "rows": 5739,
+      "per_aspect": {
+        "Pengiriman": 1540,
+        "Produk / Barang": 1949,
+        "Penjual / Toko": 1471,
+        "Packaging": 1572,
+        "Kesesuaian Produk": 1629
+      },
+      "no_aspect": 900,
+      "multi_aspect": 2296,
+      "sources": {
+        "real_silver_v2": 3704,
+        "synthetic": 2035
+      }
+    },
+    "detection_val": {
+      "rows": 792,
+      "per_aspect": {
+        "Pengiriman": 192,
+        "Produk / Barang": 423,
+        "Penjual / Toko": 191,
+        "Packaging": 122,
+        "Kesesuaian Produk": 125
+      },
+      "no_aspect": 136,
+      "multi_aspect": 299,
+      "sources": {
+        "real_silver_v2": 792
+      }
+    },
+    "detection_test": {
+      "rows": 792,
+      "per_aspect": {
+        "Pengiriman": 188,
+        "Produk / Barang": 421,
+        "Penjual / Toko": 180,
+        "Packaging": 101,
+        "Kesesuaian Produk": 130
+      },
+      "no_aspect": 136,
+      "multi_aspect": 276,
+      "sources": {
+        "real_silver_v2": 792
+      }
+    },
+    "detection_challenge": {
+      "rows": 413,
+      "per_aspect": {
+        "Pengiriman": 222,
+        "Produk / Barang": 0,
+        "Penjual / Toko": 198,
+        "Packaging": 253,
+        "Kesesuaian Produk": 305
+      },
+      "no_aspect": 0,
+      "multi_aspect": 311,
+      "sources": {
+        "synthetic": 413
+      }
+    }
+  },
+  "pass_all": true
+}

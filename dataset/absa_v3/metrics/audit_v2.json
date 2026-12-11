@@ -1,0 +1,96 @@
+{
+  "rows": {
+    "sentiment_rows": 6223,
+    "unique_reviews_in_sentiment": 3724,
+    "detection_reviews": 5400,
+    "gold_rows": 600
+  },
+  "cells": {
+    "Negative": {
+      "Kesesuaian Produk": 306,
+      "Packaging": 91,
+      "Pengiriman": 262,
+      "Penjual / Toko": 197,
+      "Produk / Barang": 455
+    },
+    "Neutral": {
+      "Kesesuaian Produk": 151,
+      "Packaging": 272,
+      "Pengiriman": 584,
+      "Penjual / Toko": 589,
+      "Produk / Barang": 458
+    },
+    "Positive": {
+      "Kesesuaian Produk": 723,
+      "Packaging": 366,
+      "Pengiriman": 466,
+      "Penjual / Toko": 455,
+      "Produk / Barang": 848
+    }
+  },
+  "neutral_composition": {
+    "Unknown/no_cue": 1313,
+    "Neutral/factual_no_polarity": 319,
+    "Negative/polarity_cue": 159,
+    "Positive/polarity_cue": 152,
+    "Neutral/mixed_conflict": 69,
+    "Neutral/mild_hedge": 27,
+    "Negative/contrast_right": 6,
+    "Negative/weak_negative": 4,
+    "Positive/contrast_right": 3,
+    "Positive/negated_negative_exception": 2
+  },
+  "neutral_rows": 2054,
+  "v3_agreement_on_v2_evidence": 0.6775,
+  "evidence_span_issues": {
+    "mid_start": 3503,
+    "mid_end": 3830
+  },
+  "multi_span_rows": 1027,
+  "rows_with_multi_aspect_evidence": 2230,
+  "multi_aspect_reviews": 1756,
+  "multi_aspect_reviews_with_mixed_labels": 652,
+  "multi_aspect_mixed_share": 0.3713,
+  "detection": {
+    "v2_flag_no_aspect": 1676,
+    "v3_anchor_no_aspect": 942,
+    "v2_no_aspect_but_anchor_found": 734,
+    "v3_no_aspect_but_v2_flag": 0,
+    "per_aspect_v2_vs_v3": {
+      "Pengiriman": {
+        "v2": 1312,
+        "v3": 1289,
+        "both": 994,
+        "jaccard": 0.6185
+      },
+      "Produk / Barang": {
+        "v2": 1761,
+        "v3": 2844,
+        "both": 1628,
+        "jaccard": 0.5469
+      },
+      "Penjual / Toko": {
+        "v2": 1241,
+        "v3": 1297,
+        "both": 1158,
+        "jaccard": 0.8391
+      },
+      "Packaging": {
+        "v2": 729,
+        "v3": 805,
+        "both": 653,
+        "jaccard": 0.7412
+      },
+      "Kesesuaian Produk": {
+        "v2": 1180,
+        "v3": 863,
+        "both": 803,
+        "jaccard": 0.6476
+      }
+    }
+  },
+  "duplicates": {
+    "exact_dup_reviews": 112,
+    "dup_sentiment_rows": 0
+  }
+}

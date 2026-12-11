@@ -313,7 +313,6 @@ class ABSAModel:
             self._sentiment_model = sent_model
             self._detection_model = det_model
 
-    # ---- inference -----------------------------------------------------
     def _encode(self, texts: list[str], detection: bool = False):
         tokenizer = self._detection_tokenizer if detection else self._tokenizer
         max_len = self.detection_max_length if detection else self.sentiment_max_length

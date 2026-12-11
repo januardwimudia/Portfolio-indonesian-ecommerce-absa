@@ -206,10 +206,6 @@ def _validate_bulk_payload(payload: object) -> dict:
     return payload
 
 
-# ============================================================
-# API Health Check
-# ============================================================
-
 def check_api_health():
     """Check whether the FastAPI service is available and whether ABSA is ready."""
     if USE_FIXTURE:
@@ -245,10 +241,6 @@ def check_api_health():
     except ValueError as exc:
         return None, f"API health response is not valid JSON: {exc}"
 
-
-# ============================================================
-# Review Validation & Preparation
-# ============================================================
 
 def _prepare_absa_rows(reviews, review_ids=None):
     """Filter valid reviews <= MAX_REVIEW_CHARS; oversized/blank rows are skipped."""
@@ -288,10 +280,6 @@ def _prepare_absa_rows(reviews, review_ids=None):
 
     return valid_reviews, valid_ids, skipped
 
-
-# ============================================================
-# ABSA Prediction Client
-# ============================================================
 
 def absa_predict_bulk(reviews, review_ids=None):
     """Send bulk reviews to POST /absa/predict/bulk, or return fixture in dev mode."""

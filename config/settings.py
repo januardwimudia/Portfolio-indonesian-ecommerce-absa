@@ -3,19 +3,11 @@ import re
 from pathlib import Path
 
 
-# ============================================================
-# Project Paths
-# ============================================================
-
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 
 REPORTS_DIR = PROJECT_DIR / "output" / "reports"
 SAMPLE_REVIEW_DIR = PROJECT_DIR / "sample review"
 
-
-# ============================================================
-# API Configuration
-# ============================================================
 
 API_BASE_URL = os.getenv(
     "API_BASE_URL",
@@ -34,10 +26,6 @@ ABSA_DETECTION_BATCH_SIZE = 32  # reviews per detection forward
 ABSA_SENTIMENT_BATCH_SIZE = 64  # (review, aspect) pairs per sentiment forward
 ABSA_FIXTURE_PATH = PROJECT_DIR / "test" / "fixtures" / "absa_response.json"
 
-
-# ============================================================
-# Input Validation Limits (Shared by API & Dashboard)
-# ============================================================
 
 MAX_CSV_SIZE = 5 * 1024 * 1024  # 5 MiB
 MAX_MULTILINE_SIZE = 5 * 1024 * 1024  # 5 MiB UTF-8 request-body limit
@@ -59,9 +47,6 @@ ABSA_ASPECT_NAMES = [
 ]
 
 
-# ============================================================
-# Word Cloud Stopwords (Pure Python; NLTK/Sastrawi loaded lazily in UI)
-# ============================================================
 # Curated to preserve informative polarity/speed cues ("mantap", "oke", "lama").
 MANUAL_STOPWORDS = {
     "yg", "dgn", "klo", "kalo", "utk", "krn", "karna", "dr", "dlm", "pd",
@@ -115,17 +100,9 @@ MANUAL_STOPWORDS = {
 }
 
 
-# ============================================================
-# Word Cloud Text Cleaning
-# ============================================================
-
 WORDCLOUD_TEXT_PATTERN = re.compile(r"[^a-zA-ZÀ-ÿ\s]")
 URL_PATTERN = re.compile(r"https?://\S+|www\.\S+", re.IGNORECASE)
 
-
-# ============================================================
-# Word Cloud Display Settings
-# ============================================================
 
 WORDCLOUD_WIDTH = 1000
 WORDCLOUD_HEIGHT = 500
